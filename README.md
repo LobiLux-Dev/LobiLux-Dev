@@ -25,7 +25,7 @@ I have two exciting future goals: video game programming and machine learning.
   <summary> 📌 <h3><b>My Github Stats</b></h3> </summary>
   <br>
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=LobiLux-Dev&count_private=true&show_icons=true&theme=midnight-purple">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LobiLux-Dev&theme=midnight-purple&count_private=true&layout=compact&langs_count=6&hide=html,css,scss,procfile,shell">
+    <img src="https://github-stats-extended.vercel.app/api?username=LobiLux-Dev&count_private=true&show_icons=true&theme=midnight-purple">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=LobiLux-Dev&theme=midnight-purple&count_private=true&layout=compact&langs_count=6&hide=html,css,scss,procfile,shell">
   </p>
 </details>
