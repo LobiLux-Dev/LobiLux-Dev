@@ -6,9 +6,9 @@ Persistent instructions for every agent and contributor working in this reposito
 
 **Phase 03.0 — Repository Audit & Technical Architecture is approved.**
 
-**Phase 03.1 — Foundation & Homepage Vertical Slice is implemented and awaiting owner review.**
+**Phase 03.1.1 — Visual Refinement & Interaction Polish is implemented and awaiting owner visual approval.**
 
-Phase 03.1 delivered the scaffold, design tokens, application shell, canonical data/i18n, homepage, core terminal, tests, CI, and Pencil synchronization. It did not implement secondary pages, the production contact Worker, résumé PDFs, the README generator, or deployment.
+Phase 03.1 delivered the scaffold, design tokens, application shell, canonical data/i18n, homepage, core terminal, tests, CI, and Pencil synchronization. Phase 03.1.1 removed production design annotations, refined the terminal, added LinkedIn, cleaned the footer/contact copy, and synchronized DESIGN.pen. It did not implement secondary pages, the production contact Worker, résumé PDFs, the README generator, or deployment.
 
 Do not push to the remote repository, deploy, begin Phase 03.2, or overwrite `README.md` without owner approval.
 
@@ -185,6 +185,7 @@ Pin versions exactly in `package.json`. Use `bun install --frozen-lockfile` in C
 - No message persistence. No attachments.
 - Do not add queues, event buses, CRM adapters, databases, webhooks, or MCP servers for hypothetical future requirements. Document future CRM/multi-destination delivery as an extension point with explicit retry/idempotency/failure policies.
 - Apply security headers to both static assets (`public/_headers`) and Worker responses.
+- LinkedIn is confirmed at `https://www.linkedin.com/in/luis-sanchez-vazquez/`. Do not add other social profiles without approval.
 - Do not commit `.env`, `.dev.vars`, keys, tokens, internal URLs, or employer data.
 - Do not implement the production contact Worker in Phase 03.1 unless the approved foundation scope strictly requires it.
 
@@ -239,4 +240,5 @@ Pin versions exactly in `package.json`. Use `bun install --frozen-lockfile` in C
 - `docs/architecture/DEPLOYMENT.md` — Cloudflare, CI/CD, PDFs, secrets.
 - `docs/architecture/SECURITY.md` — threat model and controls.
 - `docs/architecture/adr/` — decisions and their status.
-- `docs/architecture/PHASE_03.1_REPORT.md` — current delivery evidence and acceptance audit.
+- `docs/architecture/PHASE_03.1_REPORT.md` — Phase 03.1 delivery evidence.
+- `docs/architecture/PHASE_03.1.1_REPORT.md` — visual refinement evidence and acceptance audit.

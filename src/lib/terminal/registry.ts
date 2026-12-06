@@ -1,5 +1,6 @@
 import { education } from '../../data/experience';
 import { profile } from '../../data/profile';
+import { socialLinks } from '../../data/social';
 import { projects } from '../../data/projects';
 import { technologies, technologyCategories } from '../../data/technologies';
 import type { Locale } from '../../data/types';
@@ -69,6 +70,7 @@ function help(locale: Locale): TerminalLine[] {
       line(`${command.name.padEnd(10)} ${t(locale, command.descriptionKey)}`),
     ),
     line(t(locale, 'terminal.helpHint'), 'muted'),
+    line(t(locale, 'terminal.formHint'), 'muted'),
   ];
 }
 
@@ -118,9 +120,11 @@ function projectList(locale: Locale): TerminalLine[] {
 }
 
 function contact(locale: Locale): TerminalLine[] {
+  const links = socialLinks.filter((social) => social.visible);
   return [
-    line(t(locale, 'terminal.contactCommand'), 'accent'),
+    line(t(locale, 'terminal.contactTitle'), 'accent'),
     line(t(locale, 'terminal.contact')),
+    ...links.map((social) => line(`${social.label}: ${social.href}`)),
   ];
 }
 
@@ -231,12 +235,6 @@ export function getTerminalIdentityFields(locale: Locale): TerminalIdentityField
       value: `${shortDegree} 2023—2027 (${t(locale, 'experience.expected')})`,
     },
     { label: t(locale, 'terminal.university'), value: education[0]?.institution ?? '' },
-    {
-      label: t(locale, 'terminal.location'),
-      value: `${profile.location.city}, ${profile.location.countryCode}`,
-    },
-    { label: t(locale, 'terminal.os'), value: 'Arch Linux' },
-    { label: t(locale, 'terminal.editor'), value: 'Zed' },
     { label: t(locale, 'terminal.focus'), value: profile.focus[locale].join(' & ') },
     { label: t(locale, 'terminal.interests'), value: profile.interests[locale].join(' · ') },
     { label: t(locale, 'terminal.status'), value: profile.status[locale] },

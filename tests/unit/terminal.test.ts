@@ -90,7 +90,7 @@ describe('terminal registry', () => {
     const result = runTerminalCommand('cat resume.pdf', context);
     expect(result.action).toBe('output');
     if (result.action === 'output') {
-      expect(result.lines[0]?.text).toContain('later phase');
+      expect(result.lines[0]?.text).toContain('not available yet');
     }
   });
 

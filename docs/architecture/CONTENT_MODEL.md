@@ -93,7 +93,7 @@ export interface SocialLink {
 Rules:
 
 - `github`: `https://github.com/LobiLux-Dev` **[Confirmed from repository]**.
-- `linkedin`: **Open** — do not invent a URL.
+- `linkedin`: `https://www.linkedin.com/in/luis-sanchez-vazquez/` **[Confirmed, Phase 03.1.1]**. The same canonical record feeds hero, footer, contact, terminal, résumé, and README generators.
 - `email`: **Open** — existing README contains a personal address; site publication requires explicit approval. Default behavior: link to `/contact`, not `mailto:`.
 - `website`: canonical site URL, **Open** until domain is confirmed.
 - Twitter/X exists in the old README but is not part of the approved design; **Open**, do not add by default.

@@ -26,6 +26,39 @@ test.describe('homepage — English', () => {
   test('keeps the résumé action honestly unavailable', async ({ page }) => {
     await expect(page.getByRole('button', { name: /Download résumé/ })).toBeDisabled();
     await expect(page.locator('footer').getByText('Résumé').first()).toBeVisible();
+    await expect(page.locator('a[href*="resume.pdf"]')).toHaveCount(0);
+  });
+
+  test('exposes the confirmed LinkedIn profile and provisional contact actions', async ({
+    page,
+  }) => {
+    const linkedin = 'https://www.linkedin.com/in/luis-sanchez-vazquez/';
+    const github = 'https://github.com/LobiLux-Dev';
+    await expect(
+      page.locator('.hero-socials').getByRole('link', { name: /LinkedIn/ }),
+    ).toHaveAttribute('href', linkedin);
+    await expect(page.locator('footer').getByRole('link', { name: /LinkedIn/ })).toHaveAttribute(
+      'href',
+      linkedin,
+    );
+    await expect(
+      page.locator('#contact').getByRole('link', { name: /Connect on LinkedIn/ }),
+    ).toHaveAttribute('href', linkedin);
+    await expect(page.locator('#contact').getByRole('link', { name: /GitHub/ })).toHaveAttribute(
+      'href',
+      github,
+    );
+  });
+
+  test('removes internal design and development annotations', async ({ page }) => {
+    await expect(page.getByText('SCROLL / 02')).toHaveCount(0);
+    await expect(page.getByText(/GRID 18 × 80/)).toHaveCount(0);
+    const body = await page.locator('body').innerText();
+    expect(body).not.toMatch(/v0\.1|phase 03|inquiry form arrives|later phase|Design spec/i);
+    const footer = await page.locator('footer').innerText();
+    expect(footer).not.toMatch(/ARCH LINUX · ZED|v0\.1|phase 03/i);
+    await expect(page.locator('footer').getByText('// CONNECT')).toBeVisible();
+    await expect(page.locator('footer').getByText('// SITE')).toBeVisible();
   });
 
   test('navigates primary sections and footer contact', async ({ page }) => {
@@ -95,14 +128,19 @@ test.describe('homepage — English', () => {
     await expect(page.locator('link[hreflang="x-default"]')).toHaveCount(1);
   });
 
-  test('honours reduced motion', async ({ page }) => {
+  test('honours reduced motion and uses the native input caret', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    const cursor = page.locator('.terminal__cursor');
-    if (await cursor.count()) {
-      expect(await cursor.evaluate((element) => getComputedStyle(element).animationName)).toBe(
-        'none',
-      );
-    }
+    await expect(page.locator('.terminal__cursor')).toHaveCount(0);
+    expect(
+      await page
+        .locator('.terminal__caret')
+        .evaluate((element) => getComputedStyle(element).animationName),
+    ).toBe('none');
+    const input = page.getByLabel('Terminal command');
+    await input.focus();
+    expect(await input.evaluate((element: HTMLInputElement) => element.selectionStart)).toBe(0);
+    await input.fill('fastfetch');
+    expect(await input.evaluate((element: HTMLInputElement) => element.selectionStart)).toBe(9);
   });
 });
 
@@ -118,5 +156,8 @@ test.describe('homepage — Spanish', () => {
     await page.getByLabel('Comando de terminal').fill('help');
     await page.getByLabel('Comando de terminal').press('Enter');
     await expect(page.getByRole('log')).toContainText('Comandos disponibles');
+    await expect(
+      page.locator('#contact').getByRole('link', { name: /Conecta en LinkedIn/ }),
+    ).toHaveAttribute('href', 'https://www.linkedin.com/in/luis-sanchez-vazquez/');
   });
 });

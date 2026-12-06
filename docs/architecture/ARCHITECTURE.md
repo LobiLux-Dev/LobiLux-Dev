@@ -1,6 +1,6 @@
 # Architecture — LobiLux Portfolio
 
-**Status:** Phase 03.0 approved. Phase 03.1 implemented; awaiting owner review.
+**Status:** Phase 03.0 approved. Phase 03.1 implemented. Phase 03.1.1 visual refinement implemented; awaiting owner visual approval.
 **Date:** 2026-12-05
 **Owner:** José Luis Sánchez Vázquez (LobiLux)
 
@@ -47,28 +47,28 @@ This architecture deliberately avoids a database, authentication, a CMS, a monor
 
 ## 2. Confirmed decisions vs proposed implementation
 
-| Area                       | Status                                         | Decision                                                                         |
-| -------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------------- |
-| Visual source              | Confirmed                                      | `DESIGN.pen` remains the visual source of truth. Preserve it and `assets/tech/`. |
-| Rendering                  | Confirmed                                      | Astro with static output.                                                        |
-| Interactivity              | Confirmed                                      | React for interactive islands.                                                   |
-| Language                   | Confirmed                                      | TypeScript strict mode.                                                          |
-| Styling                    | Confirmed                                      | Tailwind CSS + native CSS.                                                       |
-| Package manager            | Confirmed                                      | Bun.                                                                             |
-| Long-form content          | Confirmed                                      | MDX + Astro Content Collections + Zod.                                           |
-| Testing                    | Confirmed                                      | Vitest unit, Playwright E2E/PDF.                                                 |
-| CI/CD                      | Confirmed                                      | GitHub Actions.                                                                  |
-| Hosting                    | Proposed                                       | Cloudflare Workers with Static Assets.                                           |
-| Contact                    | Confirmed requirement; proposed implementation | Cloudflare Worker + Turnstile + email provider abstraction. Resend proposed.     |
-| Résumé                     | Confirmed requirement; proposed implementation | Build-time Playwright PDF generation from a print layout.                        |
-| README                     | Confirmed requirement; proposed implementation | Deterministic generator with marked sections.                                    |
-| License                    | Proposed                                       | MIT for code; separate content/trademark notice. Pending owner confirmation.     |
-| Database/auth/CMS          | Confirmed excluded                             | None.                                                                            |
-| Theme                      | Confirmed                                      | Dark only. No light theme.                                                       |
-| Mascot                     | Confirmed excluded                             | No character/mascot.                                                             |
-| Domain                     | Open                                           | Canonical production domain not confirmed.                                       |
-| Contact recipient/provider | Open                                           | Recipient address, sender domain, Resend confirmation pending.                   |
-| Public email/LinkedIn      | Open                                           | Only explicitly approved links may be published.                                 |
+| Area                            | Status                                         | Decision                                                                                                                |
+| ------------------------------- | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Visual source                   | Confirmed                                      | `DESIGN.pen` remains the visual source of truth. Preserve it and `assets/tech/`.                                        |
+| Rendering                       | Confirmed                                      | Astro with static output.                                                                                               |
+| Interactivity                   | Confirmed                                      | React for interactive islands.                                                                                          |
+| Language                        | Confirmed                                      | TypeScript strict mode.                                                                                                 |
+| Styling                         | Confirmed                                      | Tailwind CSS + native CSS.                                                                                              |
+| Package manager                 | Confirmed                                      | Bun.                                                                                                                    |
+| Long-form content               | Confirmed                                      | MDX + Astro Content Collections + Zod.                                                                                  |
+| Testing                         | Confirmed                                      | Vitest unit, Playwright E2E/PDF.                                                                                        |
+| CI/CD                           | Confirmed                                      | GitHub Actions.                                                                                                         |
+| Hosting                         | Proposed                                       | Cloudflare Workers with Static Assets.                                                                                  |
+| Contact                         | Confirmed requirement; proposed implementation | Cloudflare Worker + Turnstile + email provider abstraction. Resend proposed.                                            |
+| Résumé                          | Confirmed requirement; proposed implementation | Build-time Playwright PDF generation from a print layout.                                                               |
+| README                          | Confirmed requirement; proposed implementation | Deterministic generator with marked sections.                                                                           |
+| License                         | Proposed                                       | MIT for code; separate content/trademark notice. Pending owner confirmation.                                            |
+| Database/auth/CMS               | Confirmed excluded                             | None.                                                                                                                   |
+| Theme                           | Confirmed                                      | Dark only. No light theme.                                                                                              |
+| Mascot                          | Confirmed excluded                             | No character/mascot.                                                                                                    |
+| Domain                          | Open                                           | Canonical production domain not confirmed.                                                                              |
+| Contact recipient/provider      | Open                                           | Recipient address, sender domain, Resend confirmation pending.                                                          |
+| Public email/additional socials | Open                                           | LinkedIn is confirmed (`https://www.linkedin.com/in/luis-sanchez-vazquez/`); email and other socials remain unapproved. |
 
 ---
 

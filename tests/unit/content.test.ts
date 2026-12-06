@@ -3,6 +3,7 @@ import { validateContent } from '../../src/lib/validation/content';
 import { projects } from '../../src/data/projects';
 import { technologies } from '../../src/data/technologies';
 import { experiences } from '../../src/data/experience';
+import { socialLinks } from '../../src/data/social';
 import { ui } from '../../src/i18n/ui';
 
 describe('canonical content', () => {
@@ -37,6 +38,14 @@ describe('canonical content', () => {
     expect(Object.keys(ui.en).sort()).toEqual(Object.keys(ui.es).sort());
     for (const value of Object.values(ui.en)) expect(value.trim().length).toBeGreaterThan(0);
     for (const value of Object.values(ui.es)) expect(value.trim().length).toBeGreaterThan(0);
+  });
+
+  it('includes the confirmed LinkedIn profile exactly once as canonical data', () => {
+    const linkedin = socialLinks.filter((link) => link.id === 'linkedin');
+    expect(linkedin).toHaveLength(1);
+    expect(linkedin[0]?.href).toBe('https://www.linkedin.com/in/luis-sanchez-vazquez/');
+    expect(linkedin[0]?.approvedForResume).toBe(true);
+    expect(linkedin[0]?.approvedForReadme).toBe(true);
   });
 
   it('does not contain placeholder public content', () => {

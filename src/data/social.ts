@@ -15,4 +15,13 @@ export const socialLinks: SocialLink[] = [
     approvedForResume: true,
     approvedForReadme: true,
   },
+  {
+    id: 'linkedin',
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/luis-sanchez-vazquez/',
+    icon: 'linkedin',
+    visible: true,
+    approvedForResume: true,
+    approvedForReadme: true,
+  },
 ];

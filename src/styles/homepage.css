@@ -696,8 +696,8 @@
 @media (min-width: 1200px) {
   .home-hero__inner {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(360px, 500px);
-    gap: 64px;
+    grid-template-columns: minmax(0, 1fr) minmax(420px, 500px);
+    gap: 48px;
     align-items: center;
     min-height: clamp(660px, calc(100svh - var(--nav-height)), 1020px);
     padding-block: 0;
@@ -710,6 +710,16 @@
   .hero-terminal {
     max-width: 500px;
     justify-self: end;
+  }
+}
+
+@media (min-width: 1360px) {
+  .home-hero__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(520px, 580px);
+  }
+
+  .hero-terminal {
+    max-width: 580px;
   }
 
   .hero-actions .btn {

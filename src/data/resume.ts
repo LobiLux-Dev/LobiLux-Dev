@@ -14,7 +14,7 @@ export const resumeConfig: ResumeConfig = {
 export const resumeAvailability = {
   available: false,
   note: {
-    en: 'Résumé PDF is generated in a later phase. This link is intentionally unavailable for now.',
-    es: 'El PDF del CV se genera en una fase posterior. Este enlace no está disponible por ahora.',
+    en: 'Résumé PDF is not available yet. This link is intentionally unavailable for now.',
+    es: 'El PDF del CV no está disponible todavía. Este enlace no está disponible por ahora.',
   },
 };

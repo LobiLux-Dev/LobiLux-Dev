@@ -23,6 +23,7 @@ const siteLabels: Record<string, UIKey> = {
 
 const indexLabels: Record<string, UIKey> = {
   resume: 'nav.resume',
+  linkedin: 'social.linkedin',
   github: 'nav.github',
 };
 ---
@@ -76,8 +77,6 @@ const indexLabels: Record<string, UIKey> = {
       <span>{t(locale, 'footer.copyright')}</span>
       <div class="footer-lang">
         <LanguageSwitcher locale={locale} pathname={pathname} />
-        <span aria-hidden="true">·</span>
-        <span>{t(locale, 'footer.version')}</span>
       </div>
     </div>
   </div>

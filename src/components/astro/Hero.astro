@@ -11,7 +11,7 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const github = socialLinks.find((link) => link.id === 'github' && link.visible);
+const visibleSocials = socialLinks.filter((link) => link.visible);
 ---
 
 <section class="home-hero" id="about" aria-labelledby="hero-title">
@@ -63,13 +63,13 @@ const github = socialLinks.find((link) => link.id === 'github' && link.visible);
 
       <div class="hero-socials">
         <span class="sr-only">{t(locale, 'hero.socials')}:</span>
-        {github && (
-          <a href={github.href} target="_blank" rel="noopener noreferrer">
-            <Icon name="github" size={13} />
-            {github.label}
+        {visibleSocials.map((social) => (
+          <a href={social.href} target="_blank" rel="noopener noreferrer">
+            <Icon name={social.icon} size={13} />
+            {social.label}
             <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
           </a>
-        )}
+        ))}
         <a href="#contact">
           <Icon name="mail" size={13} />
           {t(locale, 'hero.contactLink')}
@@ -80,10 +80,5 @@ const github = socialLinks.find((link) => link.id === 'github' && link.visible);
     <div class="hero-terminal">
       <Terminal client:idle locale={locale} />
     </div>
-  </div>
-
-  <div class="hero-notes" aria-hidden="true">
-    <span>{t(locale, 'hero.notes.scroll')}</span>
-    <span>{t(locale, 'hero.notes.grid')}</span>
   </div>
 </section>

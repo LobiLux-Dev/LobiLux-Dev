@@ -1,6 +1,6 @@
 # Design Handoff — Pencil → Implementation
 
-**Status:** Phase 03.0 audit; Phase 03.1 design corrections synchronized and saved. Awaiting review.
+**Status:** Phase 03.0 audit; Phase 03.1 and 03.1.1 design corrections synchronized and saved. Awaiting visual approval.
 **Date:** 2026-12-05
 **Source:** `DESIGN.pen` (Pencil), inspected directly with Pencil MCP.
 
@@ -109,6 +109,18 @@ What it is not:
 **Do not introduce:** light theme, gradients, mascot, generic cards, pill navigation, breadcrumbs, decorative shadows, glassmorphism, purple/blue gradients, or extra illustration.
 
 ---
+
+## 2.1 Phase 03.1.1 refinements
+
+- Removed `SCROLL / 02` and grid specification annotations from production hero frames.
+- Terminal: 580px desktop target, 500px at 1280–1359, 660px tablet, 350px mobile, 280px at 320; 360/340/320px heights.
+- Fastfetch retains Name, Alias, Role, Education, University, Focus, Interests, Status; Location/OS/Editor remain in canonical data but not the visible terminal.
+- Identity values wrap naturally; palette is one row of 8 swatches at 14×14px.
+- Cursor is a synchronized block overlay on a native input; native caret is transparent.
+- LinkedIn is confirmed in hero, footer `// CONNECT`, contact CTA, and terminal contact output.
+- Footer uses `// SITE` and `// CONNECT`; Arch Linux/Zed and phase/version metadata removed.
+- Contact CTA is LinkedIn primary, GitHub secondary; no contact-form status copy.
+- `DESIGN.pen` is synchronized and saved. Secondary-page compositions remain future work.
 
 ## 3. Design tokens
 
@@ -328,7 +340,7 @@ Each section:
 - Tablet: stacked; 24/48/28.
 - Mobile/320: stacked; 20/20/24.
 - No newsletter, no social wall, no contribution graph.
-- Wordmark, `DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED`, corrected link columns, copyright, version `v2.0`.
+- Wordmark, `DESIGNED & ENGINEERED BY ME.`, corrected link columns, copyright.
 - Corrected columns: Site = About, Projects, Experience, Services, Contact; Index = GitHub (confirmed), Résumé (unavailable/deferred), EN/ES.
 - Remove duplicate Services and ambiguous More; normalize `LOBILUX` spelling.
 - Writing/Lab hidden until publishable content exists.
@@ -363,7 +375,7 @@ Each section:
 - Prompt: user `#FF936B`, colon `#8A8A8A`, tilde `#FF6B35`, dollar `#F5F5F5`.
 - ASCII L: 80px wide, accent, 11px, line-height 1.05, eight lines as in §5.4.
 - Palette swatches: 10×10px, radius 1, colors `#1C1C1C`, `#E85A28`, `#34D399`, `#FBBF24`, `#38BDF8`, `#5A5A5A`, `#22D3EE`, `#F5F5F5`; decorative.
-- Identity rows: Name, Alias, Role, Education, University, Location, OS, Editor, Focus, Interests, Status. Use canonical data.
+- Identity rows: Name, Alias, Role, Education, University, Focus, Interests, Status. Location/OS/Editor stay in canonical data for Uses, not the visible fastfetch output.
 - Cursor: 6×11px accent block; 1.1s hard blink; static under reduced motion.
 - Fixed viewport: ~430px desktop; compact mobile; internal scroll; page never grows.
 - Initial fastfetch is already rendered; no typing gate.

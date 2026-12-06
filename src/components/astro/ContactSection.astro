@@ -9,6 +9,7 @@ interface Props {
 }
 
 const { locale } = Astro.props;
+const linkedin = socialLinks.find((link) => link.id === 'linkedin' && link.visible);
 const github = socialLinks.find((link) => link.id === 'github' && link.visible);
 ---
 
@@ -25,14 +26,30 @@ const github = socialLinks.find((link) => link.id === 'github' && link.visible);
     <div class="contact-lower">
       <p class="contact-copy">{t(locale, 'contact.copy')}</p>
       <div class="contact-actions">
-        {github && (
-          <a class="btn btn--primary" href={github.href} target="_blank" rel="noopener noreferrer">
+        {linkedin && (
+          <a
+            class="btn btn--primary"
+            href={linkedin.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {t(locale, 'contact.start')}
             <Icon name="arrow-up-right" size={14} />
             <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
           </a>
         )}
-        <span class="contact-note">{t(locale, 'contact.phaseNote')}</span>
+        {github && (
+          <a
+            class="btn btn--secondary"
+            href={github.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t(locale, 'nav.github')}
+            <Icon name="github" size={14} />
+            <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
+          </a>
+        )}
       </div>
     </div>
   </div>

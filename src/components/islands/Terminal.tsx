@@ -1,5 +1,5 @@
 /* eslint-disable jsx-a11y-x/no-noninteractive-tabindex -- the scrollable terminal output must be keyboard focusable (WCAG 2.1.1). */
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { KeyboardEvent } from 'react';
 import type { Locale } from '../../data/types';
 import { t } from '../../i18n/ui';
@@ -43,26 +43,26 @@ function Line({ line }: { line: TerminalLine }) {
 function Fastfetch({ locale }: { locale: Locale }) {
   const fields = getTerminalIdentityFields(locale);
   return (
-    <div className="terminal__fastfetch">
-      <div>
+    <>
+      <div className="terminal__fastfetch">
         <pre className="terminal__mark" aria-hidden="true">
           {terminalMark}
         </pre>
-        <div className="terminal__swatches" aria-hidden="true">
-          {swatches.map((color) => (
-            <span key={color} className="terminal__swatch" style={{ backgroundColor: color }} />
+        <dl className="terminal__identity">
+          {fields.map((field) => (
+            <div key={field.label} className="terminal__identity-row">
+              <dt>{field.label}:</dt>
+              <dd>{field.value}</dd>
+            </div>
           ))}
-        </div>
+        </dl>
       </div>
-      <dl className="terminal__identity">
-        {fields.map((field) => (
-          <div key={field.label} className="terminal__identity-row">
-            <dt>{field.label}:</dt>
-            <dd>{field.value}</dd>
-          </div>
+      <div className="terminal__swatches" aria-hidden="true">
+        {swatches.map((color) => (
+          <span key={color} className="terminal__swatch" style={{ backgroundColor: color }} />
         ))}
-      </dl>
-    </div>
+      </div>
+    </>
   );
 }
 
@@ -102,10 +102,46 @@ export default function Terminal({ locale }: Props) {
   const [historyIndex, setHistoryIndex] = useState<number | null>(null);
   const outputRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const mirrorRef = useRef<HTMLSpanElement>(null);
+  const firstRender = useRef(true);
+  const [focused, setFocused] = useState(false);
+  const [caretLeft, setCaretLeft] = useState(0);
+  const [caretVisible, setCaretVisible] = useState(true);
+
+  const syncCaret = () => {
+    const input = inputRef.current;
+    const mirror = mirrorRef.current;
+    if (!input || !mirror) return;
+    const start = input.selectionStart ?? 0;
+    const end = input.selectionEnd ?? start;
+    mirror.textContent = input.value.slice(0, start);
+    const mirrorWidth = mirror.getBoundingClientRect().width;
+    const maxLeft = Math.max(0, input.clientWidth - 7);
+    const rawLeft = mirrorWidth - 4 - input.scrollLeft;
+    setCaretLeft(Math.max(0, Math.min(rawLeft, maxLeft)));
+    setCaretVisible(start === end && (focused || input.value === ''));
+  };
+
+  useLayoutEffect(() => {
+    syncCaret();
+  }, [value, focused]);
+
+  useEffect(() => {
+    const sync = () => syncCaret();
+    document.fonts.ready.then(sync).catch(() => undefined);
+    window.addEventListener('resize', sync);
+    return () => window.removeEventListener('resize', sync);
+  }, []);
 
   useEffect(() => {
     const output = outputRef.current;
-    if (output) output.scrollTop = output.scrollHeight;
+    if (!output) return;
+    if (firstRender.current) {
+      firstRender.current = false;
+      output.scrollTop = 0;
+      return;
+    }
+    output.scrollTop = output.scrollHeight;
   }, [entries]);
 
   const submit = () => {
@@ -220,26 +256,38 @@ export default function Terminal({ locale }: Props) {
           <label className="sr-only" htmlFor="terminal-input">
             {t(locale, 'terminal.inputLabel')}
           </label>
-          <input
-            id="terminal-input"
-            ref={inputRef}
-            className="terminal__input"
-            type="text"
-            value={value}
-            onChange={(event) => setValue(event.target.value)}
-            onKeyDown={onKeyDown}
-            placeholder={t(locale, 'terminal.placeholder')}
-            autoComplete="off"
-            autoCapitalize="off"
-            spellCheck={false}
-            maxLength={64}
-          />
-          {!value && <span className="terminal__cursor" aria-hidden="true" />}
+          <span className="terminal__input-wrap">
+            <span ref={mirrorRef} className="terminal__mirror" aria-hidden="true" />
+            <input
+              id="terminal-input"
+              ref={inputRef}
+              className="terminal__input"
+              type="text"
+              value={value}
+              onChange={(event) => setValue(event.target.value)}
+              onKeyDown={onKeyDown}
+              onKeyUp={syncCaret}
+              onSelect={syncCaret}
+              onClick={syncCaret}
+              onFocus={() => setFocused(true)}
+              onBlur={() => setFocused(false)}
+              autoComplete="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              maxLength={64}
+            />
+            {caretVisible && (
+              <span
+                className="terminal__caret"
+                aria-hidden="true"
+                style={{ transform: `translateX(${caretLeft}px)` }}
+              />
+            )}
+          </span>
         </form>
 
         <div className="terminal__hint">
           <span>{t(locale, 'terminal.hint')}</span>
-          <span>{t(locale, 'terminal.formHint')}</span>
         </div>
       </div>
     </section>

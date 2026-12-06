@@ -27,6 +27,7 @@ export const footerSiteLinks = [
 ] as const;
 
 export const footerIndexLinks = [
-  { id: 'resume', href: null },
+  { id: 'linkedin', href: 'https://www.linkedin.com/in/luis-sanchez-vazquez/', external: true },
   { id: 'github', href: 'https://github.com/LobiLux-Dev', external: true },
+  { id: 'resume', href: null },
 ] as const;

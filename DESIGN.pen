@@ -2377,8 +2377,8 @@
                       "id": "FgOj3",
                       "name": "Swatch",
                       "fill": "$n-success",
-                      "width": 24,
-                      "height": 24,
+                      "width": 14,
+                      "height": 14,
                       "stroke": "$n-border",
                       "strokeWidth": 1
                     },
@@ -2419,8 +2419,8 @@
                       "id": "FrnoN",
                       "name": "Swatch",
                       "fill": "$n-warning",
-                      "width": 24,
-                      "height": 24,
+                      "width": 14,
+                      "height": 14,
                       "stroke": "$n-border",
                       "strokeWidth": 1
                     },
@@ -2461,8 +2461,8 @@
                       "id": "yGjQU",
                       "name": "Swatch",
                       "fill": "$n-danger",
-                      "width": 24,
-                      "height": 24,
+                      "width": 14,
+                      "height": 14,
                       "stroke": "$n-border",
                       "strokeWidth": 1
                     },
@@ -13131,7 +13131,7 @@
               "name": "Terminal / Fastfetch Master",
               "reusable": true,
               "clip": true,
-              "width": 500,
+              "width": 580,
               "fill": "#080808",
               "cornerRadius": 3,
               "stroke": "#292929",
@@ -13497,108 +13497,6 @@
                             },
                             {
                               "type": "frame",
-                              "id": "GSjW4",
-                              "name": "KV Row",
-                              "width": "fill_container",
-                              "gap": 8,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "bh6m9",
-                                  "name": "Key",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 70,
-                                  "content": "Location:",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "uYUOS",
-                                  "name": "Value",
-                                  "fill": "$n-text-2",
-                                  "textGrowth": "fixed-width",
-                                  "width": "fill_container",
-                                  "content": "Aguascalientes, MX",
-                                  "lineHeight": 1.45,
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "g1hxFD",
-                              "name": "KV Row",
-                              "width": "fill_container",
-                              "gap": 8,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "OJ1BK",
-                                  "name": "Key",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 70,
-                                  "content": "OS:",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "ZrXor",
-                                  "name": "Value",
-                                  "fill": "$n-text-2",
-                                  "textGrowth": "fixed-width",
-                                  "width": "fill_container",
-                                  "content": "Arch Linux",
-                                  "lineHeight": 1.45,
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "g6yjl",
-                              "name": "KV Row",
-                              "width": "fill_container",
-                              "gap": 8,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "kbIFk",
-                                  "name": "Key",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 70,
-                                  "content": "Editor:",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "i1UyaN",
-                                  "name": "Value",
-                                  "fill": "$n-text-2",
-                                  "textGrowth": "fixed-width",
-                                  "width": "fill_container",
-                                  "content": "Zed",
-                                  "lineHeight": 1.45,
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
                               "id": "r246z",
                               "name": "KV Row",
                               "width": "fill_container",
@@ -13707,7 +13605,7 @@
                       "type": "frame",
                       "id": "yXDbr",
                       "name": "Colour Swatches",
-                      "gap": 3,
+                      "gap": 4,
                       "padding": [
                         4,
                         0,
@@ -13721,8 +13619,8 @@
                           "id": "zqRfD",
                           "name": "Swatch",
                           "fill": "#1C1C1C",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         },
                         {
                           "type": "rectangle",
@@ -13730,8 +13628,8 @@
                           "id": "K6emMT",
                           "name": "Swatch",
                           "fill": "#E85A28",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         },
                         {
                           "type": "rectangle",
@@ -13739,8 +13637,8 @@
                           "id": "vOGtL",
                           "name": "Swatch",
                           "fill": "#34D399",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         },
                         {
                           "type": "rectangle",
@@ -13748,8 +13646,8 @@
                           "id": "GrJfe",
                           "name": "Swatch",
                           "fill": "#FBBF24",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         },
                         {
                           "type": "rectangle",
@@ -13757,8 +13655,8 @@
                           "id": "u7Iy2",
                           "name": "Swatch",
                           "fill": "#38BDF8",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         },
                         {
                           "type": "rectangle",
@@ -13766,8 +13664,8 @@
                           "id": "E2vzmc",
                           "name": "Swatch",
                           "fill": "#5A5A5A",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         },
                         {
                           "type": "rectangle",
@@ -13775,8 +13673,8 @@
                           "id": "w4aUHv",
                           "name": "Swatch",
                           "fill": "#22D3EE",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         },
                         {
                           "type": "rectangle",
@@ -13784,8 +13682,8 @@
                           "id": "F6GKGS",
                           "name": "Swatch",
                           "fill": "#F5F5F5",
-                          "width": 10,
-                          "height": 10
+                          "width": 14,
+                          "height": 14
                         }
                       ]
                     },
@@ -16081,7 +15979,7 @@
                       "id": "CUDIs",
                       "name": "N",
                       "fill": "$n-text-3",
-                      "content": "JOSÉ LUIS SÁNCHEZ VÁZQUEZ · ARCH LINUX · ZED",
+                      "content": "JOSÉ LUIS SÁNCHEZ VÁZQUEZ · DESIGNED & ENGINEERED BY ME.",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -16956,13 +16854,13 @@
                       "name": "Hero Content",
                       "width": 1280,
                       "height": 495,
-                      "gap": 40,
+                      "gap": 48,
                       "children": [
                         {
                           "type": "frame",
                           "id": "FzKET",
                           "name": "Identity",
-                          "width": 740,
+                          "width": 652,
                           "layout": "vertical",
                           "gap": 16,
                           "children": [
@@ -17312,6 +17210,35 @@
                                 },
                                 {
                                   "type": "frame",
+                                  "id": "ichKF",
+                                  "name": "Social",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "nbsFI",
+                                      "name": "Icon",
+                                      "width": 12,
+                                      "height": 12,
+                                      "icon": "linkedin",
+                                      "library": "lucide",
+                                      "fill": "$n-text-3"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Zvezz",
+                                      "name": "Label",
+                                      "fill": "$n-text-2",
+                                      "content": "LinkedIn",
+                                      "fontFamily": "$n-body",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
                                   "id": "K68N0",
                                   "name": "Social",
                                   "gap": 6,
@@ -17347,7 +17274,7 @@
                           "type": "frame",
                           "id": "u0bL7I",
                           "name": "Terminal Column",
-                          "width": 500,
+                          "width": 580,
                           "layout": "vertical",
                           "gap": 10,
                           "children": [
@@ -17356,7 +17283,7 @@
                               "id": "FpqRb",
                               "name": "Fastfetch Terminal",
                               "clip": true,
-                              "width": 500,
+                              "width": 580,
                               "fill": "#080808",
                               "cornerRadius": 3,
                               "stroke": "#292929",
@@ -17722,108 +17649,6 @@
                                             },
                                             {
                                               "type": "frame",
-                                              "id": "Z75ets",
-                                              "name": "KV Row",
-                                              "width": "fill_container",
-                                              "gap": 8,
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "id": "kQZXV",
-                                                  "name": "Key",
-                                                  "fill": "$n-accent-text",
-                                                  "textGrowth": "fixed-width",
-                                                  "width": 70,
-                                                  "content": "Location:",
-                                                  "fontFamily": "$n-mono",
-                                                  "fontSize": 8.5,
-                                                  "fontWeight": "normal"
-                                                },
-                                                {
-                                                  "type": "text",
-                                                  "id": "FP8Cq",
-                                                  "name": "Value",
-                                                  "fill": "$n-text-2",
-                                                  "textGrowth": "fixed-width",
-                                                  "width": "fill_container",
-                                                  "content": "Aguascalientes, MX",
-                                                  "lineHeight": 1.45,
-                                                  "fontFamily": "$n-mono",
-                                                  "fontSize": 8.5,
-                                                  "fontWeight": "normal"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "frame",
-                                              "id": "Ek15M",
-                                              "name": "KV Row",
-                                              "width": "fill_container",
-                                              "gap": 8,
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "id": "k86aF7",
-                                                  "name": "Key",
-                                                  "fill": "$n-accent-text",
-                                                  "textGrowth": "fixed-width",
-                                                  "width": 70,
-                                                  "content": "OS:",
-                                                  "fontFamily": "$n-mono",
-                                                  "fontSize": 8.5,
-                                                  "fontWeight": "normal"
-                                                },
-                                                {
-                                                  "type": "text",
-                                                  "id": "PYTW8",
-                                                  "name": "Value",
-                                                  "fill": "$n-text-2",
-                                                  "textGrowth": "fixed-width",
-                                                  "width": "fill_container",
-                                                  "content": "Arch Linux",
-                                                  "lineHeight": 1.45,
-                                                  "fontFamily": "$n-mono",
-                                                  "fontSize": 8.5,
-                                                  "fontWeight": "normal"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "frame",
-                                              "id": "h8oqrq",
-                                              "name": "KV Row",
-                                              "width": "fill_container",
-                                              "gap": 8,
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "id": "rlI1K",
-                                                  "name": "Key",
-                                                  "fill": "$n-accent-text",
-                                                  "textGrowth": "fixed-width",
-                                                  "width": 70,
-                                                  "content": "Editor:",
-                                                  "fontFamily": "$n-mono",
-                                                  "fontSize": 8.5,
-                                                  "fontWeight": "normal"
-                                                },
-                                                {
-                                                  "type": "text",
-                                                  "id": "RPBBr",
-                                                  "name": "Value",
-                                                  "fill": "$n-text-2",
-                                                  "textGrowth": "fixed-width",
-                                                  "width": "fill_container",
-                                                  "content": "Zed",
-                                                  "lineHeight": 1.45,
-                                                  "fontFamily": "$n-mono",
-                                                  "fontSize": 8.5,
-                                                  "fontWeight": "normal"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "frame",
                                               "id": "LFfiy",
                                               "name": "KV Row",
                                               "width": "fill_container",
@@ -17932,7 +17757,7 @@
                                       "type": "frame",
                                       "id": "CCi4H",
                                       "name": "Colour Swatches",
-                                      "gap": 3,
+                                      "gap": 4,
                                       "padding": [
                                         4,
                                         0,
@@ -17946,8 +17771,8 @@
                                           "id": "Lu77P",
                                           "name": "Swatch",
                                           "fill": "#1C1C1C",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         },
                                         {
                                           "type": "rectangle",
@@ -17955,8 +17780,8 @@
                                           "id": "buqFW",
                                           "name": "Swatch",
                                           "fill": "#E85A28",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         },
                                         {
                                           "type": "rectangle",
@@ -17964,8 +17789,8 @@
                                           "id": "b6YbX",
                                           "name": "Swatch",
                                           "fill": "#34D399",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         },
                                         {
                                           "type": "rectangle",
@@ -17973,8 +17798,8 @@
                                           "id": "B5YnO",
                                           "name": "Swatch",
                                           "fill": "#FBBF24",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         },
                                         {
                                           "type": "rectangle",
@@ -17982,8 +17807,8 @@
                                           "id": "jxmFQ",
                                           "name": "Swatch",
                                           "fill": "#38BDF8",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         },
                                         {
                                           "type": "rectangle",
@@ -17991,8 +17816,8 @@
                                           "id": "D8IJh",
                                           "name": "Swatch",
                                           "fill": "#5A5A5A",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         },
                                         {
                                           "type": "rectangle",
@@ -18000,8 +17825,8 @@
                                           "id": "p0GPpa",
                                           "name": "Swatch",
                                           "fill": "#22D3EE",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         },
                                         {
                                           "type": "rectangle",
@@ -18009,8 +17834,8 @@
                                           "id": "X5QZi",
                                           "name": "Swatch",
                                           "fill": "#F5F5F5",
-                                          "width": 10,
-                                          "height": 10
+                                          "width": 14,
+                                          "height": 14
                                         }
                                       ]
                                     },
@@ -18123,32 +17948,6 @@
                       "fill": "$n-border-strong",
                       "width": 16,
                       "height": 1
-                    },
-                    {
-                      "type": "text",
-                      "id": "Aj1Rj",
-                      "x": 80,
-                      "y": 808,
-                      "name": "Scroll Note",
-                      "fill": "$n-text-3",
-                      "content": "SCROLL / 02",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7.5,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.5
-                    },
-                    {
-                      "type": "text",
-                      "id": "Y1Uxk",
-                      "x": 1180,
-                      "y": 808,
-                      "name": "Grid Note",
-                      "fill": "$n-text-3",
-                      "content": "GRID 18 × 80 · CONTENT 1280",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 10,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.5
                     }
                   ]
                 }
@@ -19944,7 +19743,7 @@
                           "fill": "$n-text-2",
                           "textGrowth": "fixed-width",
                           "width": 560,
-                          "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Use the inquiry form or connect on GitHub.",
+                          "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Connect on LinkedIn or GitHub.",
                           "lineHeight": 1.7,
                           "fontFamily": "$n-body",
                           "fontSize": 16,
@@ -19978,7 +19777,7 @@
                               "id": "DeIpo",
                               "name": "Label",
                               "fill": "$n-canvas",
-                              "content": "Connect on GitHub",
+                              "content": "Connect on LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 13,
                               "fontWeight": "500"
@@ -20000,7 +19799,7 @@
                           "id": "YrZg1",
                           "name": "Channels",
                           "fill": "$n-text-3",
-                          "content": "The inquiry form arrives with the contact system.",
+                          "content": "LINKEDIN · GITHUB",
                           "fontFamily": "$n-mono",
                           "fontSize": 11,
                           "fontWeight": "normal",
@@ -20084,7 +19883,7 @@
                       "id": "k5mNT",
                       "name": "Note",
                       "fill": "$n-text-3",
-                      "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                      "content": "DESIGNED & ENGINEERED BY ME.",
                       "fontFamily": "$n-mono",
                       "fontSize": 10,
                       "fontWeight": "normal",
@@ -20110,7 +19909,7 @@
                           "id": "nshfu",
                           "name": "Title",
                           "fill": "$n-accent-text",
-                          "content": "SITE",
+                          "content": "// SITE",
                           "fontFamily": "$n-mono",
                           "fontSize": 10,
                           "fontWeight": "normal",
@@ -20180,11 +19979,21 @@
                           "id": "uimdZ",
                           "name": "Title",
                           "fill": "$n-accent-text",
-                          "content": "INDEX",
+                          "content": "// CONNECT",
                           "fontFamily": "$n-mono",
                           "fontSize": 10,
                           "fontWeight": "normal",
                           "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "Xn788",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "LinkedIn",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
                         },
                         {
                           "type": "text",
@@ -20888,6 +20697,35 @@
                     },
                     {
                       "type": "frame",
+                      "id": "zvher",
+                      "name": "Social",
+                      "gap": 5,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "nDmxu",
+                          "name": "Icon",
+                          "width": 11,
+                          "height": 11,
+                          "icon": "linkedin",
+                          "library": "lucide",
+                          "fill": "$n-text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vpUJI",
+                          "name": "Label",
+                          "fill": "$n-text-2",
+                          "content": "LinkedIn",
+                          "fontFamily": "$n-body",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
                       "id": "ZibsI",
                       "name": "Social",
                       "gap": 5,
@@ -21295,111 +21133,6 @@
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "wgzd3",
-                                  "name": "KV",
-                                  "width": "fill_container",
-                                  "gap": 8,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "B6YH91",
-                                      "name": "Key",
-                                      "fill": "$n-accent-text",
-                                      "textGrowth": "fixed-width",
-                                      "width": 66,
-                                      "content": "Location:",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8.5,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "ZSaID",
-                                      "name": "Value",
-                                      "fill": "$n-text-2",
-                                      "textGrowth": "fixed-width",
-                                      "width": "fill_container",
-                                      "content": "Aguascalientes, MX",
-                                      "lineHeight": 1.45,
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8.5,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "w9LHY",
-                                  "name": "KV",
-                                  "width": "fill_container",
-                                  "gap": 8,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "E5677S",
-                                      "name": "Key",
-                                      "fill": "$n-accent-text",
-                                      "textGrowth": "fixed-width",
-                                      "width": 66,
-                                      "content": "OS:",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8.5,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "Uqz1C",
-                                      "name": "Value",
-                                      "fill": "$n-text-2",
-                                      "textGrowth": "fixed-width",
-                                      "width": "fill_container",
-                                      "content": "Arch Linux",
-                                      "lineHeight": 1.45,
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8.5,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "BQ4WO",
-                                  "name": "KV",
-                                  "width": "fill_container",
-                                  "gap": 8,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "L2gWM",
-                                      "name": "Key",
-                                      "fill": "$n-accent-text",
-                                      "textGrowth": "fixed-width",
-                                      "width": 66,
-                                      "content": "Editor:",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8.5,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "k2Zh2e",
-                                      "name": "Value",
-                                      "fill": "$n-text-2",
-                                      "textGrowth": "fixed-width",
-                                      "width": "fill_container",
-                                      "content": "Zed",
-                                      "lineHeight": 1.45,
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8.5,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "P2303S",
                                   "name": "KV",
                                   "width": "fill_container",
@@ -21519,8 +21252,8 @@
                               "id": "fL2cK",
                               "name": "Swatch",
                               "fill": "#1C1C1C",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             },
                             {
                               "type": "rectangle",
@@ -21528,8 +21261,8 @@
                               "id": "E3eOM",
                               "name": "Swatch",
                               "fill": "#E85A28",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             },
                             {
                               "type": "rectangle",
@@ -21537,8 +21270,8 @@
                               "id": "XNEZB",
                               "name": "Swatch",
                               "fill": "#34D399",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             },
                             {
                               "type": "rectangle",
@@ -21546,8 +21279,8 @@
                               "id": "EZv8s",
                               "name": "Swatch",
                               "fill": "#FBBF24",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             },
                             {
                               "type": "rectangle",
@@ -21555,8 +21288,8 @@
                               "id": "q778jE",
                               "name": "Swatch",
                               "fill": "#38BDF8",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             },
                             {
                               "type": "rectangle",
@@ -21564,8 +21297,8 @@
                               "id": "wTvT0",
                               "name": "Swatch",
                               "fill": "#5A5A5A",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             },
                             {
                               "type": "rectangle",
@@ -21573,8 +21306,8 @@
                               "id": "lSJIy",
                               "name": "Swatch",
                               "fill": "#22D3EE",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             },
                             {
                               "type": "rectangle",
@@ -21582,8 +21315,8 @@
                               "id": "EMbbl",
                               "name": "Swatch",
                               "fill": "#F5F5F5",
-                              "width": 10,
-                              "height": 10
+                              "width": 14,
+                              "height": 14
                             }
                           ]
                         },
@@ -23269,7 +23002,7 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Use the inquiry form or connect on GitHub.",
+                  "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Connect on LinkedIn or GitHub.",
                   "lineHeight": 1.65,
                   "fontFamily": "$n-body",
                   "fontSize": 16,
@@ -23293,7 +23026,7 @@
                       "id": "O0gLDP",
                       "name": "Label",
                       "fill": "$n-canvas",
-                      "content": "Connect on GitHub",
+                      "content": "Connect on LinkedIn",
                       "fontFamily": "$n-body",
                       "fontSize": 12,
                       "fontWeight": "500"
@@ -23315,7 +23048,7 @@
                   "id": "dJEgn",
                   "name": "Channels",
                   "fill": "$n-text-3",
-                  "content": "The inquiry form arrives with the contact system.",
+                  "content": "LINKEDIN · GITHUB",
                   "fontFamily": "$n-mono",
                   "fontSize": 11,
                   "fontWeight": "normal",
@@ -23368,7 +23101,7 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": 738,
-                  "content": "About · Projects · Experience · Services · Contact · GitHub · Résumé · EN / ES",
+                  "content": "About · Projects · Experience · Services · Contact · LinkedIn · GitHub · Résumé · EN / ES",
                   "lineHeight": 1.5,
                   "fontFamily": "$n-mono",
                   "fontSize": 9,
@@ -23379,7 +23112,7 @@
                   "id": "d0G7G0",
                   "name": "Note",
                   "fill": "$n-text-3",
-                  "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                  "content": "DESIGNED & ENGINEERED BY ME.",
                   "fontFamily": "$n-mono",
                   "fontSize": 9,
                   "fontWeight": "normal",
@@ -24031,6 +23764,35 @@
                     },
                     {
                       "type": "frame",
+                      "id": "vlGVx",
+                      "name": "S",
+                      "gap": 5,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "FTeMB",
+                          "name": "I",
+                          "width": 11,
+                          "height": 11,
+                          "icon": "linkedin",
+                          "library": "lucide",
+                          "fill": "$n-text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "m3l85P",
+                          "name": "L",
+                          "fill": "$n-text-2",
+                          "content": "LinkedIn",
+                          "fontFamily": "$n-body",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
                       "id": "lcXFc",
                       "name": "S",
                       "gap": 5,
@@ -24399,111 +24161,6 @@
                                   "textGrowth": "fixed-width",
                                   "width": "fill_container",
                                   "content": "Universidad Politécnica de Aguascalientes",
-                                  "lineHeight": 1.55,
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "Mbk2g",
-                              "name": "KV",
-                              "width": "fill_container",
-                              "gap": 6,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "zIvaK",
-                                  "name": "K",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 60,
-                                  "content": "Location:",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "HMVXb",
-                                  "name": "V",
-                                  "fill": "$n-text-2",
-                                  "textGrowth": "fixed-width",
-                                  "width": "fill_container",
-                                  "content": "Aguascalientes, MX",
-                                  "lineHeight": 1.55,
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "gFBMY",
-                              "name": "KV",
-                              "width": "fill_container",
-                              "gap": 6,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "wjbmC",
-                                  "name": "K",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 60,
-                                  "content": "OS:",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "dG4tv",
-                                  "name": "V",
-                                  "fill": "$n-text-2",
-                                  "textGrowth": "fixed-width",
-                                  "width": "fill_container",
-                                  "content": "Arch Linux",
-                                  "lineHeight": 1.55,
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8.5,
-                                  "fontWeight": "normal"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "dwwL3",
-                              "name": "KV",
-                              "width": "fill_container",
-                              "gap": 6,
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "hxfp9",
-                                  "name": "K",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 60,
-                                  "content": "Editor:",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "sWwrL",
-                                  "name": "V",
-                                  "fill": "$n-text-2",
-                                  "textGrowth": "fixed-width",
-                                  "width": "fill_container",
-                                  "content": "Zed",
                                   "lineHeight": 1.55,
                                   "fontFamily": "$n-mono",
                                   "fontSize": 8.5,
@@ -26426,7 +26083,7 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Interested in software, systems, electronics and impossible ideas. Use the inquiry form or connect on GitHub.",
+                  "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Connect on LinkedIn or GitHub.",
                   "lineHeight": 1.6,
                   "fontFamily": "$n-body",
                   "fontSize": 16,
@@ -26452,7 +26109,7 @@
                       "id": "DVZPT",
                       "name": "L",
                       "fill": "$n-canvas",
-                      "content": "Connect on GitHub",
+                      "content": "Connect on LinkedIn",
                       "fontFamily": "$n-body",
                       "fontSize": 11,
                       "fontWeight": "500"
@@ -26474,7 +26131,7 @@
                   "id": "lT9B9",
                   "name": "Ch",
                   "fill": "$n-text-3",
-                  "content": "GITHUB",
+                  "content": "LINKEDIN · GITHUB",
                   "fontFamily": "$n-mono",
                   "fontSize": 6.5,
                   "fontWeight": "normal",
@@ -26527,7 +26184,7 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": 350,
-                  "content": "About · Projects · Experience · Services · Contact · GitHub · Résumé · EN / ES",
+                  "content": "About · Projects · Experience · Services · Contact · LinkedIn · GitHub · Résumé · EN / ES",
                   "lineHeight": 1.5,
                   "fontFamily": "$n-mono",
                   "fontSize": 9,
@@ -27214,6 +26871,34 @@
                     },
                     {
                       "type": "frame",
+                      "id": "XH2yB",
+                      "name": "Social",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "Ui3tA",
+                          "name": "I",
+                          "width": 10,
+                          "height": 10,
+                          "icon": "linkedin",
+                          "library": "lucide",
+                          "fill": "$n-text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fj855",
+                          "name": "T",
+                          "fill": "$n-text-2",
+                          "content": "LinkedIn",
+                          "fontFamily": "$n-body",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
                       "id": "z2uiGq",
                       "name": "Social",
                       "gap": 4,
@@ -27234,34 +26919,6 @@
                           "name": "T",
                           "fill": "$n-text-2",
                           "content": "Contact",
-                          "fontFamily": "$n-body",
-                          "fontSize": 9,
-                          "fontWeight": "normal"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "XH2yB",
-                      "name": "Social",
-                      "gap": 4,
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "Ui3tA",
-                          "name": "I",
-                          "width": 10,
-                          "height": 10,
-                          "icon": "mail",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
-                        },
-                        {
-                          "type": "text",
-                          "id": "Fj855",
-                          "name": "T",
-                          "fill": "$n-text-2",
-                          "content": "Email",
                           "fontFamily": "$n-body",
                           "fontSize": 9,
                           "fontWeight": "normal"
@@ -27341,7 +26998,7 @@
                           "type": "ref",
                           "ref": "FDEcU",
                           "name": "Ascii",
-                          "width": 262,
+                          "width": 80,
                           "descendants": {
                             "KWdig": {
                               "fontSize": 7
@@ -27372,25 +27029,166 @@
                         },
                         {
                           "type": "text",
-                          "id": "lAWQh",
+                          "id": "F55tmH",
                           "name": "L",
                           "fill": "$n-text-2",
-                          "content": "OS     Arch Linux · Zed",
+                          "textGrowth": "fixed-width",
+                          "width": 262,
+                          "content": "Alias LobiLux",
+                          "lineHeight": 1.4,
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
+                          "fontWeight": "normal"
                         },
                         {
                           "type": "text",
-                          "id": "h2SRN",
+                          "id": "mtY8L",
                           "name": "L",
                           "fill": "$n-text-2",
-                          "content": "Status always learning",
+                          "textGrowth": "fixed-width",
+                          "width": 262,
+                          "content": "Role Software Development Intern",
+                          "lineHeight": 1.4,
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bKIak",
+                          "name": "L",
+                          "fill": "$n-text-2",
+                          "textGrowth": "fixed-width",
+                          "width": 262,
+                          "content": "Education Computer Systems Eng. 2023—2027 (Expected)",
+                          "lineHeight": 1.4,
+                          "fontFamily": "$n-mono",
+                          "fontSize": 7,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "l7LIf",
+                          "name": "L",
+                          "fill": "$n-text-2",
+                          "textGrowth": "fixed-width",
+                          "width": 262,
+                          "content": "University Universidad Politécnica de Aguascalientes",
+                          "lineHeight": 1.4,
+                          "fontFamily": "$n-mono",
+                          "fontSize": 7,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wG4nE",
+                          "name": "L",
+                          "fill": "$n-text-2",
+                          "textGrowth": "fixed-width",
+                          "width": 262,
+                          "content": "Focus Full-stack & systems",
+                          "lineHeight": 1.4,
+                          "fontFamily": "$n-mono",
+                          "fontSize": 7,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WbHtN",
+                          "name": "L",
+                          "fill": "$n-text-2",
+                          "textGrowth": "fixed-width",
+                          "width": 262,
+                          "content": "Interests Security · electronics · architecture",
+                          "lineHeight": 1.4,
+                          "fontFamily": "$n-mono",
+                          "fontSize": 7,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "N1Wtn",
+                          "name": "L",
+                          "fill": "$n-text-2",
+                          "textGrowth": "fixed-width",
+                          "width": 262,
+                          "content": "Status Always learning",
+                          "lineHeight": 1.4,
+                          "fontFamily": "$n-mono",
+                          "fontSize": 7,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "glSov",
+                          "name": "Swatches",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "TQEkk",
+                              "name": "Swatch",
+                              "fill": "#1C1C1C",
+                              "width": 14,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "oQT5I",
+                              "name": "Swatch",
+                              "fill": "#E85A28",
+                              "width": 14,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "cpFVf",
+                              "name": "Swatch",
+                              "fill": "#34D399",
+                              "width": 14,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "s6wT7",
+                              "name": "Swatch",
+                              "fill": "#FBBF24",
+                              "width": 14,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "SFeIt",
+                              "name": "Swatch",
+                              "fill": "#38BDF8",
+                              "width": 14,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "G5FOzK",
+                              "name": "Swatch",
+                              "fill": "#5A5A5A",
+                              "width": 14,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "wiNpV",
+                              "name": "Swatch",
+                              "fill": "#22D3EE",
+                              "width": 14,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "P7eQ1",
+                              "name": "Swatch",
+                              "fill": "#F5F5F5",
+                              "width": 14,
+                              "height": 14
+                            }
+                          ]
                         },
                         {
                           "type": "frame",
@@ -28493,7 +28291,7 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": 280,
-                  "content": "Interested in software, systems, electronics and impossible ideas. Use the inquiry form or connect on GitHub.",
+                  "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Connect on LinkedIn or GitHub.",
                   "lineHeight": 1.55,
                   "fontFamily": "$n-body",
                   "fontSize": 16,
@@ -28518,7 +28316,7 @@
                       "id": "WlC2x",
                       "name": "T",
                       "fill": "$n-canvas",
-                      "content": "Connect on GitHub",
+                      "content": "Connect on LinkedIn",
                       "fontFamily": "$n-body",
                       "fontSize": 11,
                       "fontWeight": "500"
@@ -28540,7 +28338,7 @@
                   "id": "rJYho",
                   "name": "L",
                   "fill": "$n-text-3",
-                  "content": "GITHUB",
+                  "content": "LINKEDIN · GITHUB",
                   "fontFamily": "$n-mono",
                   "fontSize": 6.5,
                   "fontWeight": "normal",
@@ -28603,7 +28401,7 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": 280,
-                  "content": "About · Projects · Experience · Services · Contact · GitHub · Résumé · EN / ES",
+                  "content": "About · Projects · Experience · Services · Contact · LinkedIn · GitHub · Résumé · EN / ES",
                   "lineHeight": 1.5,
                   "fontFamily": "$n-mono",
                   "fontSize": 8,
@@ -29189,13 +28987,13 @@
                   "name": "Hero Content",
                   "width": 1280,
                   "height": 495,
-                  "gap": 40,
+                  "gap": 48,
                   "children": [
                     {
                       "type": "frame",
                       "id": "RlnYa",
                       "name": "Identity",
-                      "width": 740,
+                      "width": 652,
                       "layout": "vertical",
                       "gap": 16,
                       "children": [
@@ -29608,7 +29406,7 @@
                       "type": "frame",
                       "id": "Jgg1A",
                       "name": "Terminal Column",
-                      "width": 500,
+                      "width": 580,
                       "layout": "vertical",
                       "gap": 10,
                       "children": [
@@ -29617,7 +29415,7 @@
                           "id": "R5xWKv",
                           "name": "Fastfetch Terminal",
                           "clip": true,
-                          "width": 500,
+                          "width": 580,
                           "fill": "#080808",
                           "cornerRadius": 3,
                           "stroke": "#292929",
@@ -29983,108 +29781,6 @@
                                         },
                                         {
                                           "type": "frame",
-                                          "id": "s9dluv",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "YjzW6",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "Location:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "uvHZb",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Aguascalientes, MX",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "i0Jeg",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "yJt3c",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "OS:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "W5SLou",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Arch Linux",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "lxYsn",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "qwyIZ",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "Editor:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "dG5LH",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Zed",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
                                           "id": "BjU1O",
                                           "name": "KV Row",
                                           "width": "fill_container",
@@ -30193,7 +29889,7 @@
                                   "type": "frame",
                                   "id": "Zdmw0",
                                   "name": "Colour Swatches",
-                                  "gap": 3,
+                                  "gap": 4,
                                   "padding": [
                                     4,
                                     0,
@@ -30207,8 +29903,8 @@
                                       "id": "WJ6Xc",
                                       "name": "Swatch",
                                       "fill": "#1C1C1C",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -30216,8 +29912,8 @@
                                       "id": "URh1g",
                                       "name": "Swatch",
                                       "fill": "#E85A28",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -30225,8 +29921,8 @@
                                       "id": "DhcTK",
                                       "name": "Swatch",
                                       "fill": "#34D399",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -30234,8 +29930,8 @@
                                       "id": "R9aHN",
                                       "name": "Swatch",
                                       "fill": "#FBBF24",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -30243,8 +29939,8 @@
                                       "id": "tjX66",
                                       "name": "Swatch",
                                       "fill": "#38BDF8",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -30252,8 +29948,8 @@
                                       "id": "tEnil",
                                       "name": "Swatch",
                                       "fill": "#5A5A5A",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -30261,8 +29957,8 @@
                                       "id": "F1SGT",
                                       "name": "Swatch",
                                       "fill": "#22D3EE",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -30270,8 +29966,8 @@
                                       "id": "g1SQtS",
                                       "name": "Swatch",
                                       "fill": "#F5F5F5",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     }
                                   ]
                                 },
@@ -30384,32 +30080,6 @@
                   "fill": "$n-border-strong",
                   "width": 16,
                   "height": 1
-                },
-                {
-                  "type": "text",
-                  "id": "bv6Lj",
-                  "x": 80,
-                  "y": 988,
-                  "name": "Scroll Note",
-                  "fill": "$n-text-3",
-                  "content": "SCROLL / 02",
-                  "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
-                  "fontWeight": "normal",
-                  "letterSpacing": 0.5
-                },
-                {
-                  "type": "text",
-                  "id": "XD6Kt",
-                  "x": 1705,
-                  "y": 988,
-                  "name": "Grid Note",
-                  "fill": "$n-text-3",
-                  "content": "GRID 18 × 80 · CONTENT 1280",
-                  "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
-                  "fontWeight": "normal",
-                  "letterSpacing": 0.5
                 }
               ]
             }
@@ -30970,13 +30640,13 @@
                   "name": "Hero Content",
                   "width": 1206,
                   "height": 495,
-                  "gap": 40,
+                  "gap": 48,
                   "children": [
                     {
                       "type": "frame",
                       "id": "D0rQDt",
                       "name": "Identity",
-                      "width": 740,
+                      "width": 578,
                       "layout": "vertical",
                       "gap": 16,
                       "children": [
@@ -31389,7 +31059,7 @@
                       "type": "frame",
                       "id": "glkcp",
                       "name": "Terminal Column",
-                      "width": 500,
+                      "width": 580,
                       "layout": "vertical",
                       "gap": 10,
                       "children": [
@@ -31398,7 +31068,7 @@
                           "id": "e8hxIV",
                           "name": "Fastfetch Terminal",
                           "clip": true,
-                          "width": 500,
+                          "width": 580,
                           "fill": "#080808",
                           "cornerRadius": 3,
                           "stroke": "#292929",
@@ -31764,108 +31434,6 @@
                                         },
                                         {
                                           "type": "frame",
-                                          "id": "E62vR",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "SgYHr",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "Location:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "JHYg2",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Aguascalientes, MX",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "c9a3VM",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "dAgbr",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "OS:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "eSxzc",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Arch Linux",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "X3LTx",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "nQdwV",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "Editor:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "lh1l1",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Zed",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
                                           "id": "sQoL7",
                                           "name": "KV Row",
                                           "width": "fill_container",
@@ -31974,7 +31542,7 @@
                                   "type": "frame",
                                   "id": "WC6YB",
                                   "name": "Colour Swatches",
-                                  "gap": 3,
+                                  "gap": 4,
                                   "padding": [
                                     4,
                                     0,
@@ -31988,8 +31556,8 @@
                                       "id": "k82v7",
                                       "name": "Swatch",
                                       "fill": "#1C1C1C",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -31997,8 +31565,8 @@
                                       "id": "RDQg2",
                                       "name": "Swatch",
                                       "fill": "#E85A28",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -32006,8 +31574,8 @@
                                       "id": "NNtet",
                                       "name": "Swatch",
                                       "fill": "#34D399",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -32015,8 +31583,8 @@
                                       "id": "F3kMSk",
                                       "name": "Swatch",
                                       "fill": "#FBBF24",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -32024,8 +31592,8 @@
                                       "id": "gDHqe",
                                       "name": "Swatch",
                                       "fill": "#38BDF8",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -32033,8 +31601,8 @@
                                       "id": "ZbB0V",
                                       "name": "Swatch",
                                       "fill": "#5A5A5A",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -32042,8 +31610,8 @@
                                       "id": "R6bQYW",
                                       "name": "Swatch",
                                       "fill": "#22D3EE",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -32051,8 +31619,8 @@
                                       "id": "JwBXa",
                                       "name": "Swatch",
                                       "fill": "#F5F5F5",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     }
                                   ]
                                 },
@@ -32165,32 +31733,6 @@
                   "fill": "$n-border-strong",
                   "width": 16,
                   "height": 1
-                },
-                {
-                  "type": "text",
-                  "id": "n2nNN",
-                  "x": 80,
-                  "y": 676,
-                  "name": "Scroll Note",
-                  "fill": "$n-text-3",
-                  "content": "SCROLL / 02",
-                  "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
-                  "fontWeight": "normal",
-                  "letterSpacing": 0.5
-                },
-                {
-                  "type": "text",
-                  "id": "ojqvx",
-                  "x": 1151,
-                  "y": 676,
-                  "name": "Grid Note",
-                  "fill": "$n-text-3",
-                  "content": "GRID 18 × 80 · CONTENT 1280",
-                  "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
-                  "fontWeight": "normal",
-                  "letterSpacing": 0.5
                 }
               ]
             }
@@ -32753,13 +32295,13 @@
                   "name": "Hero Content",
                   "width": 1120,
                   "height": 495,
-                  "gap": 40,
+                  "gap": 48,
                   "children": [
                     {
                       "type": "frame",
                       "id": "xmsAU",
                       "name": "Identity",
-                      "width": 640,
+                      "width": 572,
                       "layout": "vertical",
                       "gap": 16,
                       "children": [
@@ -33172,7 +32714,7 @@
                       "type": "frame",
                       "id": "w4lfv7",
                       "name": "Terminal Column",
-                      "width": 440,
+                      "width": 500,
                       "layout": "vertical",
                       "gap": 10,
                       "children": [
@@ -33181,7 +32723,7 @@
                           "id": "YKWk7",
                           "name": "Fastfetch Terminal",
                           "clip": true,
-                          "width": 440,
+                          "width": 500,
                           "fill": "#080808",
                           "cornerRadius": 3,
                           "stroke": "#292929",
@@ -33547,108 +33089,6 @@
                                         },
                                         {
                                           "type": "frame",
-                                          "id": "WasOA",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "bg2R5",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "Location:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "V7MBc",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Aguascalientes, MX",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "TiiWs",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "XhbKl",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "OS:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "ia7Ui",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Arch Linux",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "S4Oq9",
-                                          "name": "KV Row",
-                                          "width": "fill_container",
-                                          "gap": 8,
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "id": "f1V7Sl",
-                                              "name": "Key",
-                                              "fill": "$n-accent-text",
-                                              "textGrowth": "fixed-width",
-                                              "width": 70,
-                                              "content": "Editor:",
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            },
-                                            {
-                                              "type": "text",
-                                              "id": "P8WwX",
-                                              "name": "Value",
-                                              "fill": "$n-text-2",
-                                              "textGrowth": "fixed-width",
-                                              "width": "fill_container",
-                                              "content": "Zed",
-                                              "lineHeight": 1.45,
-                                              "fontFamily": "$n-mono",
-                                              "fontSize": 8.5,
-                                              "fontWeight": "normal"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
                                           "id": "LVo8q",
                                           "name": "KV Row",
                                           "width": "fill_container",
@@ -33757,7 +33197,7 @@
                                   "type": "frame",
                                   "id": "n56xK",
                                   "name": "Colour Swatches",
-                                  "gap": 3,
+                                  "gap": 4,
                                   "padding": [
                                     4,
                                     0,
@@ -33771,8 +33211,8 @@
                                       "id": "H0Jw3o",
                                       "name": "Swatch",
                                       "fill": "#1C1C1C",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -33780,8 +33220,8 @@
                                       "id": "xDMrE",
                                       "name": "Swatch",
                                       "fill": "#E85A28",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -33789,8 +33229,8 @@
                                       "id": "S4DDm",
                                       "name": "Swatch",
                                       "fill": "#34D399",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -33798,8 +33238,8 @@
                                       "id": "uklLl",
                                       "name": "Swatch",
                                       "fill": "#FBBF24",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -33807,8 +33247,8 @@
                                       "id": "RAMF0",
                                       "name": "Swatch",
                                       "fill": "#38BDF8",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -33816,8 +33256,8 @@
                                       "id": "E8Vwpv",
                                       "name": "Swatch",
                                       "fill": "#5A5A5A",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -33825,8 +33265,8 @@
                                       "id": "ryMFl",
                                       "name": "Swatch",
                                       "fill": "#22D3EE",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     },
                                     {
                                       "type": "rectangle",
@@ -33834,8 +33274,8 @@
                                       "id": "ILW55",
                                       "name": "Swatch",
                                       "fill": "#F5F5F5",
-                                      "width": 10,
-                                      "height": 10
+                                      "width": 14,
+                                      "height": 14
                                     }
                                   ]
                                 },
@@ -33948,32 +33388,6 @@
                   "fill": "$n-border-strong",
                   "width": 16,
                   "height": 1
-                },
-                {
-                  "type": "text",
-                  "id": "TuNLR",
-                  "x": 80,
-                  "y": 628,
-                  "name": "Scroll Note",
-                  "fill": "$n-text-3",
-                  "content": "SCROLL / 02",
-                  "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
-                  "fontWeight": "normal",
-                  "letterSpacing": 0.5
-                },
-                {
-                  "type": "text",
-                  "id": "MgKEq",
-                  "x": 1065,
-                  "y": 628,
-                  "name": "Grid Note",
-                  "fill": "$n-text-3",
-                  "content": "GRID 18 × 80 · CONTENT 1280",
-                  "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
-                  "fontWeight": "normal",
-                  "letterSpacing": 0.5
                 }
               ]
             }
@@ -34298,8 +33712,8 @@
                                   "id": "QOgwM",
                                   "name": "Swatch",
                                   "fill": "#1C1C1C",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 },
                                 {
                                   "type": "rectangle",
@@ -34307,8 +33721,8 @@
                                   "id": "AFy8d",
                                   "name": "Swatch",
                                   "fill": "#E85A28",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 },
                                 {
                                   "type": "rectangle",
@@ -34316,8 +33730,8 @@
                                   "id": "sUGI0",
                                   "name": "Swatch",
                                   "fill": "#34D399",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 },
                                 {
                                   "type": "rectangle",
@@ -34325,8 +33739,8 @@
                                   "id": "t7R5kq",
                                   "name": "Swatch",
                                   "fill": "#FBBF24",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 },
                                 {
                                   "type": "rectangle",
@@ -34334,8 +33748,8 @@
                                   "id": "XAYoF",
                                   "name": "Swatch",
                                   "fill": "#38BDF8",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 },
                                 {
                                   "type": "rectangle",
@@ -34343,8 +33757,8 @@
                                   "id": "qAbKL",
                                   "name": "Swatch",
                                   "fill": "#5A5A5A",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 },
                                 {
                                   "type": "rectangle",
@@ -34352,8 +33766,8 @@
                                   "id": "Eumga",
                                   "name": "Swatch",
                                   "fill": "#22D3EE",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 },
                                 {
                                   "type": "rectangle",
@@ -34361,8 +33775,8 @@
                                   "id": "AKhzM",
                                   "name": "Swatch",
                                   "fill": "#F5F5F5",
-                                  "width": 12,
-                                  "height": 12
+                                  "width": 14,
+                                  "height": 14
                                 }
                               ]
                             },
@@ -42681,7 +42095,7 @@
                           "id": "McYnx",
                           "name": "Tag",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -42708,7 +42122,7 @@
                               "id": "wiPc6",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -42779,7 +42193,7 @@
                               "id": "YZYsQ",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -42854,17 +42268,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "vmWmP",
-                      "name": "S",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -44137,7 +43540,7 @@
                           "id": "Rqf0S",
                           "name": "Tag",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -44164,7 +43567,7 @@
                               "id": "gS7fO",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -44235,7 +43638,7 @@
                               "id": "Y5ub4N",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -44310,17 +43713,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "OyAhq",
-                      "name": "S",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -45458,7 +44850,7 @@
                           "id": "LT2Fm",
                           "name": "Tag",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -45485,7 +44877,7 @@
                               "id": "K1EUX",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -45556,7 +44948,7 @@
                               "id": "lcjjt",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -45631,17 +45023,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "F0H4j",
-                      "name": "S",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -46439,7 +45820,7 @@
                           "id": "ofe7n",
                           "name": "Tag",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -46466,7 +45847,7 @@
                               "id": "TlLOe",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -46537,7 +45918,7 @@
                               "id": "Wt0Cc",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -46612,17 +45993,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "OhgLk",
-                      "name": "S",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -47413,7 +46783,7 @@
                           "id": "HgihS",
                           "name": "Tag",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -47440,7 +46810,7 @@
                               "id": "jL4ej",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -47511,7 +46881,7 @@
                               "id": "FNA2z",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -47586,17 +46956,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "ElOFi",
-                      "name": "S",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -48226,7 +47585,7 @@
                           "id": "g7YdG",
                           "name": "Tag",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -48253,7 +47612,7 @@
                               "id": "ijAeV",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -48324,7 +47683,7 @@
                               "id": "V6N0w",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -48399,17 +47758,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "zzZAi",
-                      "name": "S",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -49281,7 +48629,7 @@
                           "id": "LkAVp",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -49308,7 +48656,7 @@
                               "id": "ptPVj",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -49379,7 +48727,7 @@
                               "id": "q142Fj",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -49454,17 +48802,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "aRfOJ",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -50329,7 +49666,7 @@
                           "id": "cBEXz",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -50356,7 +49693,7 @@
                               "id": "K7FwI",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -50427,7 +49764,7 @@
                               "id": "m0BGaJ",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -50502,17 +49839,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "y3Ll3",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -51236,7 +50562,7 @@
                           "id": "j7vzP",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -51263,7 +50589,7 @@
                               "id": "pJ2eY",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -51334,7 +50660,7 @@
                               "id": "M3pY0v",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -51409,17 +50735,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "eeWrE",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -53966,7 +53281,7 @@
                           "id": "wlpbN",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -53993,7 +53308,7 @@
                               "id": "GiADo",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -54064,7 +53379,7 @@
                               "id": "d90MQ3",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -54139,17 +53454,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "F7aHYT",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -56645,7 +55949,7 @@
                           "id": "azDqe",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -56672,7 +55976,7 @@
                               "id": "bqOTB",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -56743,7 +56047,7 @@
                               "id": "BZZxC",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -56818,17 +56122,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "H7c8m",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -59150,7 +58443,7 @@
                           "id": "k4NklQ",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -59177,7 +58470,7 @@
                               "id": "p8aL6",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -59248,7 +58541,7 @@
                               "id": "f2xtjT",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -59323,17 +58616,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "Uyvh8",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -60722,7 +60004,7 @@
                           "id": "b7bnA",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -60749,7 +60031,7 @@
                               "id": "Z8coTN",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -60820,7 +60102,7 @@
                               "id": "O8zRaR",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -60895,17 +60177,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "KP7ka",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -62303,7 +61574,7 @@
                           "id": "mPHTM",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -62330,7 +61601,7 @@
                               "id": "GAI9D",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -62401,7 +61672,7 @@
                               "id": "RbAdR",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -62476,17 +61747,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "FLo6M",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -63664,7 +62924,7 @@
                           "id": "wJfVk",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -63691,7 +62951,7 @@
                               "id": "zPhes",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -63762,7 +63022,7 @@
                               "id": "tlidC",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -63837,17 +63097,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "r4VO1i",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -65100,7 +64349,7 @@
                           "id": "l2M5f",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -65127,7 +64376,7 @@
                               "id": "lO4Wl",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -65198,7 +64447,7 @@
                               "id": "hIVBX",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -65273,17 +64522,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "O28Gz",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -66529,7 +65767,7 @@
                           "id": "HemGK",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -66556,7 +65794,7 @@
                               "id": "R9Mzb9",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -66627,7 +65865,7 @@
                               "id": "DsCuu",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -66702,17 +65940,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "D6OIv",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -67775,7 +67002,7 @@
                           "id": "osSId",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -67802,7 +67029,7 @@
                               "id": "dc9KV",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -67873,7 +67100,7 @@
                               "id": "KOzTT",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -67948,17 +67175,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "jl27R",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -69134,7 +68350,7 @@
                           "id": "krPFJ",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -69161,7 +68377,7 @@
                               "id": "abwQG",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -69232,7 +68448,7 @@
                               "id": "qVDRw",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -69307,17 +68523,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "fXFuz",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -70494,7 +69699,7 @@
                           "id": "p33BK",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -70521,7 +69726,7 @@
                               "id": "PwPLr",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -70592,7 +69797,7 @@
                               "id": "Tp31B",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -70667,17 +69872,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "x4JttP",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -71695,7 +70889,7 @@
                           "id": "VDNNv",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -71722,7 +70916,7 @@
                               "id": "mi0bY",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -71793,7 +70987,7 @@
                               "id": "i4644E",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -71868,17 +71062,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "tZ89y",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -72919,7 +72102,7 @@
                           "id": "bMrjz",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -72946,7 +72129,7 @@
                               "id": "tZbLU",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -73017,7 +72200,7 @@
                               "id": "U85kP",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -73092,17 +72275,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "S5iM4",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -74154,7 +73326,7 @@
                           "id": "R3JZqL",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -74181,7 +73353,7 @@
                               "id": "ulxcA",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -74252,7 +73424,7 @@
                               "id": "o5DfDB",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -74327,17 +73499,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "uNq1R",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -75271,7 +74432,7 @@
                           "id": "a1tURp",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -75298,7 +74459,7 @@
                               "id": "Y7coZ0",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -75369,7 +74530,7 @@
                               "id": "tVOlL",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -75444,17 +74605,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "O1w6Dc",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -76393,7 +75543,7 @@
                           "id": "MHqjw",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -76420,7 +75570,7 @@
                               "id": "ktksC",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -76491,7 +75641,7 @@
                               "id": "w4xTt7",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -76566,17 +75716,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "FWV1g",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -77508,7 +76647,7 @@
                           "id": "enQ6i",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -77535,7 +76674,7 @@
                               "id": "yK3NM",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -77606,7 +76745,7 @@
                               "id": "z8S0I4",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -77681,17 +76820,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "e196cG",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -78428,7 +77556,7 @@
                           "id": "CprFM",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -78455,7 +77583,7 @@
                               "id": "YHfgl",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -78526,7 +77654,7 @@
                               "id": "X1DpI",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -78601,17 +77729,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "U6MAyz",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -79412,7 +78529,7 @@
                           "id": "AXx54",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -79439,7 +78556,7 @@
                               "id": "W6hjz0",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -79510,7 +78627,7 @@
                               "id": "FsGdl",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -79585,17 +78702,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "l9eXY",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -80396,7 +79502,7 @@
                           "id": "Y5iDk",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -80423,7 +79529,7 @@
                               "id": "hsUEf",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -80494,7 +79600,7 @@
                               "id": "SzvZt",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -80569,17 +79675,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "upyMi",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -81221,7 +80316,7 @@
                           "id": "oLU2j",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -81248,7 +80343,7 @@
                               "id": "L5wYiQ",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -81319,7 +80414,7 @@
                               "id": "V4nYLW",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -81394,17 +80489,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "v0wcH0",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -82627,7 +81711,7 @@
                           "id": "VTL8c",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -82654,7 +81738,7 @@
                               "id": "Fjgpp",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -82725,7 +81809,7 @@
                               "id": "zQuXC",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -82800,17 +81884,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "PaARq",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -84026,7 +83099,7 @@
                           "id": "lJdDj",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -84053,7 +83126,7 @@
                               "id": "goWmq",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -84124,7 +83197,7 @@
                               "id": "l3vInb",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -84199,17 +83272,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "gdcFy",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -85262,7 +84324,7 @@
                           "id": "tn6Hp",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -85289,7 +84351,7 @@
                               "id": "hg9Es",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -85360,7 +84422,7 @@
                               "id": "P0X80B",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -85435,17 +84497,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "nyfvA",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -86275,7 +85326,7 @@
                           "id": "M0iZn",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -86302,7 +85353,7 @@
                               "id": "j9anJ",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -86373,7 +85424,7 @@
                               "id": "PPkHQ",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -86448,17 +85499,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "CUwcR",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -87284,7 +86324,7 @@
                           "id": "n5w91",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -87311,7 +86351,7 @@
                               "id": "c2uHsw",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -87382,7 +86422,7 @@
                               "id": "AVEIL",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -87457,17 +86497,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "J32m2l",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -88134,7 +87163,7 @@
                           "id": "VbHKI",
                           "name": "T",
                           "fill": "$n-text-3",
-                          "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
+                          "content": "DESIGNED & ENGINEERED BY ME.",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -88161,7 +87190,7 @@
                               "id": "W5RQSS",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "SITE",
+                              "content": "// SITE",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -88232,7 +87261,7 @@
                               "id": "teWLV",
                               "name": "L",
                               "fill": "$n-text-3",
-                              "content": "INDEX",
+                              "content": "// CONNECT",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -88307,17 +87336,6 @@
                       "name": "C",
                       "fill": "$n-text-3",
                       "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "Vs11J",
-                      "name": "V",
-                      "fill": "$n-text-3",
-                      "content": "v2.0",
                       "fontFamily": "$n-mono",
                       "fontSize": 7,
                       "fontWeight": "normal",
@@ -92350,17 +91368,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "text",
-              "id": "LGX4e",
-              "name": "Foot",
-              "fill": "$n-text-3",
-              "content": "BACKUP — untitled — pre-consolidation backup 2026-12-05.pen · NAMED CHECKPOINT — LobiLux — Portfolio Design v2.0.pen · NO IMPLEMENTATION STARTED",
-              "fontFamily": "$n-mono",
-              "fontSize": 7,
-              "fontWeight": "normal",
-              "letterSpacing": 0.3
             }
           ]
         },

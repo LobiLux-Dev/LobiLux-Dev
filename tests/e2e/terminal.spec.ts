@@ -1,4 +1,6 @@
 import { expect, test } from '@playwright/test';
+import fs from 'node:fs';
+import path from 'node:path';
 
 test.describe('terminal island', () => {
   test.beforeEach(async ({ page }) => {
@@ -6,12 +8,118 @@ test.describe('terminal island', () => {
     await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
   });
 
-  test('server-renders the initial fastfetch identity and exact L mark', async ({ page }) => {
+  test('server-renders the refined fastfetch identity and exact L mark', async ({ page }) => {
     await expect(page.getByRole('log')).toContainText('José Luis Sánchez Vázquez');
     await expect(page.getByRole('log')).toContainText('Software Development Intern');
     await expect(page.locator('.terminal__mark')).toHaveText(
       '██\n██\n██\n██\n██\n██\n████████\n████████',
     );
+    const labels = await page.locator('.terminal__identity dt').allTextContents();
+    expect(labels).toEqual([
+      'Name:',
+      'Alias:',
+      'Role:',
+      'Education:',
+      'University:',
+      'Focus:',
+      'Interests:',
+      'Status:',
+    ]);
+    expect(labels).not.toContain('Location:');
+    expect(labels).not.toContain('OS:');
+    expect(labels).not.toContain('Editor:');
+  });
+
+  test('keeps the terminal wide, readable, and complete', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    const terminal = page.locator('.hero-terminal');
+    const box = await terminal.boundingBox();
+    expect(box?.width).toBeGreaterThanOrEqual(560);
+    expect(box?.width).toBeLessThanOrEqual(600);
+
+    const values = await page.locator('.terminal__identity dd').evaluateAll((nodes) =>
+      nodes.map((node) => ({
+        text: node.textContent,
+        scrollWidth: node.scrollWidth,
+        clientWidth: node.clientWidth,
+        whiteSpace: getComputedStyle(node).whiteSpace,
+        textOverflow: getComputedStyle(node).textOverflow,
+      })),
+    );
+    for (const value of values) {
+      expect(value.scrollWidth).toBeLessThanOrEqual(value.clientWidth + 1);
+      expect(value.whiteSpace).not.toBe('nowrap');
+      expect(value.textOverflow).not.toBe('ellipsis');
+    }
+
+    const swatches = page.locator('.terminal__swatch');
+    await expect(swatches).toHaveCount(8);
+    const boxes = await swatches.evaluateAll((nodes) =>
+      nodes.map((node) => {
+        const rect = node.getBoundingClientRect();
+        return { top: rect.top, width: rect.width, height: rect.height };
+      }),
+    );
+    expect(new Set(boxes.map((swatch) => Math.round(swatch.top))).size).toBe(1);
+    for (const swatch of boxes) {
+      expect(swatch.width).toBeGreaterThanOrEqual(14);
+      expect(swatch.height).toBeGreaterThanOrEqual(14);
+    }
+
+    await expect(page.locator('.terminal__hint')).toHaveText(
+      'Type help to discover available commands.',
+    );
+    await expect(page.locator('.terminal__cursor')).toHaveCount(0);
+    await expect(page.locator('.terminal__caret')).toBeVisible();
+    expect(
+      await page
+        .getByLabel('Terminal command')
+        .evaluate((element: HTMLInputElement) => getComputedStyle(element).caretColor),
+    ).toBe('rgba(0, 0, 0, 0)');
+
+    const input = page.getByLabel('Terminal command');
+    const caret = page.locator('.terminal__caret');
+    const emptyCaret = await caret.boundingBox();
+    await input.focus();
+    expect(await input.evaluate((element: HTMLInputElement) => element.selectionStart)).toBe(0);
+    await input.fill('fastfetch');
+    expect(await input.evaluate((element: HTMLInputElement) => element.selectionStart)).toBe(9);
+    const typedCaret = await caret.boundingBox();
+    expect(typedCaret?.x ?? 0).toBeGreaterThan(emptyCaret?.x ?? 0);
+    await input.press('Home');
+    const homeCaret = await caret.boundingBox();
+    expect(Math.abs((homeCaret?.x ?? 0) - (emptyCaret?.x ?? 0))).toBeLessThan(2);
+    await input.press('End');
+    const endCaret = await caret.boundingBox();
+    expect(endCaret?.x ?? 0).toBeGreaterThan(homeCaret?.x ?? 0);
+    await input.press('Control+a');
+    await expect(caret).toHaveCount(0);
+  });
+
+  test('captures terminal states for visual review', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    const dir = path.join('test-results', 'terminal');
+    fs.mkdirSync(dir, { recursive: true });
+    const terminal = page.locator('.terminal');
+    const input = page.getByLabel('Terminal command');
+
+    await terminal.screenshot({ path: path.join(dir, 'initial-en.png') });
+    await input.focus();
+    await terminal.screenshot({ path: path.join(dir, 'empty-prompt-en.png') });
+    await input.fill('fast');
+    await terminal.screenshot({ path: path.join(dir, 'typed-en.png') });
+    await input.fill('help');
+    await input.press('Enter');
+    await terminal.screenshot({ path: path.join(dir, 'executed-en.png') });
+
+    await page.goto('/es');
+    await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
+    await page.locator('.terminal').screenshot({ path: path.join(dir, 'initial-es.png') });
+
+    await page.setViewportSize({ width: 320, height: 900 });
+    await page.goto('/');
+    await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
+    await page.locator('.terminal').screenshot({ path: path.join(dir, 'mobile-320.png') });
   });
 
   test('runs allowlisted commands and keeps output bounded', async ({ page }) => {
@@ -68,11 +176,21 @@ test.describe('terminal island', () => {
     await expect(output).toContainText('José Luis Sánchez Vázquez');
   });
 
+  test('exposes LinkedIn and GitHub from the contact command', async ({ page }) => {
+    const input = page.getByLabel('Terminal command');
+    await input.fill('contact');
+    await input.press('Enter');
+    await expect(page.getByRole('log')).toContainText(
+      'https://www.linkedin.com/in/luis-sanchez-vazquez/',
+    );
+    await expect(page.getByRole('log')).toContainText('https://github.com/LobiLux-Dev');
+  });
+
   test('does not link the deferred résumé to a nonexistent file', async ({ page }) => {
     const input = page.getByLabel('Terminal command');
     await input.fill('cat resume.pdf');
     await input.press('Enter');
-    await expect(page.getByRole('log')).toContainText('No file is available yet');
+    await expect(page.getByRole('log')).toContainText('Résumé PDF is not available yet.');
     await expect(page).not.toHaveURL(/resume\.pdf/);
   });
 
