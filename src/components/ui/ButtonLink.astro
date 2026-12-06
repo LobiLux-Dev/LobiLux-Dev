@@ -1,0 +1,43 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  href: string;
+  variant?: 'primary' | 'secondary' | 'link';
+  size?: 'default' | 'small' | 'nav';
+  external?: boolean;
+  externalLabel?: string;
+  icon?: 'arrow-right' | 'arrow-up-right' | 'download' | 'external' | 'github';
+  class?: string;
+}
+
+const {
+  href,
+  variant = 'primary',
+  size = 'default',
+  external = false,
+  externalLabel = 'Opens in a new tab',
+  icon,
+  class: className,
+} = Astro.props;
+
+const classes = [
+  variant === 'link' ? 'link-underline' : 'btn',
+  variant === 'primary' ? 'btn--primary' : null,
+  variant === 'secondary' ? 'btn--secondary' : null,
+  size === 'small' ? 'btn--small' : null,
+  size === 'nav' ? 'btn--nav' : null,
+  className,
+];
+---
+
+<a
+  href={href}
+  class:list={classes}
+  target={external ? '_blank' : undefined}
+  rel={external ? 'noopener noreferrer' : undefined}
+>
+  <slot />
+  {icon && <Icon name={icon} size={14} />}
+  {external && <span class="sr-only"> ({externalLabel})</span>}
+</a>

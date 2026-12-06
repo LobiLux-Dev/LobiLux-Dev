@@ -1,0 +1,84 @@
+---
+import type { Locale } from '../../data/types';
+import { footerIndexLinks, footerSiteLinks } from '../../data/site';
+import { t, type UIKey } from '../../i18n/ui';
+import Icon from '../ui/Icon.astro';
+import LanguageSwitcher from '../ui/LanguageSwitcher.astro';
+import Wordmark from '../ui/Wordmark.astro';
+
+interface Props {
+  locale: Locale;
+  pathname: string;
+}
+
+const { locale, pathname } = Astro.props;
+
+const siteLabels: Record<string, UIKey> = {
+  about: 'nav.about',
+  projects: 'nav.projects',
+  experience: 'nav.experience',
+  services: 'nav.services',
+  contact: 'nav.contactPage',
+};
+
+const indexLabels: Record<string, UIKey> = {
+  resume: 'nav.resume',
+  github: 'nav.github',
+};
+---
+
+<footer class="site-footer">
+  <div class="shell-container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <Wordmark locale={locale} />
+        <p class="footer-note">{t(locale, 'footer.buildNote')}</p>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h2 class="footer-column__title">{t(locale, 'footer.site')}</h2>
+          {footerSiteLinks.map((link) => (
+            <a class="footer-link" href={link.href}>
+              {t(locale, siteLabels[link.id] ?? 'nav.about')}
+            </a>
+          ))}
+        </div>
+        <div class="footer-column">
+          <h2 class="footer-column__title">{t(locale, 'footer.index')}</h2>
+          {footerIndexLinks.map((link) => {
+            if (link.id === 'resume') {
+              return (
+                <span class="footer-link" aria-disabled="true">
+                  {t(locale, 'nav.resume')}
+                  <span class="sr-only"> — {t(locale, 'common.unavailable')}</span>
+                </span>
+              );
+            }
+            return (
+              <a
+                class="footer-link"
+                href={link.href ?? '#'}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t(locale, indexLabels[link.id] ?? 'nav.github')}
+                <Icon name="external" size={10} />
+                <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>{t(locale, 'footer.copyright')}</span>
+      <div class="footer-lang">
+        <LanguageSwitcher locale={locale} pathname={pathname} />
+        <span aria-hidden="true">·</span>
+        <span>{t(locale, 'footer.version')}</span>
+      </div>
+    </div>
+  </div>
+</footer>

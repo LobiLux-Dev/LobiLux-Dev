@@ -1,0 +1,47 @@
+---
+import type { Locale } from '../../data/types';
+import { localeLabels, locales } from '../../i18n/config';
+import { switchLocalePath } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  pathname: string;
+  class?: string;
+}
+
+const { locale, pathname, class: className } = Astro.props;
+const labels: Record<Locale, string> = {
+  en: t(locale, 'lang.en'),
+  es: t(locale, 'lang.es'),
+};
+---
+
+<nav class:list={['lang-switch', className]} aria-label={t(locale, 'aria.languageSwitcher')}>
+  {locales.map((target, index) => (
+    <>
+      {index > 0 && (
+        <span class="lang-switch__separator" aria-hidden="true">
+          /
+        </span>
+      )}
+      {target === locale ? (
+        <span class="lang-switch__link" lang={target} aria-current="true">
+          {localeLabels[target]}
+          <span class="sr-only"> — {t(locale, 'lang.current')}</span>
+        </span>
+      ) : (
+        <a
+          href={switchLocalePath(pathname, target)}
+          class="lang-switch__link"
+          hreflang={target}
+          lang={target}
+          data-lang-switch
+        >
+          {localeLabels[target]}
+          <span class="sr-only"> — {t(locale, 'lang.switchTo', { language: labels[target] })}</span>
+        </a>
+      )}
+    </>
+  ))}
+</nav>

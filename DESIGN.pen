@@ -2055,7 +2055,7 @@
                       "id": "m4pCh9",
                       "name": "Role",
                       "fill": "$n-text-3",
-                      "content": "/ SOFTWARE DEVELOPER · COMPUTER SYSTEMS ENGINEERING STUDENT",
+                      "content": "/ SOFTWARE DEVELOPER",
                       "fontFamily": "$n-mono",
                       "fontSize": 8,
                       "fontWeight": "normal",
@@ -4282,7 +4282,8 @@
                       "content": "I build software, explore how systems work, and turn complex problems into things people can actually use.",
                       "lineHeight": 1.15,
                       "fontFamily": "$n-body",
-                      "fontSize": 16
+                      "fontSize": 16,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
@@ -4344,7 +4345,8 @@
                       "content": "lobilux@archlinux:~$ fastfetch --identity",
                       "lineHeight": 1.15,
                       "fontFamily": "$n-mono",
-                      "fontSize": 11
+                      "fontSize": 11,
+                      "fontWeight": "normal"
                     }
                   ]
                 }
@@ -5145,6 +5147,28 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "text",
+              "id": "ynynb",
+              "name": "Type Minimums",
+              "fill": "$n-text-2",
+              "content": "03.1 MINIMUMS / DECORATIVE 10–11 · TERMINAL 12 · NAV 14 · FORM 14 · BODY 16",
+              "fontFamily": "$n-mono",
+              "fontSize": 8,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4
+            },
+            {
+              "type": "text",
+              "id": "be7Q1",
+              "name": "Control Contrast",
+              "fill": "$n-accent-text",
+              "content": "ESSENTIAL CONTROL BORDERS #646464 / DECORATIVE HAIRLINES #292929",
+              "fontFamily": "$n-mono",
+              "fontSize": 8,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4
             }
           ]
         }
@@ -16297,6 +16321,20 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "text",
+              "id": "upDFl",
+              "name": "Phase 03.1 Shell Note",
+              "fill": "$n-accent-text",
+              "textGrowth": "fixed-width",
+              "width": 1280,
+              "content": "03.1 SHELL UPDATE / COMPACT EN–ES SELECTOR IN DESKTOP + DRAWER · NO /MORE ROUTE · FOOTER CONTACT + GITHUB + RÉSUMÉ + EN–ES · WRITING/LAB HIDDEN UNTIL PUBLISHED",
+              "lineHeight": 1.5,
+              "fontFamily": "$n-mono",
+              "fontSize": 8,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4
             }
           ]
         }
@@ -16395,7 +16433,7 @@
                               "fill": "$n-text",
                               "content": "About",
                               "fontFamily": "$n-body",
-                              "fontSize": 11,
+                              "fontSize": 14,
                               "fontWeight": "normal"
                             },
                             {
@@ -16423,7 +16461,7 @@
                               "fill": "$n-text-2",
                               "content": "Projects",
                               "fontFamily": "$n-body",
-                              "fontSize": 11,
+                              "fontSize": 14,
                               "fontWeight": "normal"
                             },
                             {
@@ -16451,7 +16489,7 @@
                               "fill": "$n-text-2",
                               "content": "Experience",
                               "fontFamily": "$n-body",
-                              "fontSize": 11,
+                              "fontSize": 14,
                               "fontWeight": "normal"
                             },
                             {
@@ -16479,7 +16517,7 @@
                               "fill": "$n-text-2",
                               "content": "Services",
                               "fontFamily": "$n-body",
-                              "fontSize": 11,
+                              "fontSize": 14,
                               "fontWeight": "normal"
                             },
                             {
@@ -16507,7 +16545,7 @@
                               "fill": "$n-text-2",
                               "content": "More",
                               "fontFamily": "$n-body",
-                              "fontSize": 11,
+                              "fontSize": 14,
                               "fontWeight": "normal"
                             },
                             {
@@ -16524,38 +16562,86 @@
                     },
                     {
                       "type": "frame",
-                      "id": "GEaTy",
-                      "name": "Resume",
-                      "fill": "$n-accent",
-                      "cornerRadius": 2,
-                      "stroke": "#00000000",
-                      "strokeWidth": 1,
-                      "gap": 6,
-                      "padding": [
-                        6,
-                        10
-                      ],
+                      "id": "XWV9C",
+                      "name": "Nav Right",
+                      "gap": 14,
                       "alignItems": "center",
                       "children": [
                         {
-                          "type": "text",
-                          "id": "D1Uy1",
-                          "name": "Label",
-                          "fill": "$n-canvas",
-                          "content": "Let's talk",
-                          "fontFamily": "$n-body",
-                          "fontSize": 10,
-                          "fontWeight": "normal"
+                          "type": "frame",
+                          "id": "p9WoWq",
+                          "name": "Language",
+                          "gap": 4,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DzZwn",
+                              "name": "EN",
+                              "fill": "$n-accent-text",
+                              "content": "EN",
+                              "fontFamily": "$n-mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OitXk",
+                              "name": "Separator",
+                              "fill": "$n-border-strong",
+                              "content": "/",
+                              "fontFamily": "$n-mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "CKUwv",
+                              "name": "ES",
+                              "fill": "$n-text-3",
+                              "content": "ES",
+                              "fontFamily": "$n-mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
                         },
                         {
-                          "type": "icon",
-                          "id": "U25PO",
-                          "name": "Icon",
-                          "width": 10,
-                          "height": 10,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-canvas"
+                          "type": "frame",
+                          "id": "GEaTy",
+                          "name": "Resume",
+                          "fill": "$n-accent",
+                          "cornerRadius": 2,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "gap": 6,
+                          "padding": [
+                            6,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "D1Uy1",
+                              "name": "Label",
+                              "fill": "$n-canvas",
+                              "content": "Let's talk",
+                              "fontFamily": "$n-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "U25PO",
+                              "name": "Icon",
+                              "width": 10,
+                              "height": 10,
+                              "icon": "arrow-up-right",
+                              "library": "lucide",
+                              "fill": "$n-canvas"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -16895,7 +16981,7 @@
                                   "fill": "$n-accent-text",
                                   "content": "// whoami",
                                   "fontFamily": "$n-mono",
-                                  "fontSize": 10,
+                                  "fontSize": 11,
                                   "fontWeight": "normal",
                                   "letterSpacing": 0.4
                                 }
@@ -17073,7 +17159,7 @@
                                   "fill": "$n-text-3",
                                   "content": "/ SOFTWARE DEVELOPER",
                                   "fontFamily": "$n-mono",
-                                  "fontSize": 9,
+                                  "fontSize": 12,
                                   "fontWeight": "normal",
                                   "letterSpacing": 0.5
                                 }
@@ -17090,6 +17176,7 @@
                               "lineHeight": 1.3,
                               "fontFamily": "$n-display",
                               "fontSize": 27,
+                              "fontWeight": "normal",
                               "letterSpacing": -0.4
                             },
                             {
@@ -17102,7 +17189,7 @@
                               "content": "I build software, explore how systems work, and turn complex problems into things people can actually use. From APIs and enterprise systems to electronics and everything in between.",
                               "lineHeight": 1.65,
                               "fontFamily": "$n-body",
-                              "fontSize": 13,
+                              "fontSize": 14,
                               "fontWeight": "normal"
                             },
                             {
@@ -17151,6 +17238,7 @@
                                   "type": "frame",
                                   "id": "vOiP8",
                                   "name": "Secondary",
+                                  "opacity": 0.55,
                                   "fill": "$n-accent-tint",
                                   "cornerRadius": 2,
                                   "stroke": "$n-accent",
@@ -17167,7 +17255,7 @@
                                       "id": "zihvo",
                                       "name": "Label",
                                       "fill": "$n-accent-text",
-                                      "content": "Let's talk",
+                                      "content": "Download résumé",
                                       "fontFamily": "$n-body",
                                       "fontSize": 13,
                                       "fontWeight": "normal"
@@ -17235,7 +17323,7 @@
                                       "name": "Icon",
                                       "width": 12,
                                       "height": 12,
-                                      "icon": "linkedin",
+                                      "icon": "mail",
                                       "library": "lucide",
                                       "fill": "$n-text-3"
                                     },
@@ -17244,36 +17332,7 @@
                                       "id": "mm55x",
                                       "name": "Label",
                                       "fill": "$n-text-2",
-                                      "content": "LinkedIn",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 11,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "mNHr6",
-                                  "name": "Social",
-                                  "gap": 6,
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "icon",
-                                      "id": "Ra1v8",
-                                      "name": "Icon",
-                                      "width": 12,
-                                      "height": 12,
-                                      "icon": "arrow-up-right",
-                                      "library": "lucide",
-                                      "fill": "$n-text-3"
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "B1EjZS",
-                                      "name": "Label",
-                                      "fill": "$n-text-2",
-                                      "content": "More",
+                                      "content": "Contact",
                                       "fontFamily": "$n-body",
                                       "fontSize": 11,
                                       "fontWeight": "normal"
@@ -18087,7 +18146,7 @@
                       "fill": "$n-text-3",
                       "content": "GRID 18 × 80 · CONTENT 1280",
                       "fontFamily": "$n-mono",
-                      "fontSize": 7.5,
+                      "fontSize": 10,
                       "fontWeight": "normal",
                       "letterSpacing": 0.5
                     }
@@ -18136,7 +18195,7 @@
                           "fill": "$n-accent-text",
                           "content": "// projects",
                           "fontFamily": "$n-mono",
-                          "fontSize": 9,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         },
@@ -18213,29 +18272,35 @@
                               "height": 190
                             },
                             "piIQH": {
-                              "content": "PROJECT / 01"
+                              "content": "PROJECT / 01",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "ENTERPRISE PLATFORM"
+                              "content": "ENTERPRISE PLATFORM",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "DISAGS"
                             },
                             "bKVrT": {
-                              "content": "PROFESSIONAL"
+                              "content": "PROFESSIONAL",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "PRIVATE"
+                              "content": "PRIVATE",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "DISAGS ERP",
                               "fontSize": 24
                             },
                             "goID6": {
-                              "content": "An internal enterprise platform for a pharmaceutical distributor."
+                              "content": "An internal enterprise platform for a pharmaceutical distributor.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · NESTJS · GRAPHQL · POSTGRESQL · DOCKER · SAP B1"
+                              "content": "REACT · TYPESCRIPT · NESTJS · GRAPHQL · POSTGRESQL · DOCKER · SAP B1",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -18265,29 +18330,35 @@
                               "height": 190
                             },
                             "piIQH": {
-                              "content": "PROJECT / 02"
+                              "content": "PROJECT / 02",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS"
+                              "content": "EMBEDDED SYSTEMS",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "ESP32"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / LAB"
+                              "content": "PERSONAL / LAB",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "EXPLORING"
+                              "content": "EXPLORING",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "ESP32 sensor node",
                               "fontSize": 24
                             },
                             "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry."
+                              "content": "A low-power environmental node exploring firmware and telemetry.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY"
+                              "content": "ESP32 · C/C++ · TELEMETRY",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -18326,29 +18397,35 @@
                               "height": 190
                             },
                             "piIQH": {
-                              "content": "PROJECT / 03"
+                              "content": "PROJECT / 03",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "STUDIES"
+                              "content": "STUDIES",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "INTERFACE"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / LAB"
+                              "content": "PERSONAL / LAB",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "EXPLORING"
+                              "content": "EXPLORING",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "Interface experiments",
                               "fontSize": 24
                             },
                             "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities."
+                              "content": "Small tools and interaction prototypes for dashboards and developer utilities.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT"
+                              "content": "TYPESCRIPT · REACT",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -18378,29 +18455,35 @@
                               "height": 190
                             },
                             "piIQH": {
-                              "content": "PROJECT / 04"
+                              "content": "PROJECT / 04",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM"
+                              "content": "PORTFOLIO SYSTEM",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "LL"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / DESIGN"
+                              "content": "PERSONAL / DESIGN",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "IN PROGRESS"
+                              "content": "IN PROGRESS",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "LobiLux Portfolio",
                               "fontSize": 24
                             },
                             "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal."
+                              "content": "This portfolio: a design system, editorial layout and interactive terminal.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL"
+                              "content": "REACT · TYPESCRIPT · PENCIL",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": false
@@ -18466,7 +18549,7 @@
                           "fill": "$n-accent-text",
                           "content": "// tech_stack",
                           "fontFamily": "$n-mono",
-                          "fontSize": 9,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         },
@@ -18537,21 +18620,87 @@
                           "type": "ref",
                           "ref": "E0lXi",
                           "name": "Category PROGRAMMING LANGUAGES",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "jv913": {
+                              "fontSize": 11
+                            },
+                            "CG2z2/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "zUqKW/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "uGpfl/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "VzFgy/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "JK6um/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "vi0Xk/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "SX9LB/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "LRYdn",
                           "type": "ref",
                           "ref": "f1kOt",
                           "name": "Category FRONTEND",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "qSJGg": {
+                              "fontSize": 11
+                            },
+                            "OhwVZ/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "MVwAH/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "YKXSt/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "YGCze/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "cPsIs",
                           "type": "ref",
                           "ref": "KPWRG",
                           "name": "Category BACKEND",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "xzA54": {
+                              "fontSize": 11
+                            },
+                            "LFxRg/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "g9yUdy/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "h74Um/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "Dl3S6/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "dPFNi/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "K4Tzn/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -18567,21 +18716,60 @@
                           "type": "ref",
                           "ref": "q6B1Y",
                           "name": "Category DATABASES & CACHING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "HLZ3f": {
+                              "fontSize": 11
+                            },
+                            "kX6lP/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "fm6bf/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "XjQrX/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "xpJeM/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "K9GptH",
                           "type": "ref",
                           "ref": "JI7se",
                           "name": "Category MOBILE DEVELOPMENT",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "Y2mZp": {
+                              "fontSize": 11
+                            },
+                            "WxAGD/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "L30XpG",
                           "type": "ref",
                           "ref": "pUcYY",
                           "name": "Category INFRASTRUCTURE & INTEGRATIONS",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "DdPLy": {
+                              "fontSize": 11
+                            },
+                            "cyQV8/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "CMnO2/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "SA57h/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -18597,21 +18785,66 @@
                           "type": "ref",
                           "ref": "t64ubS",
                           "name": "Category DESIGN & PROTOTYPING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "eFX0R": {
+                              "fontSize": 11
+                            },
+                            "wypOH/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "KMCud": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "pAP8H",
                           "type": "ref",
                           "ref": "g5y2Wz",
                           "name": "Category DEVELOPMENT ENVIRONMENT",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "eUzKW": {
+                              "fontSize": 11
+                            },
+                            "LucIG/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "KwoCp": {
+                              "fontSize": 12
+                            },
+                            "iSS9j/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "x95h3/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "q0UC3",
                           "type": "ref",
                           "ref": "mQ5Dk",
                           "name": "Category CURRENTLY EXPLORING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "ZSIuc": {
+                              "fontSize": 11
+                            },
+                            "qT8QX": {
+                              "fontSize": 12
+                            },
+                            "KWdEH": {
+                              "fontSize": 12
+                            },
+                            "xrEIQ": {
+                              "fontSize": 12
+                            },
+                            "f9W8P": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     }
@@ -18665,7 +18898,7 @@
                           "fill": "$n-accent-text",
                           "content": "// experience",
                           "fontFamily": "$n-mono",
-                          "fontSize": 10,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.4
                         },
@@ -18696,7 +18929,7 @@
                       "lineHeight": 1.6,
                       "textAlign": "right",
                       "fontFamily": "$n-body",
-                      "fontSize": 11,
+                      "fontSize": 14,
                       "fontWeight": "normal"
                     }
                   ]
@@ -18783,7 +19016,7 @@
                                       "fill": "$n-accent-text",
                                       "content": "DISAGS · CURRENT",
                                       "fontFamily": "$n-mono",
-                                      "fontSize": 7,
+                                      "fontSize": 10,
                                       "fontWeight": "normal",
                                       "letterSpacing": 0.3
                                     },
@@ -18862,7 +19095,7 @@
                                       "fill": "$n-accent-text",
                                       "content": "UNIVERSIDAD POLITÉCNICA · PREVIOUS",
                                       "fontFamily": "$n-mono",
-                                      "fontSize": 7,
+                                      "fontSize": 10,
                                       "fontWeight": "normal",
                                       "letterSpacing": 0.3
                                     },
@@ -19047,7 +19280,7 @@
                           "fill": "$n-accent-text",
                           "content": "// services",
                           "fontFamily": "$n-mono",
-                          "fontSize": 10,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.4
                         },
@@ -19078,7 +19311,7 @@
                       "lineHeight": 1.6,
                       "textAlign": "right",
                       "fontFamily": "$n-body",
-                      "fontSize": 11,
+                      "fontSize": 14,
                       "fontWeight": "normal"
                     }
                   ]
@@ -19149,7 +19382,7 @@
                           "content": "Sites, dashboards and web applications with a pragmatic backend and a clear interface.",
                           "lineHeight": 1.6,
                           "fontFamily": "$n-body",
-                          "fontSize": 12,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -19248,7 +19481,7 @@
                           "content": "Replace spreadsheets and disconnected steps with one reliable internal workflow.",
                           "lineHeight": 1.6,
                           "fontFamily": "$n-body",
-                          "fontSize": 12,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -19347,7 +19580,7 @@
                           "content": "Typed APIs and integrations between the tools already in use, including SAP Business One.",
                           "lineHeight": 1.6,
                           "fontFamily": "$n-body",
-                          "fontSize": 12,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -19446,7 +19679,7 @@
                           "content": "Small automations for repetitive, error-prone work: scripts, scheduled jobs, internal utilities.",
                           "lineHeight": 1.6,
                           "fontFamily": "$n-body",
-                          "fontSize": 12,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -19522,7 +19755,7 @@
                   "fill": "$n-accent-text",
                   "content": "// contact",
                   "fontFamily": "$n-mono",
-                  "fontSize": 10,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.4
                 },
@@ -19711,10 +19944,10 @@
                           "fill": "$n-text-2",
                           "textGrowth": "fixed-width",
                           "width": 560,
-                          "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Email me or connect on GitHub and LinkedIn.",
+                          "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Use the inquiry form or connect on GitHub.",
                           "lineHeight": 1.7,
                           "fontFamily": "$n-body",
-                          "fontSize": 15,
+                          "fontSize": 16,
                           "fontWeight": "normal"
                         }
                       ]
@@ -19745,7 +19978,7 @@
                               "id": "DeIpo",
                               "name": "Label",
                               "fill": "$n-canvas",
-                              "content": "Start a conversation",
+                              "content": "Connect on GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 13,
                               "fontWeight": "500"
@@ -19767,9 +20000,9 @@
                           "id": "YrZg1",
                           "name": "Channels",
                           "fill": "$n-text-3",
-                          "content": "The inquiry form is the best first step.",
+                          "content": "The inquiry form arrives with the contact system.",
                           "fontFamily": "$n-mono",
-                          "fontSize": 8,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.4
                         },
@@ -19853,7 +20086,7 @@
                       "fill": "$n-text-3",
                       "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
                       "fontFamily": "$n-mono",
-                      "fontSize": 7.5,
+                      "fontSize": 10,
                       "fontWeight": "normal",
                       "letterSpacing": 0.4
                     }
@@ -19861,75 +20094,129 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Q1GyqZ",
+                  "id": "v5uLc",
                   "name": "Footer Nav",
-                  "gap": 40,
+                  "gap": 64,
                   "children": [
                     {
-                      "type": "text",
-                      "id": "p61Imu",
-                      "name": "Link",
-                      "fill": "$n-text-2",
-                      "content": "About",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 9,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.2
+                      "type": "frame",
+                      "id": "R1tmpA",
+                      "name": "Site",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nshfu",
+                          "name": "Title",
+                          "fill": "$n-accent-text",
+                          "content": "SITE",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "xfInj",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "About",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EdnZ0",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "Projects",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dXBzt",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "Experience",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AHbW6",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "Services",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MI11b",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "Contact",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
                     },
                     {
-                      "type": "text",
-                      "id": "P12iD",
-                      "name": "Link",
-                      "fill": "$n-text-2",
-                      "content": "Projects",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 9,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.2
-                    },
-                    {
-                      "type": "text",
-                      "id": "na2Uw",
-                      "name": "Link",
-                      "fill": "$n-text-2",
-                      "content": "Experience",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 9,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.2
-                    },
-                    {
-                      "type": "text",
-                      "id": "yrehv",
-                      "name": "Link",
-                      "fill": "$n-text-2",
-                      "content": "Services",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 9,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.2
-                    },
-                    {
-                      "type": "text",
-                      "id": "gPg3v",
-                      "name": "Link",
-                      "fill": "$n-text-2",
-                      "content": "Writing",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 9,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.2
-                    },
-                    {
-                      "type": "text",
-                      "id": "pVpN2",
-                      "name": "Link",
-                      "fill": "$n-text-2",
-                      "content": "More",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 9,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.2
+                      "type": "frame",
+                      "id": "irIhn",
+                      "name": "Index",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uimdZ",
+                          "name": "Title",
+                          "fill": "$n-accent-text",
+                          "content": "INDEX",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "W7udMZ",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "GitHub",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "G15Te",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "Résumé",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PKTyR",
+                          "name": "Link",
+                          "fill": "$n-text-3",
+                          "content": "EN / ES",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -19938,9 +20225,9 @@
                   "id": "GdqBo",
                   "name": "Copyright",
                   "fill": "$n-text-3",
-                  "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBI LUX",
+                  "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 10,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 }
@@ -20027,7 +20314,7 @@
                           "fill": "$n-text",
                           "content": "About",
                           "fontFamily": "$n-body",
-                          "fontSize": 9,
+                          "fontSize": 12,
                           "fontWeight": "normal"
                         },
                         {
@@ -20055,7 +20342,7 @@
                           "fill": "$n-text-2",
                           "content": "Projects",
                           "fontFamily": "$n-body",
-                          "fontSize": 9,
+                          "fontSize": 12,
                           "fontWeight": "normal"
                         },
                         {
@@ -20083,7 +20370,7 @@
                           "fill": "$n-text-2",
                           "content": "Experience",
                           "fontFamily": "$n-body",
-                          "fontSize": 9,
+                          "fontSize": 12,
                           "fontWeight": "normal"
                         },
                         {
@@ -20111,7 +20398,7 @@
                           "fill": "$n-text-2",
                           "content": "Services",
                           "fontFamily": "$n-body",
-                          "fontSize": 9,
+                          "fontSize": 12,
                           "fontWeight": "normal"
                         },
                         {
@@ -20139,7 +20426,7 @@
                           "fill": "$n-text-2",
                           "content": "More",
                           "fontFamily": "$n-body",
-                          "fontSize": 9,
+                          "fontSize": 12,
                           "fontWeight": "normal"
                         },
                         {
@@ -20156,38 +20443,86 @@
                 },
                 {
                   "type": "frame",
-                  "id": "ZU48T",
-                  "name": "Résumé",
-                  "fill": "$n-accent",
-                  "cornerRadius": 2,
-                  "stroke": "#00000000",
-                  "strokeWidth": 1,
-                  "gap": 5,
-                  "padding": [
-                    5,
-                    8
-                  ],
+                  "id": "tY7jm",
+                  "name": "Nav Right",
+                  "gap": 12,
                   "alignItems": "center",
                   "children": [
                     {
-                      "type": "text",
-                      "id": "uOmxr",
-                      "name": "Label",
-                      "fill": "$n-canvas",
-                      "content": "Let's talk",
-                      "fontFamily": "$n-body",
-                      "fontSize": 9,
-                      "fontWeight": "normal"
+                      "type": "frame",
+                      "id": "APaGR",
+                      "name": "Language",
+                      "gap": 3,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "e0ikgm",
+                          "name": "EN",
+                          "fill": "$n-accent-text",
+                          "content": "EN",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "eiwBc",
+                          "name": "Separator",
+                          "fill": "$n-border-strong",
+                          "content": "/",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "e1ZHC",
+                          "name": "ES",
+                          "fill": "$n-text-3",
+                          "content": "ES",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
                     },
                     {
-                      "type": "icon",
-                      "id": "dDBtu",
-                      "name": "Icon",
-                      "width": 9,
-                      "height": 9,
-                      "icon": "arrow-up-right",
-                      "library": "lucide",
-                      "fill": "$n-canvas"
+                      "type": "frame",
+                      "id": "ZU48T",
+                      "name": "Résumé",
+                      "fill": "$n-accent",
+                      "cornerRadius": 2,
+                      "stroke": "#00000000",
+                      "strokeWidth": 1,
+                      "gap": 5,
+                      "padding": [
+                        5,
+                        8
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uOmxr",
+                          "name": "Label",
+                          "fill": "$n-canvas",
+                          "content": "Let's talk",
+                          "fontFamily": "$n-body",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "dDBtu",
+                          "name": "Icon",
+                          "width": 9,
+                          "height": 9,
+                          "icon": "arrow-up-right",
+                          "library": "lucide",
+                          "fill": "$n-canvas"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -20222,7 +20557,7 @@
                       "fill": "$n-accent-text",
                       "content": "// whoami",
                       "fontFamily": "$n-mono",
-                      "fontSize": 9,
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -20398,9 +20733,9 @@
                       "id": "E7EIAW",
                       "name": "Role",
                       "fill": "$n-text-3",
-                      "content": "/ SOFTWARE DEVELOPER · ENGINEERING STUDENT",
+                      "content": "/ SOFTWARE DEVELOPER",
                       "fontFamily": "$n-mono",
-                      "fontSize": 8,
+                      "fontSize": 12,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -20417,6 +20752,7 @@
                   "lineHeight": 1.3,
                   "fontFamily": "$n-display",
                   "fontSize": 26,
+                  "fontWeight": "normal",
                   "letterSpacing": -0.4
                 },
                 {
@@ -20429,7 +20765,7 @@
                   "content": "I build software, explore how systems work, and turn complex problems into things people can actually use. From APIs and enterprise systems to electronics and everything in between.",
                   "lineHeight": 1.65,
                   "fontFamily": "$n-body",
-                  "fontSize": 13,
+                  "fontSize": 14,
                   "fontWeight": "normal"
                 },
                 {
@@ -20478,6 +20814,7 @@
                       "type": "frame",
                       "id": "lUEDr",
                       "name": "Secondary",
+                      "opacity": 0.55,
                       "fill": "$n-accent-tint",
                       "cornerRadius": 2,
                       "stroke": "$n-accent",
@@ -20494,7 +20831,7 @@
                           "id": "EaSTX",
                           "name": "Label",
                           "fill": "$n-accent-text",
-                          "content": "Let's talk",
+                          "content": "Download résumé",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -20562,7 +20899,7 @@
                           "name": "Icon",
                           "width": 11,
                           "height": 11,
-                          "icon": "linkedin",
+                          "icon": "mail",
                           "library": "lucide",
                           "fill": "$n-text-3"
                         },
@@ -20571,36 +20908,7 @@
                           "id": "Gi7KJ",
                           "name": "Label",
                           "fill": "$n-text-2",
-                          "content": "LinkedIn",
-                          "fontFamily": "$n-body",
-                          "fontSize": 10,
-                          "fontWeight": "normal"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "KDdxv",
-                      "name": "Social",
-                      "gap": 5,
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "wzzR6",
-                          "name": "Icon",
-                          "width": 11,
-                          "height": 11,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
-                        },
-                        {
-                          "type": "text",
-                          "id": "uOYIc",
-                          "name": "Label",
-                          "fill": "$n-text-2",
-                          "content": "More",
+                          "content": "Contact",
                           "fontFamily": "$n-body",
                           "fontSize": 10,
                           "fontWeight": "normal"
@@ -21386,7 +21694,7 @@
                           "fill": "$n-accent-text",
                           "content": "// projects",
                           "fontFamily": "$n-mono",
-                          "fontSize": 9,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         },
@@ -21463,29 +21771,35 @@
                               "height": 170
                             },
                             "piIQH": {
-                              "content": "PROJECT / 01"
+                              "content": "PROJECT / 01",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "ENTERPRISE PLATFORM"
+                              "content": "ENTERPRISE PLATFORM",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "DISAGS"
                             },
                             "bKVrT": {
-                              "content": "PROFESSIONAL"
+                              "content": "PROFESSIONAL",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "PRIVATE"
+                              "content": "PRIVATE",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "DISAGS ERP",
                               "fontSize": 22
                             },
                             "goID6": {
-                              "content": "An internal enterprise platform for a pharmaceutical distributor."
+                              "content": "An internal enterprise platform for a pharmaceutical distributor.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · NESTJS · GRAPHQL · POSTGRESQL · DOCKER · SAP B1"
+                              "content": "REACT · TYPESCRIPT · NESTJS · GRAPHQL · POSTGRESQL · DOCKER · SAP B1",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -21515,29 +21829,35 @@
                               "height": 170
                             },
                             "piIQH": {
-                              "content": "PROJECT / 02"
+                              "content": "PROJECT / 02",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS"
+                              "content": "EMBEDDED SYSTEMS",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "ESP32"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / LAB"
+                              "content": "PERSONAL / LAB",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "EXPLORING"
+                              "content": "EXPLORING",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "ESP32 sensor node",
                               "fontSize": 22
                             },
                             "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry."
+                              "content": "A low-power environmental node exploring firmware and telemetry.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY"
+                              "content": "ESP32 · C/C++ · TELEMETRY",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -21576,29 +21896,35 @@
                               "height": 170
                             },
                             "piIQH": {
-                              "content": "PROJECT / 03"
+                              "content": "PROJECT / 03",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "STUDIES"
+                              "content": "STUDIES",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "INTERFACE"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / LAB"
+                              "content": "PERSONAL / LAB",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "EXPLORING"
+                              "content": "EXPLORING",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "Interface experiments",
                               "fontSize": 22
                             },
                             "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities."
+                              "content": "Small tools and interaction prototypes for dashboards and developer utilities.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT"
+                              "content": "TYPESCRIPT · REACT",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -21628,29 +21954,35 @@
                               "height": 170
                             },
                             "piIQH": {
-                              "content": "PROJECT / 04"
+                              "content": "PROJECT / 04",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM"
+                              "content": "PORTFOLIO SYSTEM",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "LL"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / DESIGN"
+                              "content": "PERSONAL / DESIGN",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "IN PROGRESS"
+                              "content": "IN PROGRESS",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "LobiLux Portfolio",
                               "fontSize": 22
                             },
                             "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal."
+                              "content": "This portfolio: a design system, editorial layout and interactive terminal.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL"
+                              "content": "REACT · TYPESCRIPT · PENCIL",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": false
@@ -21716,7 +22048,7 @@
                           "fill": "$n-accent-text",
                           "content": "// tech_stack",
                           "fontFamily": "$n-mono",
-                          "fontSize": 9,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         },
@@ -21787,14 +22119,57 @@
                           "type": "ref",
                           "ref": "E0lXi",
                           "name": "Category PROGRAMMING LANGUAGES",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "jv913": {
+                              "fontSize": 11
+                            },
+                            "CG2z2/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "zUqKW/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "uGpfl/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "VzFgy/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "JK6um/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "vi0Xk/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "SX9LB/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "b6FA4",
                           "type": "ref",
                           "ref": "f1kOt",
                           "name": "Category FRONTEND",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "qSJGg": {
+                              "fontSize": 11
+                            },
+                            "OhwVZ/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "MVwAH/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "YKXSt/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "YGCze/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -21810,14 +22185,54 @@
                           "type": "ref",
                           "ref": "KPWRG",
                           "name": "Category BACKEND",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "xzA54": {
+                              "fontSize": 11
+                            },
+                            "LFxRg/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "g9yUdy/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "h74Um/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "Dl3S6/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "dPFNi/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "K4Tzn/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "jJnqr",
                           "type": "ref",
                           "ref": "q6B1Y",
                           "name": "Category DATABASES & CACHING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "HLZ3f": {
+                              "fontSize": 11
+                            },
+                            "kX6lP/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "fm6bf/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "XjQrX/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "xpJeM/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -21833,14 +22248,36 @@
                           "type": "ref",
                           "ref": "JI7se",
                           "name": "Category MOBILE DEVELOPMENT",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "Y2mZp": {
+                              "fontSize": 11
+                            },
+                            "WxAGD/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "dmgxA",
                           "type": "ref",
                           "ref": "pUcYY",
                           "name": "Category INFRASTRUCTURE & INTEGRATIONS",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "DdPLy": {
+                              "fontSize": 11
+                            },
+                            "cyQV8/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "CMnO2/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "SA57h/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -21856,14 +22293,42 @@
                           "type": "ref",
                           "ref": "t64ubS",
                           "name": "Category DESIGN & PROTOTYPING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "eFX0R": {
+                              "fontSize": 11
+                            },
+                            "wypOH/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "KMCud": {
+                              "fontSize": 12
+                            }
+                          }
                         },
                         {
                           "id": "ch02j",
                           "type": "ref",
                           "ref": "g5y2Wz",
                           "name": "Category DEVELOPMENT ENVIRONMENT",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "eUzKW": {
+                              "fontSize": 11
+                            },
+                            "LucIG/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "KwoCp": {
+                              "fontSize": 12
+                            },
+                            "iSS9j/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "x95h3/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -21879,7 +22344,24 @@
                           "type": "ref",
                           "ref": "mQ5Dk",
                           "name": "Category CURRENTLY EXPLORING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "ZSIuc": {
+                              "fontSize": 11
+                            },
+                            "qT8QX": {
+                              "fontSize": 12
+                            },
+                            "KWdEH": {
+                              "fontSize": 12
+                            },
+                            "xrEIQ": {
+                              "fontSize": 12
+                            },
+                            "f9W8P": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     }
@@ -21919,7 +22401,7 @@
                       "fill": "$n-accent-text",
                       "content": "// experience",
                       "fontFamily": "$n-mono",
-                      "fontSize": 9,
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.4
                     },
@@ -22008,7 +22490,7 @@
                               "fill": "$n-accent-text",
                               "content": "DISAGS · CURRENT",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 10,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -22087,7 +22569,7 @@
                               "fill": "$n-accent-text",
                               "content": "UNIVERSIDAD POLITÉCNICA · PREVIOUS",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 10,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -22254,7 +22736,7 @@
                       "fill": "$n-accent-text",
                       "content": "// services",
                       "fontFamily": "$n-mono",
-                      "fontSize": 9,
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.4
                     },
@@ -22354,7 +22836,7 @@
                           "content": "Sites, dashboards and web applications with a pragmatic backend.",
                           "lineHeight": 1.5,
                           "fontFamily": "$n-body",
-                          "fontSize": 10,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -22430,7 +22912,7 @@
                           "content": "Replace spreadsheets with one reliable internal workflow.",
                           "lineHeight": 1.5,
                           "fontFamily": "$n-body",
-                          "fontSize": 10,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -22506,7 +22988,7 @@
                           "content": "Typed APIs between the tools already in use.",
                           "lineHeight": 1.5,
                           "fontFamily": "$n-body",
-                          "fontSize": 10,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -22582,7 +23064,7 @@
                           "content": "Small automations for repetitive, error-prone work.",
                           "lineHeight": 1.5,
                           "fontFamily": "$n-body",
-                          "fontSize": 10,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         },
                         {
@@ -22628,7 +23110,7 @@
                   "fill": "$n-accent-text",
                   "content": "// contact",
                   "fontFamily": "$n-mono",
-                  "fontSize": 8,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -22787,10 +23269,10 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Email me or connect on GitHub and LinkedIn.",
+                  "content": "I'm interested in software, systems, electronics and the occasional impossible idea. Use the inquiry form or connect on GitHub.",
                   "lineHeight": 1.65,
                   "fontFamily": "$n-body",
-                  "fontSize": 12,
+                  "fontSize": 16,
                   "fontWeight": "normal"
                 },
                 {
@@ -22811,7 +23293,7 @@
                       "id": "O0gLDP",
                       "name": "Label",
                       "fill": "$n-canvas",
-                      "content": "Start a conversation",
+                      "content": "Connect on GitHub",
                       "fontFamily": "$n-body",
                       "fontSize": 12,
                       "fontWeight": "500"
@@ -22833,9 +23315,9 @@
                   "id": "dJEgn",
                   "name": "Channels",
                   "fill": "$n-text-3",
-                  "content": "The inquiry form is the best first step.",
+                  "content": "The inquiry form arrives with the contact system.",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 }
@@ -22881,12 +23363,25 @@
                 },
                 {
                   "type": "text",
+                  "id": "QYBhp",
+                  "name": "Links",
+                  "fill": "$n-text-2",
+                  "textGrowth": "fixed-width",
+                  "width": 738,
+                  "content": "About · Projects · Experience · Services · Contact · GitHub · Résumé · EN / ES",
+                  "lineHeight": 1.5,
+                  "fontFamily": "$n-mono",
+                  "fontSize": 9,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
                   "id": "d0G7G0",
                   "name": "Note",
                   "fill": "$n-text-3",
                   "content": "DESIGNED & ENGINEERED BY ME. / ARCH LINUX · ZED",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7,
+                  "fontSize": 9,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -22897,7 +23392,7 @@
                   "fill": "$n-text-3",
                   "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ · LOBILUX",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7,
+                  "fontSize": 9,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 }
@@ -22963,25 +23458,73 @@
                 },
                 {
                   "type": "frame",
-                  "id": "J2jVep",
-                  "name": "Menu Button",
-                  "width": 44,
-                  "height": 44,
-                  "cornerRadius": 2,
-                  "stroke": "$n-border-strong",
-                  "strokeWidth": 1,
-                  "justifyContent": "center",
+                  "id": "RvcCv",
+                  "name": "Nav Right",
+                  "gap": 10,
                   "alignItems": "center",
                   "children": [
                     {
-                      "type": "icon",
-                      "id": "BLxTg",
-                      "name": "Icon",
-                      "width": 18,
-                      "height": 18,
-                      "icon": "menu",
-                      "library": "lucide",
-                      "fill": "$n-text"
+                      "type": "frame",
+                      "id": "b3Vgru",
+                      "name": "Language",
+                      "gap": 3,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rBZW2",
+                          "name": "EN",
+                          "fill": "$n-accent-text",
+                          "content": "EN",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J0nhjv",
+                          "name": "Separator",
+                          "fill": "$n-border-strong",
+                          "content": "/",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NLXV9",
+                          "name": "ES",
+                          "fill": "$n-text-3",
+                          "content": "ES",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J2jVep",
+                      "name": "Menu Button",
+                      "width": 44,
+                      "height": 44,
+                      "cornerRadius": 2,
+                      "stroke": "$n-border-strong",
+                      "strokeWidth": 1,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "BLxTg",
+                          "name": "Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "menu",
+                          "library": "lucide",
+                          "fill": "$n-text"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -23016,7 +23559,7 @@
                       "fill": "$n-accent-text",
                       "content": "// whoami",
                       "fontFamily": "$n-mono",
-                      "fontSize": 8.5,
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -23330,7 +23873,7 @@
                       "fill": "$n-text-3",
                       "content": "/ SOFTWARE DEVELOPER",
                       "fontFamily": "$n-mono",
-                      "fontSize": 7,
+                      "fontSize": 12,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -23347,6 +23890,7 @@
                   "lineHeight": 1.35,
                   "fontFamily": "$n-display",
                   "fontSize": 20,
+                  "fontWeight": "normal",
                   "letterSpacing": -0.2
                 },
                 {
@@ -23359,7 +23903,7 @@
                   "content": "I build software, explore how systems work, and turn complex problems into things people can actually use.",
                   "lineHeight": 1.65,
                   "fontFamily": "$n-body",
-                  "fontSize": 11.5,
+                  "fontSize": 14,
                   "fontWeight": "normal"
                 },
                 {
@@ -23411,6 +23955,7 @@
                       "type": "frame",
                       "id": "khFUg",
                       "name": "Secondary",
+                      "opacity": 0.55,
                       "width": "fill_container",
                       "fill": "$n-accent-tint",
                       "cornerRadius": 2,
@@ -23429,7 +23974,7 @@
                           "id": "V8o3BD",
                           "name": "L",
                           "fill": "$n-accent-text",
-                          "content": "Let's talk",
+                          "content": "Download résumé",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -23497,7 +24042,7 @@
                           "name": "I",
                           "width": 11,
                           "height": 11,
-                          "icon": "linkedin",
+                          "icon": "mail",
                           "library": "lucide",
                           "fill": "$n-text-3"
                         },
@@ -23506,36 +24051,7 @@
                           "id": "eRFon",
                           "name": "L",
                           "fill": "$n-text-2",
-                          "content": "LinkedIn",
-                          "fontFamily": "$n-body",
-                          "fontSize": 9,
-                          "fontWeight": "normal"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "M8CrW",
-                      "name": "S",
-                      "gap": 5,
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "LQCN1",
-                          "name": "I",
-                          "width": 11,
-                          "height": 11,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
-                        },
-                        {
-                          "type": "text",
-                          "id": "nRmO9",
-                          "name": "L",
-                          "fill": "$n-text-2",
-                          "content": "More",
+                          "content": "Contact",
                           "fontFamily": "$n-body",
                           "fontSize": 9,
                           "fontWeight": "normal"
@@ -24288,7 +24804,7 @@
                           "fill": "$n-accent-text",
                           "content": "// projects",
                           "fontFamily": "$n-mono",
-                          "fontSize": 9,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         },
@@ -24365,29 +24881,35 @@
                               "height": 150
                             },
                             "piIQH": {
-                              "content": "PROJECT / 01"
+                              "content": "PROJECT / 01",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "ENTERPRISE PLATFORM"
+                              "content": "ENTERPRISE PLATFORM",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "DISAGS"
                             },
                             "bKVrT": {
-                              "content": "PROFESSIONAL"
+                              "content": "PROFESSIONAL",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "PRIVATE"
+                              "content": "PRIVATE",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "DISAGS ERP",
                               "fontSize": 20
                             },
                             "goID6": {
-                              "content": "An internal enterprise platform for a pharmaceutical distributor."
+                              "content": "An internal enterprise platform for a pharmaceutical distributor.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · NESTJS · GRAPHQL · POSTGRESQL · DOCKER · SAP B1"
+                              "content": "REACT · TYPESCRIPT · NESTJS · GRAPHQL · POSTGRESQL · DOCKER · SAP B1",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -24426,29 +24948,35 @@
                               "height": 150
                             },
                             "piIQH": {
-                              "content": "PROJECT / 02"
+                              "content": "PROJECT / 02",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS"
+                              "content": "EMBEDDED SYSTEMS",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "ESP32"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / LAB"
+                              "content": "PERSONAL / LAB",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "EXPLORING"
+                              "content": "EXPLORING",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "ESP32 sensor node",
                               "fontSize": 20
                             },
                             "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry."
+                              "content": "A low-power environmental node exploring firmware and telemetry.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY"
+                              "content": "ESP32 · C/C++ · TELEMETRY",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -24487,29 +25015,35 @@
                               "height": 150
                             },
                             "piIQH": {
-                              "content": "PROJECT / 03"
+                              "content": "PROJECT / 03",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "STUDIES"
+                              "content": "STUDIES",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "INTERFACE"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / LAB"
+                              "content": "PERSONAL / LAB",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "EXPLORING"
+                              "content": "EXPLORING",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "Interface experiments",
                               "fontSize": 20
                             },
                             "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities."
+                              "content": "Small tools and interaction prototypes for dashboards and developer utilities.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT"
+                              "content": "TYPESCRIPT · REACT",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": true
@@ -24548,29 +25082,35 @@
                               "height": 150
                             },
                             "piIQH": {
-                              "content": "PROJECT / 04"
+                              "content": "PROJECT / 04",
+                              "fontSize": 10
                             },
                             "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM"
+                              "content": "PORTFOLIO SYSTEM",
+                              "fontSize": 10
                             },
                             "IJVdB": {
                               "content": "LL"
                             },
                             "bKVrT": {
-                              "content": "PERSONAL / DESIGN"
+                              "content": "PERSONAL / DESIGN",
+                              "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "IN PROGRESS"
+                              "content": "IN PROGRESS",
+                              "fontSize": 10
                             },
                             "CyB7v": {
                               "content": "LobiLux Portfolio",
                               "fontSize": 20
                             },
                             "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal."
+                              "content": "This portfolio: a design system, editorial layout and interactive terminal.",
+                              "fontSize": 14
                             },
                             "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL"
+                              "content": "REACT · TYPESCRIPT · PENCIL",
+                              "fontSize": 10
                             },
                             "akBEg": {
                               "enabled": false
@@ -24636,7 +25176,7 @@
                           "fill": "$n-accent-text",
                           "content": "// tech_stack",
                           "fontFamily": "$n-mono",
-                          "fontSize": 9,
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         },
@@ -24707,7 +25247,33 @@
                           "type": "ref",
                           "ref": "E0lXi",
                           "name": "Category PROGRAMMING LANGUAGES",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "jv913": {
+                              "fontSize": 11
+                            },
+                            "CG2z2/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "zUqKW/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "uGpfl/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "VzFgy/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "JK6um/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "vi0Xk/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "SX9LB/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24723,7 +25289,24 @@
                           "type": "ref",
                           "ref": "f1kOt",
                           "name": "Category FRONTEND",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "qSJGg": {
+                              "fontSize": 11
+                            },
+                            "OhwVZ/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "MVwAH/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "YKXSt/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "YGCze/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24739,7 +25322,30 @@
                           "type": "ref",
                           "ref": "KPWRG",
                           "name": "Category BACKEND",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "xzA54": {
+                              "fontSize": 11
+                            },
+                            "LFxRg/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "g9yUdy/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "h74Um/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "Dl3S6/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "dPFNi/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "K4Tzn/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24755,7 +25361,24 @@
                           "type": "ref",
                           "ref": "q6B1Y",
                           "name": "Category DATABASES & CACHING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "HLZ3f": {
+                              "fontSize": 11
+                            },
+                            "kX6lP/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "fm6bf/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "XjQrX/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "xpJeM/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24771,7 +25394,15 @@
                           "type": "ref",
                           "ref": "JI7se",
                           "name": "Category MOBILE DEVELOPMENT",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "Y2mZp": {
+                              "fontSize": 11
+                            },
+                            "WxAGD/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24787,7 +25418,21 @@
                           "type": "ref",
                           "ref": "pUcYY",
                           "name": "Category INFRASTRUCTURE & INTEGRATIONS",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "DdPLy": {
+                              "fontSize": 11
+                            },
+                            "cyQV8/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "CMnO2/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "SA57h/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24803,7 +25448,18 @@
                           "type": "ref",
                           "ref": "t64ubS",
                           "name": "Category DESIGN & PROTOTYPING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "eFX0R": {
+                              "fontSize": 11
+                            },
+                            "wypOH/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "KMCud": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24819,7 +25475,24 @@
                           "type": "ref",
                           "ref": "g5y2Wz",
                           "name": "Category DEVELOPMENT ENVIRONMENT",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "eUzKW": {
+                              "fontSize": 11
+                            },
+                            "LucIG/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "KwoCp": {
+                              "fontSize": 12
+                            },
+                            "iSS9j/zaP6U": {
+                              "fontSize": 12
+                            },
+                            "x95h3/zaP6U": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     },
@@ -24835,7 +25508,24 @@
                           "type": "ref",
                           "ref": "mQ5Dk",
                           "name": "Category CURRENTLY EXPLORING",
-                          "width": "fill_container"
+                          "width": "fill_container",
+                          "descendants": {
+                            "ZSIuc": {
+                              "fontSize": 11
+                            },
+                            "qT8QX": {
+                              "fontSize": 12
+                            },
+                            "KWdEH": {
+                              "fontSize": 12
+                            },
+                            "xrEIQ": {
+                              "fontSize": 12
+                            },
+                            "f9W8P": {
+                              "fontSize": 12
+                            }
+                          }
                         }
                       ]
                     }
@@ -24875,7 +25565,7 @@
                       "fill": "$n-accent-text",
                       "content": "// experience",
                       "fontFamily": "$n-mono",
-                      "fontSize": 8.5,
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.4
                     },
@@ -24964,7 +25654,7 @@
                               "fill": "$n-accent-text",
                               "content": "DISAGS · CURRENT",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 10,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -25043,7 +25733,7 @@
                               "fill": "$n-accent-text",
                               "content": "UNIVERSIDAD POLITÉCNICA · PREVIOUS",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 10,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -25210,7 +25900,7 @@
                       "fill": "$n-accent-text",
                       "content": "// services",
                       "fontFamily": "$n-mono",
-                      "fontSize": 8.5,
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.4
                     },
@@ -25238,7 +25928,7 @@
                       "content": "Clear scope, practical delivery.",
                       "lineHeight": 1.55,
                       "fontFamily": "$n-body",
-                      "fontSize": 10,
+                      "fontSize": 14,
                       "fontWeight": "normal"
                     }
                   ]
@@ -25303,7 +25993,7 @@
                       "content": "Sites, dashboards and web apps.",
                       "lineHeight": 1.5,
                       "fontFamily": "$n-body",
-                      "fontSize": 9.5,
+                      "fontSize": 14,
                       "fontWeight": "normal"
                     },
                     {
@@ -25379,7 +26069,7 @@
                       "content": "Replace spreadsheets with one workflow.",
                       "lineHeight": 1.5,
                       "fontFamily": "$n-body",
-                      "fontSize": 9.5,
+                      "fontSize": 14,
                       "fontWeight": "normal"
                     },
                     {
@@ -25455,7 +26145,7 @@
                       "content": "Typed APIs between existing tools.",
                       "lineHeight": 1.5,
                       "fontFamily": "$n-body",
-                      "fontSize": 9.5,
+                      "fontSize": 14,
                       "fontWeight": "normal"
                     },
                     {
@@ -25575,7 +26265,7 @@
                   "fill": "$n-accent-text",
                   "content": "// contact",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -25736,10 +26426,10 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Interested in software, systems, electronics and impossible ideas. Email or connect on GitHub and LinkedIn.",
+                  "content": "Interested in software, systems, electronics and impossible ideas. Use the inquiry form or connect on GitHub.",
                   "lineHeight": 1.6,
                   "fontFamily": "$n-body",
-                  "fontSize": 10.5,
+                  "fontSize": 16,
                   "fontWeight": "normal"
                 },
                 {
@@ -25762,7 +26452,7 @@
                       "id": "DVZPT",
                       "name": "L",
                       "fill": "$n-canvas",
-                      "content": "Start a conversation",
+                      "content": "Connect on GitHub",
                       "fontFamily": "$n-body",
                       "fontSize": 11,
                       "fontWeight": "500"
@@ -25784,7 +26474,7 @@
                   "id": "lT9B9",
                   "name": "Ch",
                   "fill": "$n-text-3",
-                  "content": "EMAIL · GITHUB · LINKEDIN",
+                  "content": "GITHUB",
                   "fontFamily": "$n-mono",
                   "fontSize": 6.5,
                   "fontWeight": "normal",
@@ -25832,12 +26522,25 @@
                 },
                 {
                   "type": "text",
+                  "id": "PwXZ4",
+                  "name": "Links",
+                  "fill": "$n-text-2",
+                  "textGrowth": "fixed-width",
+                  "width": 350,
+                  "content": "About · Projects · Experience · Services · Contact · GitHub · Résumé · EN / ES",
+                  "lineHeight": 1.5,
+                  "fontFamily": "$n-mono",
+                  "fontSize": 9,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
                   "id": "u5odMv",
                   "name": "Note",
                   "fill": "$n-text-3",
                   "content": "DESIGNED & ENGINEERED BY ME.",
                   "fontFamily": "$n-mono",
-                  "fontSize": 6.5,
+                  "fontSize": 9,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -25848,7 +26551,7 @@
                   "fill": "$n-text-3",
                   "content": "© 2026 JOSÉ LUIS SÁNCHEZ VÁZQUEZ",
                   "fontFamily": "$n-mono",
-                  "fontSize": 6.5,
+                  "fontSize": 9,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 }
@@ -26092,25 +26795,73 @@
                 },
                 {
                   "type": "frame",
-                  "id": "i6Cf2E",
-                  "name": "Menu",
-                  "width": 44,
-                  "height": 44,
-                  "cornerRadius": 2,
-                  "stroke": "$n-border-strong",
-                  "strokeWidth": 1,
-                  "justifyContent": "center",
+                  "id": "F6fw0",
+                  "name": "Nav Right",
+                  "gap": 10,
                   "alignItems": "center",
                   "children": [
                     {
-                      "type": "icon",
-                      "id": "r7nq6",
-                      "name": "I",
-                      "width": 18,
-                      "height": 18,
-                      "icon": "menu",
-                      "library": "lucide",
-                      "fill": "$n-text"
+                      "type": "frame",
+                      "id": "k5aDU7",
+                      "name": "Language",
+                      "gap": 3,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rK2wD",
+                          "name": "EN",
+                          "fill": "$n-accent-text",
+                          "content": "EN",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Wr6xZ",
+                          "name": "Separator",
+                          "fill": "$n-border-strong",
+                          "content": "/",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "i9eDBo",
+                          "name": "ES",
+                          "fill": "$n-text-3",
+                          "content": "ES",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i6Cf2E",
+                      "name": "Menu",
+                      "width": 44,
+                      "height": 44,
+                      "cornerRadius": 2,
+                      "stroke": "$n-border-strong",
+                      "strokeWidth": 1,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "r7nq6",
+                          "name": "I",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "menu",
+                          "library": "lucide",
+                          "fill": "$n-text"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -26138,7 +26889,7 @@
                   "fill": "$n-accent-text",
                   "content": "// whoami",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -26156,10 +26907,17 @@
                 },
                 {
                   "type": "frame",
+                  "id": "asKjX",
+                  "name": "Name Spacer",
+                  "width": 1,
+                  "height": 2
+                },
+                {
+                  "type": "frame",
                   "id": "VUMUD",
                   "name": "Outlined Name",
                   "width": 280,
-                  "height": 28,
+                  "height": 30,
                   "layout": "none",
                   "children": [
                     {
@@ -26313,7 +27071,7 @@
                       "fill": "$n-text-3",
                       "content": "/ SOFTWARE DEVELOPER",
                       "fontFamily": "$n-mono",
-                      "fontSize": 6,
+                      "fontSize": 12,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -26393,6 +27151,7 @@
                       "type": "frame",
                       "id": "j7JFXV",
                       "name": "Secondary",
+                      "opacity": 0.55,
                       "width": "fill_container",
                       "fill": "$n-accent-tint",
                       "cornerRadius": 2,
@@ -26410,7 +27169,7 @@
                           "id": "pag0F",
                           "name": "T",
                           "fill": "$n-accent-text",
-                          "content": "Let's talk",
+                          "content": "Download résumé",
                           "fontFamily": "$n-body",
                           "fontSize": 11,
                           "fontWeight": "normal"
@@ -26474,7 +27233,7 @@
                           "id": "YaalH",
                           "name": "T",
                           "fill": "$n-text-2",
-                          "content": "LinkedIn",
+                          "content": "Contact",
                           "fontFamily": "$n-body",
                           "fontSize": 9,
                           "fontWeight": "normal"
@@ -26706,7 +27465,7 @@
                   "fill": "$n-accent-text",
                   "content": "// projects",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -26743,27 +27502,35 @@
                     "cejWa": {
                       "height": 110
                     },
+                    "piIQH": {
+                      "fontSize": 10
+                    },
                     "KXLIP": {
-                      "content": "ENTERPRISE PLATFORM"
+                      "content": "ENTERPRISE PLATFORM",
+                      "fontSize": 10
                     },
                     "IJVdB": {
                       "content": "DISAGS"
                     },
                     "bKVrT": {
-                      "content": "PROFESSIONAL"
+                      "content": "PROFESSIONAL",
+                      "fontSize": 10
                     },
                     "fPZrh": {
-                      "content": "PRIVATE"
+                      "content": "PRIVATE",
+                      "fontSize": 10
                     },
                     "CyB7v": {
                       "content": "DISAGS ERP",
                       "fontSize": 18
                     },
                     "goID6": {
-                      "content": "An internal enterprise platform for a pharmaceutical distributor."
+                      "content": "An internal enterprise platform for a pharmaceutical distributor.",
+                      "fontSize": 14
                     },
                     "Nv8Gw": {
-                      "content": "REACT · TYPESCRIPT · NESTJS · POSTGRESQL"
+                      "content": "REACT · TYPESCRIPT · NESTJS · POSTGRESQL",
+                      "fontSize": 10
                     },
                     "XhM5p": {
                       "content": "Case study"
@@ -26807,7 +27574,7 @@
                   "fill": "$n-accent-text",
                   "content": "// tech_stack",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -26830,63 +27597,213 @@
                   "type": "ref",
                   "ref": "E0lXi",
                   "name": "Category PROGRAMMING LANGUAGES",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "jv913": {
+                      "fontSize": 11
+                    },
+                    "CG2z2/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "zUqKW/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "uGpfl/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "VzFgy/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "JK6um/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "vi0Xk/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "SX9LB/zaP6U": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "Wl3ix",
                   "type": "ref",
                   "ref": "f1kOt",
                   "name": "Category FRONTEND",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "qSJGg": {
+                      "fontSize": 11
+                    },
+                    "OhwVZ/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "MVwAH/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "YKXSt/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "YGCze/zaP6U": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "BOTT4",
                   "type": "ref",
                   "ref": "KPWRG",
                   "name": "Category BACKEND",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "xzA54": {
+                      "fontSize": 11
+                    },
+                    "LFxRg/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "g9yUdy/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "h74Um/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "Dl3S6/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "dPFNi/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "K4Tzn/zaP6U": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "AlXp4",
                   "type": "ref",
                   "ref": "q6B1Y",
                   "name": "Category DATABASES & CACHING",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "HLZ3f": {
+                      "fontSize": 11
+                    },
+                    "kX6lP/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "fm6bf/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "XjQrX/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "xpJeM/zaP6U": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "PfXJF",
                   "type": "ref",
                   "ref": "JI7se",
                   "name": "Category MOBILE DEVELOPMENT",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "Y2mZp": {
+                      "fontSize": 11
+                    },
+                    "WxAGD/zaP6U": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "WNKoO",
                   "type": "ref",
                   "ref": "pUcYY",
                   "name": "Category INFRASTRUCTURE & INTEGRATIONS",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "DdPLy": {
+                      "fontSize": 11
+                    },
+                    "cyQV8/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "CMnO2/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "SA57h/zaP6U": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "m4PqgB",
                   "type": "ref",
                   "ref": "t64ubS",
                   "name": "Category DESIGN & PROTOTYPING",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "eFX0R": {
+                      "fontSize": 11
+                    },
+                    "wypOH/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "KMCud": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "zOyc4",
                   "type": "ref",
                   "ref": "g5y2Wz",
                   "name": "Category DEVELOPMENT ENVIRONMENT",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "eUzKW": {
+                      "fontSize": 11
+                    },
+                    "LucIG/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "KwoCp": {
+                      "fontSize": 12
+                    },
+                    "iSS9j/zaP6U": {
+                      "fontSize": 12
+                    },
+                    "x95h3/zaP6U": {
+                      "fontSize": 12
+                    }
+                  }
                 },
                 {
                   "id": "uxliX",
                   "type": "ref",
                   "ref": "mQ5Dk",
                   "name": "Category CURRENTLY EXPLORING",
-                  "width": "fill_container"
+                  "width": "fill_container",
+                  "descendants": {
+                    "ZSIuc": {
+                      "fontSize": 11
+                    },
+                    "qT8QX": {
+                      "fontSize": 12
+                    },
+                    "KWdEH": {
+                      "fontSize": 12
+                    },
+                    "xrEIQ": {
+                      "fontSize": 12
+                    },
+                    "f9W8P": {
+                      "fontSize": 12
+                    }
+                  }
                 }
               ]
             },
@@ -26916,7 +27833,7 @@
                   "fill": "$n-accent-text",
                   "content": "// experience",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -26987,7 +27904,7 @@
                               "fill": "$n-accent-text",
                               "content": "DISAGS · CURRENT",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 10,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -27091,7 +28008,7 @@
                               "fill": "$n-accent-text",
                               "content": "UNIVERSIDAD POLITÉCNICA · PREVIOUS",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 10,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -27126,7 +28043,7 @@
                               "content": "Full-stack development using modern web technologies and legacy PHP systems.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
-                              "fontSize": 8.5,
+                              "fontSize": 14,
                               "fontWeight": "normal"
                             },
                             {
@@ -27266,7 +28183,7 @@
                   "fill": "$n-accent-text",
                   "content": "// services",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -27336,7 +28253,7 @@
                           "width": 230,
                           "content": "Sites, dashboards and web apps.",
                           "fontFamily": "$n-body",
-                          "fontSize": 8.5,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         }
                       ]
@@ -27396,7 +28313,7 @@
                           "width": 230,
                           "content": "Replace spreadsheets with one workflow.",
                           "fontFamily": "$n-body",
-                          "fontSize": 8.5,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         }
                       ]
@@ -27456,7 +28373,7 @@
                           "width": 230,
                           "content": "Typed APIs between existing tools.",
                           "fontFamily": "$n-body",
-                          "fontSize": 8.5,
+                          "fontSize": 14,
                           "fontWeight": "normal"
                         }
                       ]
@@ -27551,7 +28468,7 @@
                   "fill": "$n-accent-text",
                   "content": "// contact",
                   "fontFamily": "$n-mono",
-                  "fontSize": 7.5,
+                  "fontSize": 11,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -27576,10 +28493,10 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": 280,
-                  "content": "Interested in software, systems, electronics and impossible ideas. Email or connect on GitHub and LinkedIn.",
+                  "content": "Interested in software, systems, electronics and impossible ideas. Use the inquiry form or connect on GitHub.",
                   "lineHeight": 1.55,
                   "fontFamily": "$n-body",
-                  "fontSize": 9.5,
+                  "fontSize": 16,
                   "fontWeight": "normal"
                 },
                 {
@@ -27601,7 +28518,7 @@
                       "id": "WlC2x",
                       "name": "T",
                       "fill": "$n-canvas",
-                      "content": "Start a conversation",
+                      "content": "Connect on GitHub",
                       "fontFamily": "$n-body",
                       "fontSize": 11,
                       "fontWeight": "500"
@@ -27623,7 +28540,7 @@
                   "id": "rJYho",
                   "name": "L",
                   "fill": "$n-text-3",
-                  "content": "EMAIL · GITHUB · LINKEDIN",
+                  "content": "GITHUB",
                   "fontFamily": "$n-mono",
                   "fontSize": 6.5,
                   "fontWeight": "normal",
@@ -27681,12 +28598,25 @@
                 },
                 {
                   "type": "text",
+                  "id": "NaSGb",
+                  "name": "Links",
+                  "fill": "$n-text-2",
+                  "textGrowth": "fixed-width",
+                  "width": 280,
+                  "content": "About · Projects · Experience · Services · Contact · GitHub · Résumé · EN / ES",
+                  "lineHeight": 1.5,
+                  "fontFamily": "$n-mono",
+                  "fontSize": 8,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
                   "id": "A6Xgj7",
                   "name": "T",
                   "fill": "$n-text-3",
                   "content": "JOSÉ LUIS SÁNCHEZ VÁZQUEZ",
                   "fontFamily": "$n-mono",
-                  "fontSize": 6,
+                  "fontSize": 8,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 },
@@ -27697,7 +28627,7 @@
                   "fill": "$n-text-3",
                   "content": "© 2026 · DESIGNED & ENGINEERED BY ME.",
                   "fontFamily": "$n-mono",
-                  "fontSize": 6,
+                  "fontSize": 10,
                   "fontWeight": "normal",
                   "letterSpacing": 0.3
                 }
@@ -28479,6 +29409,7 @@
                           "lineHeight": 1.3,
                           "fontFamily": "$n-display",
                           "fontSize": 27,
+                          "fontWeight": "normal",
                           "letterSpacing": -0.4
                         },
                         {
@@ -30034,10 +30965,10 @@
                 {
                   "type": "frame",
                   "id": "j52cH",
-                  "x": 43,
+                  "x": 80,
                   "y": 107,
                   "name": "Hero Content",
-                  "width": 1280,
+                  "width": 1206,
                   "height": 495,
                   "gap": 40,
                   "children": [
@@ -30259,6 +31190,7 @@
                           "lineHeight": 1.3,
                           "fontFamily": "$n-display",
                           "fontSize": 27,
+                          "fontWeight": "normal",
                           "letterSpacing": -0.4
                         },
                         {
@@ -32041,6 +32973,7 @@
                           "lineHeight": 1.3,
                           "fontFamily": "$n-display",
                           "fontSize": 27,
+                          "fontWeight": "normal",
                           "letterSpacing": -0.4
                         },
                         {
@@ -40891,6 +41824,7 @@
                           "lineHeight": 1.35,
                           "fontFamily": "$n-display",
                           "fontSize": 26,
+                          "fontWeight": "normal",
                           "letterSpacing": -0.5
                         }
                       ]
@@ -42338,6 +43272,7 @@
                           "lineHeight": 1.35,
                           "fontFamily": "$n-display",
                           "fontSize": 26,
+                          "fontWeight": "normal",
                           "letterSpacing": -0.5
                         }
                       ]
@@ -43632,6 +44567,7 @@
                           "lineHeight": 1.35,
                           "fontFamily": "$n-display",
                           "fontSize": 20,
+                          "fontWeight": "normal",
                           "letterSpacing": -0.5
                         }
                       ]
@@ -96290,6 +97226,10 @@
     "n-danger-border": {
       "type": "color",
       "value": "#5C1F1F"
+    },
+    "n-border-control": {
+      "type": "color",
+      "value": "#646464"
     }
   },
   "fileToken": "891440de-1018-4d61-8d87-33e285fcef4d"

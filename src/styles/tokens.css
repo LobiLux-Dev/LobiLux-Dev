@@ -1,0 +1,104 @@
+:root {
+  /* Industrial Editorial palette */
+  --n-canvas: #0c0c0c;
+  --n-surface: #151515;
+  --n-elevated: #1c1c1c;
+  --n-border: #292929;
+  --n-border-strong: #3d3d3d;
+  --n-border-control: #646464;
+  --n-grid: #161616;
+  --n-grid-strong: #232323;
+  --n-text: #f5f5f5;
+  --n-text-2: #a3a3a3;
+  --n-text-3: #8a8a8a;
+  --n-accent: #ff6b35;
+  --n-accent-text: #ff936b;
+  --n-accent-tint: #2a140b;
+  --n-accent-pressed: #e85a28;
+  --n-danger: #f87171;
+  --n-danger-tint: #2a1414;
+  --n-danger-border: #5c1f1f;
+  --n-success: #34d399;
+  --n-success-tint: #0f2a22;
+  --n-success-border: #1f4d40;
+  --n-warning: #fbbf24;
+  --n-terminal: #080808;
+  --n-terminal-bar: #0f0f0f;
+
+  /* Typography */
+  --font-family-display: var(--font-space-grotesk, 'Space Grotesk'), 'Arial Narrow', sans-serif;
+  --font-family-body: var(--font-geist, 'Geist'), system-ui, -apple-system, sans-serif;
+  --font-family-mono:
+    var(--font-jetbrains-mono, 'JetBrains Mono'), 'SFMono-Regular', Consolas, monospace;
+
+  --text-display: 7rem;
+  --text-h1: 4rem;
+  --text-h2: 2.5rem;
+  --text-h3: 1.75rem;
+  --text-body: 1rem;
+  --text-ui: 0.875rem;
+  --text-meta: 0.6875rem;
+  --text-micro: 0.625rem;
+  --text-terminal: 0.75rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Layout */
+  --content-max: 1280px;
+  --gutter: 20px;
+  --section-py: 28px;
+  --nav-height: 56px;
+  --radius-control: 2px;
+  --radius-terminal: 3px;
+
+  /* Motion */
+  --motion-fast: 120ms;
+  --motion-link: 160ms;
+  --motion-name: 240ms;
+  --motion-drawer: 240ms;
+  --motion-section: 400ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Focus */
+  --focus-width: 2px;
+  --focus-offset: 2px;
+
+  color-scheme: dark;
+}
+
+@media (min-width: 360px) {
+  :root {
+    --section-py: 52px;
+  }
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: 48px;
+    --section-py: 72px;
+    --nav-height: 56px;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --gutter: 80px;
+    --section-py: 96px;
+    --nav-height: 60px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --text-display: 7rem;
+  }
+}

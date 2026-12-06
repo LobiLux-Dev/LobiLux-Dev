@@ -1,0 +1,50 @@
+---
+import { Font } from 'astro:assets';
+import type { Locale } from '../data/types';
+import { htmlLang } from '../i18n/config';
+import { t } from '../i18n/ui';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/astro/Header.astro';
+import Seo from '../components/astro/Seo.astro';
+import '../styles/app.css';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  pathname?: string;
+  noindex?: boolean;
+}
+
+const { locale, title, description, pathname = Astro.url.pathname, noindex = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang={htmlLang[locale]}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <Seo
+      title={title}
+      description={description}
+      locale={locale}
+      pathname={pathname}
+      noindex={noindex}
+    />
+    <Font cssVariable="--font-space-grotesk" preload />
+    <Font cssVariable="--font-geist" preload />
+    <Font cssVariable="--font-jetbrains-mono" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">
+      {t(locale, 'common.skipToContent')}
+    </a>
+    <Header locale={locale} pathname={pathname} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer locale={locale} pathname={pathname} />
+  </body>
+</html>

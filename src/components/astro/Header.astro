@@ -1,0 +1,231 @@
+---
+import type { Locale } from '../../data/types';
+import { moreNav, primaryNav } from '../../data/site';
+import { t, type UIKey } from '../../i18n/ui';
+import Icon from '../ui/Icon.astro';
+import LanguageSwitcher from '../ui/LanguageSwitcher.astro';
+import Wordmark from '../ui/Wordmark.astro';
+
+interface Props {
+  locale: Locale;
+  pathname: string;
+}
+
+const { locale, pathname } = Astro.props;
+
+const navItems = primaryNav.map((item) => ({
+  ...item,
+  label: t(locale, `nav.${item.id}` as UIKey),
+}));
+
+const contactHref = '#contact';
+---
+
+<header class="site-header" data-site-header data-scrolled="false">
+  <div class="nav-inner">
+    <Wordmark locale={locale} />
+
+    <div class="nav-center">
+      <nav
+        class="nav-links"
+        aria-label={locale === 'es' ? 'Navegación principal' : 'Primary navigation'}
+      >
+        {navItems.map((item) => (
+          <a class="nav-link" href={item.href} data-nav-link>
+            {item.label}
+          </a>
+        ))}
+        <details class="more" data-more>
+          <summary class="more__summary">
+            {t(locale, 'nav.more')}
+            <Icon name="chevron-down" size={12} class="more__chevron" />
+          </summary>
+          <div class="more__panel">
+            {moreNav.map((item) => {
+              if (item.id === 'resume') {
+                return (
+                  <span class="more__item" aria-disabled="true">
+                    {t(locale, 'nav.resume')}
+                    <span class="meta">{t(locale, 'common.unavailable')}</span>
+                  </span>
+                );
+              }
+              return (
+                <a
+                  class="more__item"
+                  href={item.href ?? '#'}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t(locale, item.id === 'github' ? 'nav.github' : 'nav.resume')}
+                  <Icon name="external" size={12} />
+                </a>
+              );
+            })}
+            <span class="more__note">{t(locale, 'nav.moreNote')}</span>
+          </div>
+        </details>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <LanguageSwitcher locale={locale} pathname={pathname} class="nav-lang" />
+      <a class="btn btn--primary btn--nav nav-cta" href={contactHref}>
+        {t(locale, 'nav.contact')}
+      </a>
+      <button
+        class="menu-button"
+        type="button"
+        aria-label={t(locale, 'common.openMenu')}
+        aria-controls="mobile-navigation"
+        aria-expanded="false"
+        data-menu-open
+      >
+        <Icon name="menu" size={20} />
+      </button>
+    </div>
+  </div>
+</header>
+
+<dialog class="mobile-dialog" id="mobile-navigation" data-mobile-dialog>
+  <div class="mobile-dialog__inner">
+    <div class="mobile-dialog__top">
+      <Wordmark locale={locale} />
+      <button
+        class="mobile-dialog__close"
+        type="button"
+        aria-label={t(locale, 'common.closeMenu')}
+        data-menu-close
+      >
+        <Icon name="close" size={20} />
+      </button>
+    </div>
+
+    <h2 id="mobile-nav-title" class="sr-only">
+      {t(locale, 'nav.more')}
+    </h2>
+    <nav class="mobile-nav" aria-labelledby="mobile-nav-title">
+      {navItems.map((item, index) => (
+        <a class="mobile-nav__item" href={item.href} data-mobile-link>
+          <span>{item.label}</span>
+          <span class="mobile-nav__index">{String(index + 1).padStart(2, '0')}</span>
+        </a>
+      ))}
+      <a class="mobile-nav__item" href={contactHref} data-mobile-link>
+        <span>{t(locale, 'nav.contactPage')}</span>
+        <span class="mobile-nav__index">05</span>
+      </a>
+    </nav>
+
+    <div class="mobile-dialog__footer">
+      <LanguageSwitcher locale={locale} pathname={pathname} />
+      <div class="mobile-dialog__actions">
+        <a
+          class="btn btn--secondary btn--small"
+          href="https://github.com/LobiLux-Dev"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {t(locale, 'nav.github')}
+          <Icon name="external" size={12} />
+          <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
+        </a>
+        <span class="btn btn--secondary btn--small" aria-disabled="true">
+          {t(locale, 'nav.resume')}
+          <span class="sr-only"> — {t(locale, 'common.unavailable')}</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<noscript>
+  <nav
+    class="nojs-nav"
+    aria-label={locale === 'es' ? 'Navegación principal' : 'Primary navigation'}
+  >
+    {navItems.map((item) => (
+      <a class="nav-link" href={item.href}>
+        {item.label}
+      </a>
+    ))}
+    <a class="nav-link" href={contactHref}>
+      {t(locale, 'nav.contactPage')}
+    </a>
+    <LanguageSwitcher locale={locale} pathname={pathname} class="nojs-lang" />
+  </nav>
+</noscript>
+
+<script>
+  const header = document.querySelector<HTMLElement>('[data-site-header]');
+  const more = document.querySelector<HTMLDetailsElement>('[data-more]');
+  const moreSummary = more?.querySelector<HTMLElement>('.more__summary');
+  const dialog = document.querySelector<HTMLDialogElement>('[data-mobile-dialog]');
+  const openButton = document.querySelector<HTMLButtonElement>('[data-menu-open]');
+  const closeButton = document.querySelector<HTMLButtonElement>('[data-menu-close]');
+
+  const setScrolled = () => {
+    if (header) header.dataset.scrolled = String(window.scrollY > 8);
+  };
+  setScrolled();
+  window.addEventListener('scroll', setScrolled, { passive: true });
+
+  const closeMore = () => {
+    more?.removeAttribute('open');
+    moreSummary?.focus();
+  };
+
+  document.addEventListener('click', (event) => {
+    if (more?.open && event.target instanceof Node && !more.contains(event.target)) {
+      more.removeAttribute('open');
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && more?.open) closeMore();
+  });
+
+  const setHash = () => {
+    const hash = window.location.hash;
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-nav-link]')) {
+      const target = link.getAttribute('href');
+      if (hash && target === hash) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+  };
+  setHash();
+  window.addEventListener('hashchange', setHash);
+
+  if (dialog && openButton && closeButton) {
+    openButton.addEventListener('click', () => {
+      dialog.showModal();
+      openButton.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+
+    const closeDialog = () => {
+      dialog.close();
+      openButton.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+      openButton.focus();
+    };
+
+    closeButton.addEventListener('click', closeDialog);
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) closeDialog();
+    });
+    dialog.addEventListener('close', () => {
+      openButton.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+    for (const link of dialog.querySelectorAll<HTMLAnchorElement>('[data-mobile-link]')) {
+      link.addEventListener('click', () => dialog.close());
+    }
+  }
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch]')) {
+    link.addEventListener('click', () => {
+      if (window.location.hash) link.href = `${link.pathname}${window.location.hash}`;
+    });
+  }
+</script>

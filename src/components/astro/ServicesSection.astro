@@ -1,0 +1,33 @@
+---
+import type { Locale } from '../../data/types';
+import { services } from '../../data/services';
+import { t } from '../../i18n/ui';
+import SectionHeader from '../ui/SectionHeader.astro';
+import ServiceRow from './ServiceRow.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const visibleServices = services
+  .filter((service) => service.visible)
+  .sort((a, b) => a.order - b.order);
+---
+
+<section class="section home-section" id="services" aria-labelledby="services-title">
+  <div class="shell-container">
+    <SectionHeader
+      comment={t(locale, 'services.comment')}
+      title={t(locale, 'services.title')}
+      note={t(locale, 'services.note')}
+      titleClass="section-title--medium"
+      id="services-title"
+    />
+    <div class="services-list">
+      {visibleServices.map((service) => (
+        <ServiceRow service={service} locale={locale} />
+      ))}
+    </div>
+  </div>
+</section>

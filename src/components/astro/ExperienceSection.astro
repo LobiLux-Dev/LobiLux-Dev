@@ -1,0 +1,25 @@
+---
+import type { Locale } from '../../data/types';
+import { t } from '../../i18n/ui';
+import SectionHeader from '../ui/SectionHeader.astro';
+import Timeline from './Timeline.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<section class="section home-section" id="experience" aria-labelledby="experience-title">
+  <div class="shell-container">
+    <SectionHeader
+      comment={t(locale, 'experience.comment')}
+      title={t(locale, 'experience.title')}
+      note={t(locale, 'experience.note')}
+      titleClass="section-title--experience"
+      id="experience-title"
+    />
+    <Timeline locale={locale} />
+  </div>
+</section>

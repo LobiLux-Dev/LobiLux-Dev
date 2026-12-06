@@ -1,0 +1,9 @@
+# Worker-only secrets for local development. Never commit real values.
+# The production contact Worker is not implemented in Phase 03.1.
+TURNSTILE_SECRET_KEY=replace-me
+RESEND_API_KEY=replace-me
+CONTACT_RECIPIENT=owner@example.com
+CONTACT_FROM=LobiLux Portfolio <contact@example.com>
+SITE_ORIGIN=http://localhost:4321
+TURNSTILE_EXPECTED_HOSTNAME=
+CONTACT_PROVIDER=resend

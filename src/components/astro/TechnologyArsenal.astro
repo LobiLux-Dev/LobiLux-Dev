@@ -1,0 +1,70 @@
+---
+import type { Locale } from '../../data/types';
+import { getTechIcon } from '../../lib/tech-icons';
+import { technologies, technologyCategories } from '../../data/technologies';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const categories = [...technologyCategories].sort((a, b) => a.order - b.order);
+---
+
+<div class="tech-grid">
+  {categories.map((category) => {
+    const items = technologies
+      .filter((technology) => technology.visible && technology.categoryId === category.id)
+      .sort((a, b) => a.order - b.order);
+    return (
+      <section
+        class:list={[
+          'tech-category',
+          category.accentRule === 'dashed' && 'tech-category--exploring',
+        ]}
+        aria-labelledby={`tech-${category.id}`}
+      >
+        <h3 class="tech-category__label" id={`tech-${category.id}`}>
+          {category.label[locale]}
+        </h3>
+        <ul class="tech-items">
+          {items.map((technology) => {
+            const mono = getTechIcon(technology.assetKey, 'mono');
+            const color = getTechIcon(technology.assetKey, 'color');
+            return (
+              <li class:list={['tech-item', !mono && 'tech-item--text']}>
+                {(mono || color) && (
+                  <span class="tech-item__icon" aria-hidden="true">
+                    {mono && (
+                      <img
+                        class="tech-item__logo tech-item__logo--mono"
+                        src={mono}
+                        alt=""
+                        width="20"
+                        height="20"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    )}
+                    {color && (
+                      <img
+                        class="tech-item__logo tech-item__logo--color"
+                        src={color}
+                        alt=""
+                        width="20"
+                        height="20"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    )}
+                  </span>
+                )}
+                <span class="tech-item__label">{technology.name}</span>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    );
+  })}
+</div>

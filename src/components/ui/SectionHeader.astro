@@ -1,0 +1,35 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  comment: string;
+  title: string;
+  note?: string;
+  href?: string;
+  linkLabel?: string;
+  titleClass?: string;
+  id?: string;
+}
+
+const { comment, title, note, href, linkLabel, titleClass, id } = Astro.props;
+---
+
+<div class="section-head">
+  <div>
+    <span class="section-comment">{comment}</span>
+    <h2 id={id} class:list={['section-title', titleClass]}>
+      {title}
+    </h2>
+  </div>
+  {(note || (href && linkLabel)) && (
+    <div>
+      {note && <p class="section-note">{note}</p>}
+      {href && linkLabel && (
+        <a class="section-link" href={href}>
+          <span>{linkLabel}</span>
+          <Icon name="arrow-up-right" size={12} />
+        </a>
+      )}
+    </div>
+  )}
+</div>

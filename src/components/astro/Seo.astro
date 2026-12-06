@@ -1,0 +1,72 @@
+---
+import type { Locale } from '../../data/types';
+import { profile } from '../../data/profile';
+import { socialLinks } from '../../data/social';
+import { technologies } from '../../data/technologies';
+import { education } from '../../data/experience';
+import { ogLocale } from '../../i18n/config';
+import { alternatePaths, localizedPath, stripLocale } from '../../i18n/routes';
+
+interface Props {
+  title: string;
+  description: string;
+  locale: Locale;
+  pathname: string;
+  noindex?: boolean;
+}
+
+const { title, description, locale, pathname, noindex = false } = Astro.props;
+const site = Astro.site ?? new URL(Astro.url.origin);
+const canonical = new URL(localizedPath(locale, stripLocale(pathname)), site).toString();
+const alternates = alternatePaths(pathname);
+const englishUrl = new URL(alternates.en, site).toString();
+const spanishUrl = new URL(alternates.es, site).toString();
+const currentUrl = locale === 'en' ? englishUrl : spanishUrl;
+const school = education[0];
+
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: profile.legalName,
+  alternateName: profile.alias,
+  jobTitle: profile.currentRole[locale],
+  description: profile.summary[locale],
+  url: new URL(localizedPath(locale, '/'), site).toString(),
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: profile.location.city,
+    addressCountry: profile.location.countryCode,
+  },
+  alumniOf: school
+    ? {
+        '@type': 'CollegeOrUniversity',
+        name: school.institution,
+      }
+    : undefined,
+  knowsAbout: technologies
+    .filter((technology) => technology.visible)
+    .map((technology) => technology.name),
+  sameAs: socialLinks.filter((link) => link.visible).map((link) => link.href),
+};
+const jsonLd = JSON.stringify(person).replaceAll('<', '\\u003c');
+---
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+<link rel="alternate" hreflang="en" href={englishUrl} />
+<link rel="alternate" hreflang="es" href={spanishUrl} />
+<link rel="alternate" hreflang="x-default" href={englishUrl} />
+{noindex && <meta name="robots" content="noindex, nofollow" />}
+<meta name="theme-color" content="#0C0C0C" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={currentUrl} />
+<meta property="og:locale" content={ogLocale[locale]} />
+<meta property="og:locale:alternate" content={ogLocale[locale === 'en' ? 'es' : 'en']} />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<script type="application/ld+json" set:html={jsonLd} />

@@ -1,0 +1,39 @@
+---
+import type { Locale } from '../../data/types';
+import { socialLinks } from '../../data/social';
+import { t } from '../../i18n/ui';
+import Icon from '../ui/Icon.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const github = socialLinks.find((link) => link.id === 'github' && link.visible);
+---
+
+<section class="section section--contact home-section" id="contact" aria-labelledby="contact-title">
+  <div class="shell-container">
+    <span class="section-comment">{t(locale, 'contact.comment')}</span>
+    <h2 class="contact-title section-title--contact" id="contact-title">
+      <span class="contact-title__line">{t(locale, 'contact.titleLine1')}</span>
+      <span class="contact-title__line contact-title__line--outlined">
+        {t(locale, 'contact.titleLine2')}
+      </span>
+    </h2>
+
+    <div class="contact-lower">
+      <p class="contact-copy">{t(locale, 'contact.copy')}</p>
+      <div class="contact-actions">
+        {github && (
+          <a class="btn btn--primary" href={github.href} target="_blank" rel="noopener noreferrer">
+            {t(locale, 'contact.start')}
+            <Icon name="arrow-up-right" size={14} />
+            <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
+          </a>
+        )}
+        <span class="contact-note">{t(locale, 'contact.phaseNote')}</span>
+      </div>
+    </div>
+  </div>
+</section>

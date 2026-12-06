@@ -1,0 +1,32 @@
+---
+import type { Locale } from '../../data/types';
+import { projects } from '../../data/projects';
+import { t } from '../../i18n/ui';
+import ProjectCard from './ProjectCard.astro';
+import SectionHeader from '../ui/SectionHeader.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const visibleProjects = projects
+  .filter((project) => project.visibility === 'public' && project.featured)
+  .sort((a, b) => a.order - b.order);
+---
+
+<section class="section home-section" id="projects" aria-labelledby="projects-title">
+  <div class="shell-container">
+    <SectionHeader
+      comment={t(locale, 'projects.comment')}
+      title={t(locale, 'projects.title')}
+      note={t(locale, 'projects.note')}
+      id="projects-title"
+    />
+    <div class="projects-grid">
+      {visibleProjects.map((project) => (
+        <ProjectCard project={project} locale={locale} />
+      ))}
+    </div>
+  </div>
+</section>

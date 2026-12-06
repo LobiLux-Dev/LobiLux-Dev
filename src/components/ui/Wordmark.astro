@@ -1,0 +1,22 @@
+---
+import { localizedPath } from '../../i18n/routes';
+import type { Locale } from '../../data/types';
+
+interface Props {
+  locale: Locale;
+  class?: string;
+}
+
+const { locale, class: className } = Astro.props;
+---
+
+<a
+  href={localizedPath(locale, '/')}
+  class:list={['wordmark', className]}
+  aria-label="LobiLux — home"
+>
+  <span>LobiLux</span>
+  <span class="wordmark__dot" aria-hidden="true">
+    .
+  </span>
+</a>

@@ -1,0 +1,25 @@
+---
+import type { Locale } from '../../data/types';
+import { t } from '../../i18n/ui';
+import SectionHeader from '../ui/SectionHeader.astro';
+import TechnologyArsenal from './TechnologyArsenal.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<section class="section home-section" id="tech" aria-labelledby="tech-title">
+  <div class="shell-container">
+    <SectionHeader
+      comment={t(locale, 'tech.comment')}
+      title={t(locale, 'tech.title')}
+      note={t(locale, 'tech.note')}
+      titleClass="section-title--compact"
+      id="tech-title"
+    />
+    <TechnologyArsenal locale={locale} />
+  </div>
+</section>

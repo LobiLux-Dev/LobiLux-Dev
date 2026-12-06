@@ -1,0 +1,89 @@
+---
+import type { Locale, ProjectMeta } from '../../data/types';
+import { technologies } from '../../data/technologies';
+import { t, type UIKey } from '../../i18n/ui';
+import Icon from '../ui/Icon.astro';
+
+interface Props {
+  project: ProjectMeta;
+  locale: Locale;
+}
+
+const { project, locale } = Astro.props;
+
+const techNames = project.technologyIds
+  .map((id) => technologies.find((technology) => technology.id === id)?.name ?? id)
+  .join(' · ');
+const techLine = [techNames, project.stackNote?.[locale]].filter(Boolean).join(' · ');
+
+const actionLabels: Partial<Record<ProjectMeta['actions'][number]['type'], UIKey>> = {
+  'case-study': 'projects.caseStudy',
+  'private-source': 'projects.privateSource',
+  'lab-entry': 'projects.labEntry',
+  website: 'projects.website',
+  github: 'projects.github',
+};
+
+const visibleActions = project.actions.filter(
+  (action) => action.available && action.type !== 'case-study' && action.type !== 'lab-entry',
+);
+const titleAction = visibleActions.find((action) => action.href);
+---
+
+<article class="project-card" aria-labelledby={`project-${project.id}-title`}>
+  <div class="project-card__cover">
+    <div class="project-card__cover-top">
+      <span class="project-card__index">PROJECT / {project.index}</span>
+      <span class="project-card__note">{project.cover.note?.[locale]}</span>
+    </div>
+    <span class="project-card__word">{project.cover.word ?? project.title[locale]}</span>
+  </div>
+
+  <div class="project-card__body">
+    <div class="project-card__meta">
+      <span class="project-card__category">{project.categoryLabel[locale]}</span>
+      <span class="project-card__status">{project.statusLabel[locale]}</span>
+    </div>
+
+    <h3 class="project-card__title" id={`project-${project.id}-title`}>
+      {titleAction?.href ? (
+        <a href={titleAction.href}>{project.title[locale]}</a>
+      ) : (
+        <span>{project.title[locale]}</span>
+      )}
+    </h3>
+
+    <p class="project-card__description">{project.summary[locale]}</p>
+    <p class="project-card__tech">{techLine}</p>
+
+    {visibleActions.length > 0 && (
+      <div class="project-card__actions" aria-label={t(locale, 'aria.projectActions')}>
+        {visibleActions.map((action) => {
+          const label = actionLabels[action.type]
+            ? t(locale, actionLabels[action.type] as UIKey)
+            : action.label[locale];
+          if (action.href) {
+            const external = action.href.startsWith('http');
+            return (
+              <a
+                class="project-card__action"
+                href={action.href}
+                target={external ? '_blank' : undefined}
+                rel={external ? 'noopener noreferrer' : undefined}
+              >
+                <Icon name={action.type === 'github' ? 'github' : 'arrow-up-right'} size={10} />
+                {label}
+              </a>
+            );
+          }
+          return (
+            <span class="project-card__action" aria-label={label}>
+              <Icon name={action.type === 'private-source' ? 'lock' : 'terminal'} size={10} />
+              {label}
+            </span>
+          );
+        })}
+      </div>
+    )}
+  </div>
+</article>

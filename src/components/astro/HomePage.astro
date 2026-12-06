@@ -1,0 +1,32 @@
+---
+import type { Locale } from '../../data/types';
+import { t } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactSection from './ContactSection.astro';
+import ExperienceSection from './ExperienceSection.astro';
+import Hero from './Hero.astro';
+import ProjectsSection from './ProjectsSection.astro';
+import ServicesSection from './ServicesSection.astro';
+import TechnologySection from './TechnologySection.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const pathname = locale === 'es' ? '/es' : '/';
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.home.title')}
+  description={t(locale, 'meta.home.description')}
+  pathname={pathname}
+>
+  <Hero locale={locale} />
+  <ProjectsSection locale={locale} />
+  <TechnologySection locale={locale} />
+  <ExperienceSection locale={locale} />
+  <ServicesSection locale={locale} />
+  <ContactSection locale={locale} />
+</BaseLayout>

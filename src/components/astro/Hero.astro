@@ -1,0 +1,89 @@
+---
+import type { Locale } from '../../data/types';
+import { profile } from '../../data/profile';
+import { socialLinks } from '../../data/social';
+import { t } from '../../i18n/ui';
+import Terminal from '../islands/Terminal';
+import Icon from '../ui/Icon.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const github = socialLinks.find((link) => link.id === 'github' && link.visible);
+---
+
+<section class="home-hero" id="about" aria-labelledby="hero-title">
+  <div class="blueprint-grid" aria-hidden="true">
+    <span class="blueprint-grid__corner blueprint-grid__corner--tl"></span>
+    <span class="blueprint-grid__corner blueprint-grid__corner--br"></span>
+  </div>
+
+  <div class="shell-container home-hero__inner">
+    <div class="hero-copy">
+      <span class="section-comment hero-eyebrow">{t(locale, 'hero.comment')}</span>
+
+      <h1
+        class="hero-name"
+        id="hero-title"
+        aria-label={`${profile.displayName} ${profile.familyName}`}
+      >
+        <span class="hero-name__first">{profile.displayName}</span>
+        <span class="hero-name__family outlined-name">{profile.familyName}</span>
+      </h1>
+
+      <div class="hero-alias">
+        <strong>{profile.alias}</strong>
+        <span aria-hidden="true">/</span>
+        <span>{profile.role[locale]}</span>
+      </div>
+
+      <p class="hero-statement">{profile.headline[locale]}</p>
+      <p class="hero-support">{profile.summary[locale]}</p>
+
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="#projects">
+          {t(locale, 'hero.primary')}
+          <Icon name="arrow-right" size={14} />
+        </a>
+        <button
+          class="btn btn--secondary"
+          type="button"
+          disabled
+          aria-describedby="resume-unavailable"
+        >
+          {t(locale, 'hero.secondary')}
+          <Icon name="download" size={14} />
+        </button>
+        <span class="sr-only" id="resume-unavailable">
+          {t(locale, 'hero.secondaryUnavailable')}
+        </span>
+      </div>
+
+      <div class="hero-socials">
+        <span class="sr-only">{t(locale, 'hero.socials')}:</span>
+        {github && (
+          <a href={github.href} target="_blank" rel="noopener noreferrer">
+            <Icon name="github" size={13} />
+            {github.label}
+            <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
+          </a>
+        )}
+        <a href="#contact">
+          <Icon name="mail" size={13} />
+          {t(locale, 'hero.contactLink')}
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-terminal">
+      <Terminal client:idle locale={locale} />
+    </div>
+  </div>
+
+  <div class="hero-notes" aria-hidden="true">
+    <span>{t(locale, 'hero.notes.scroll')}</span>
+    <span>{t(locale, 'hero.notes.grid')}</span>
+  </div>
+</section>
