@@ -224,15 +224,8 @@
 .project-card__cover-top {
   display: flex;
   align-items: flex-start;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 12px;
-}
-
-.project-card__index {
-  font-family: var(--font-family-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.04em;
-  color: var(--n-accent-text);
 }
 
 .project-card__note {
@@ -429,36 +422,43 @@
   white-space: nowrap;
 }
 
-.timeline-employment {
-  position: relative;
-  padding-left: 0;
-}
-
-.timeline-employment::before {
-  position: absolute;
-  top: 6px;
-  bottom: 6px;
-  left: 5px;
-  width: 2px;
-  background: var(--n-border-strong);
-  content: '';
+.timeline {
+  --timeline-marker-size: 14px;
+  --timeline-marker-top: 4px;
+  --timeline-gap: 32px;
+  --timeline-rail-x: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--timeline-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .timeline-entry {
   position: relative;
-  padding: 0 0 36px 40px;
+  display: grid;
+  grid-template-columns: var(--timeline-marker-size) minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: start;
 }
 
-.timeline-entry:last-child {
-  padding-bottom: 0;
+.timeline-entry__rail {
+  position: absolute;
+  top: calc(var(--timeline-marker-top) + (var(--timeline-marker-size) / 2));
+  bottom: calc(
+    -1 * (var(--timeline-gap) + var(--timeline-marker-top) + (var(--timeline-marker-size) / 2))
+  );
+  left: var(--timeline-rail-x);
+  width: 2px;
+  background: var(--n-border-strong);
 }
 
 .timeline-marker {
-  position: absolute;
-  top: 4px;
-  left: 0;
-  width: 12px;
-  height: 12px;
+  z-index: 1;
+  width: var(--timeline-marker-size);
+  height: var(--timeline-marker-size);
+  margin-top: var(--timeline-marker-top);
   border: 2px solid var(--n-text-2);
   border-radius: 50%;
   background: var(--n-canvas);
@@ -469,18 +469,29 @@
   background: var(--n-accent);
 }
 
+.timeline-marker--previous {
+  border-color: var(--n-text-2);
+  background: var(--n-canvas);
+}
+
 .timeline-marker--education {
   border-color: var(--n-accent);
   background: var(--n-canvas);
 }
 
+.timeline-entry__content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+
 .timeline-entry__meta {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 10px;
+  flex-direction: column;
+  gap: 3px;
   font-family: var(--font-family-mono);
-  font-size: 0.6875rem;
+  font-size: 0.625rem;
   line-height: 1.4;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -492,31 +503,22 @@
 }
 
 .timeline-entry__title {
-  margin-top: 8px;
   font-family: var(--font-family-display);
-  font-size: clamp(1.35rem, 2.2vw, 1.5rem);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  color: var(--n-text);
-}
-
-.timeline-entry__org {
-  margin-top: 4px;
-  color: var(--n-text-2);
   font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--n-text);
 }
 
 .timeline-entry__detail {
   max-width: 680px;
-  margin-top: 8px;
   color: var(--n-text-3);
   font-size: 0.875rem;
   line-height: 1.55;
 }
 
 .timeline-entry__tech {
-  margin-top: 8px;
   font-family: var(--font-family-mono);
   font-size: 0.6875rem;
   line-height: 1.45;
@@ -524,14 +526,14 @@
   color: var(--n-text-3);
 }
 
-.timeline-education {
-  position: relative;
-  margin-top: 28px;
-  padding-left: 40px;
+.timeline-entry--education .timeline-entry__title {
+  font-size: 1.375rem;
+  line-height: 1.15;
 }
 
-.timeline-education .timeline-entry__title {
-  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+.timeline-entry--education .timeline-entry__detail {
+  color: var(--n-text);
+  font-size: 1rem;
 }
 
 .services-list {
@@ -539,53 +541,83 @@
 }
 
 .service-row {
-  display: grid;
-  grid-template-columns: 36px minmax(0, 1fr);
-  gap: 10px 16px;
-  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 0;
   border-bottom: 1px solid var(--n-border);
-}
-
-.service-row__index {
-  padding-top: 3px;
-  font-family: var(--font-family-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.04em;
-  color: var(--n-accent-text);
 }
 
 .service-row__title {
   font-family: var(--font-family-display);
-  font-size: clamp(1.2rem, 2vw, 1.5rem);
-  font-weight: 600;
+  font-size: 1.1875rem;
+  font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.02em;
   color: var(--n-text);
 }
 
 .service-row__description {
-  max-width: 640px;
-  margin-top: 6px;
+  max-width: 680px;
   color: var(--n-text-3);
   font-size: 0.875rem;
   line-height: 1.55;
 }
 
 .service-row__deliverable {
-  grid-column: 2;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  font-family: var(--font-family-mono);
-  font-size: 0.625rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--n-text-3);
+  color: var(--n-text-2);
+  font-size: 0.6875rem;
+  line-height: 1.45;
 }
 
-.service-row__deliverable strong {
-  color: var(--n-text-2);
-  font-weight: 500;
+@media (min-width: 640px) {
+  .timeline {
+    --timeline-gap: 36px;
+  }
+
+  .timeline-entry__title {
+    font-size: 1.125rem;
+  }
+
+  .timeline-entry--education .timeline-entry__title {
+    font-size: 1.625rem;
+  }
+
+  .timeline-entry--education .timeline-entry__detail {
+    font-size: 1.0625rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .service-row {
+    padding: 22px 0;
+  }
+
+  .service-row__title {
+    font-size: 1.375rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .service-row {
+    display: grid;
+    grid-template-columns: 380px minmax(0, 1fr) 230px;
+    gap: 32px;
+    align-items: center;
+    padding: 22px 0;
+  }
+
+  .service-row__title {
+    font-size: 2rem;
+  }
+
+  .service-row__deliverable {
+    text-align: right;
+  }
+
+  .timeline-entry--education .timeline-entry__title {
+    font-size: 2.125rem;
+  }
 }
 
 .contact-title {
@@ -667,23 +699,6 @@
   .tech-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px 32px;
-  }
-
-  .service-row {
-    grid-template-columns: 48px minmax(0, 1fr) 210px 20px;
-    align-items: start;
-    padding: 24px 0;
-  }
-
-  .service-row__deliverable {
-    grid-column: 3;
-    justify-content: flex-end;
-    text-align: right;
-  }
-
-  .service-row__arrow {
-    grid-column: 4;
-    color: var(--n-text-3);
   }
 }
 

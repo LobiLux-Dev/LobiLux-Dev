@@ -3,7 +3,6 @@ import type { Service } from './types';
 export const services: Service[] = [
   {
     id: 'full-stack-web-systems',
-    index: '01',
     title: {
       en: 'Full-stack web systems',
       es: 'Sistemas web full-stack',
@@ -25,7 +24,6 @@ export const services: Service[] = [
   },
   {
     id: 'internal-tools',
-    index: '02',
     title: {
       en: 'Internal tools & business software',
       es: 'Herramientas internas y software de negocio',
@@ -47,7 +45,6 @@ export const services: Service[] = [
   },
   {
     id: 'apis-integrations',
-    index: '03',
     title: {
       en: 'APIs & integrations',
       es: 'APIs e integraciones',
@@ -69,7 +66,6 @@ export const services: Service[] = [
   },
   {
     id: 'workflow-automation',
-    index: '04',
     title: {
       en: 'Workflow automation',
       es: 'Automatización de flujos',

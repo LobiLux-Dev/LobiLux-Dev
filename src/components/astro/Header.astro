@@ -1,6 +1,7 @@
 ---
 import type { Locale } from '../../data/types';
 import { moreNav, primaryNav } from '../../data/site';
+import { socialLinks } from '../../data/social';
 import { t, type UIKey } from '../../i18n/ui';
 import Icon from '../ui/Icon.astro';
 import LanguageSwitcher from '../ui/LanguageSwitcher.astro';
@@ -104,35 +105,33 @@ const contactHref = '#contact';
       {t(locale, 'nav.more')}
     </h2>
     <nav class="mobile-nav" aria-labelledby="mobile-nav-title">
-      {navItems.map((item, index) => (
+      {navItems.map((item) => (
         <a class="mobile-nav__item" href={item.href} data-mobile-link>
           <span>{item.label}</span>
-          <span class="mobile-nav__index">{String(index + 1).padStart(2, '0')}</span>
         </a>
       ))}
       <a class="mobile-nav__item" href={contactHref} data-mobile-link>
         <span>{t(locale, 'nav.contactPage')}</span>
-        <span class="mobile-nav__index">05</span>
       </a>
     </nav>
 
     <div class="mobile-dialog__footer">
       <LanguageSwitcher locale={locale} pathname={pathname} />
       <div class="mobile-dialog__actions">
-        <a
-          class="btn btn--secondary btn--small"
-          href="https://github.com/LobiLux-Dev"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {t(locale, 'nav.github')}
-          <Icon name="external" size={12} />
-          <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
-        </a>
-        <span class="btn btn--secondary btn--small" aria-disabled="true">
-          {t(locale, 'nav.resume')}
-          <span class="sr-only"> — {t(locale, 'common.unavailable')}</span>
-        </span>
+        {socialLinks
+          .filter((social) => social.visible)
+          .map((social) => (
+            <a
+              class="btn btn--secondary btn--small"
+              href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {social.label}
+              <Icon name={social.icon} size={12} />
+              <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
+            </a>
+          ))}
       </div>
     </div>
   </div>
@@ -210,6 +209,22 @@ const contactHref = '#contact';
     };
 
     closeButton.addEventListener('click', closeDialog);
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key !== 'Tab') return;
+      const focusable = [
+        ...dialog.querySelectorAll<HTMLElement>('a[href], button:not([disabled])'),
+      ].filter((element) => element.getClientRects().length > 0);
+      const first = focusable[0];
+      const last = focusable.at(-1);
+      if (!first || !last) return;
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
     dialog.addEventListener('click', (event) => {
       if (event.target === dialog) closeDialog();
     });

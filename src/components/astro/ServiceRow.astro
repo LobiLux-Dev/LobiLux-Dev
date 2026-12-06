@@ -1,7 +1,5 @@
 ---
 import type { Locale, Service } from '../../data/types';
-import { t } from '../../i18n/ui';
-import Icon from '../ui/Icon.astro';
 
 interface Props {
   service: Service;
@@ -12,18 +10,7 @@ const { service, locale } = Astro.props;
 ---
 
 <article class="service-row">
-  <span class="service-row__index" aria-hidden="true">
-    {service.index}
-  </span>
-  <div>
-    <h3 class="service-row__title">{service.title[locale]}</h3>
-    <p class="service-row__description">{service.summary[locale]}</p>
-  </div>
-  <p class="service-row__deliverable">
-    <span>{t(locale, 'services.deliverable')}</span>
-    <strong>{service.deliverables[locale].join(' · ')}</strong>
-  </p>
-  <span class="service-row__arrow" aria-hidden="true">
-    <Icon name="arrow-up-right" size={14} />
-  </span>
+  <h3 class="service-row__title">{service.title[locale]}</h3>
+  <p class="service-row__description">{service.summary[locale]}</p>
+  <p class="service-row__deliverable">{service.deliverables[locale].join(' · ')}</p>
 </article>

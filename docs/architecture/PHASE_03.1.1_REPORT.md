@@ -341,3 +341,134 @@ No new dependencies were added.
 Owner visual review of the updated homepage and terminal. If accepted, proceed to **Phase 03.2 — Core Content Routes** only after explicit approval.
 
 No push, deployment, or Phase 03.2 work has been started.
+
+---
+
+## 16. Final visual-correction pass — numbering, service rows, drawer, continuous timeline
+
+**Status:** Implemented and verified. Awaiting owner visual approval.
+**Date:** 2026-12-05
+**Guardrails:** No Phase 03.2 work, new dependencies, Worker/PDFs, README changes, push, or deployment.
+
+### 16.1 Decorative numbering removed
+
+- Project cards no longer render `PROJECT / 01–04`. The note remains right-aligned in the cover area.
+- The decorative `index` field was removed from `ProjectMeta`, `ProjectMeta` schemas, and `src/data/projects.ts`. Ordering still uses canonical `order`.
+- Homepage service rows no longer render a numbered column, repeated `DELIVERABLE` labels, or decorative arrow icons. The same removal was applied to the Pencil service masters, homepage service frames, and Services page catalog.
+- Mobile drawer items no longer render `01–05`; the reserved number column and its spacing were removed, not merely hidden.
+- Genuine metadata was preserved: dates, project status/category, technology stacks, section comments (`// projects`, `// services`, `// experience`), and real ordered sequences elsewhere.
+- The decorative `index` field was also removed from `Service`, its schema, and `src/data/services.ts`.
+
+### 16.2 Service rows
+
+- Desktop at ≥1200px uses the approved three-column composition: title `380px`, description `minmax(0, 1fr)`, deliverable `230px`, gap `32px`, align center, vertical padding `22px`.
+- Tablet (768–1199px) and mobile keep the approved stacked composition: title → description → deliverable. Rows remain flat editorial rows, not cards.
+- Deliverables are right-aligned on desktop, use canonical `services.deliverables`, sentence case, `11px`, `--n-text-2`. No repeated label and no arrow.
+- The final row shares the same grid, spacing, and border treatment as the preceding rows.
+- Spanish titles and descriptions wrap naturally without clipping or forced one-line truncation.
+- Pencil desktop, tablet, and mobile service frames now match: numbering, `DELIVERABLE` labels, and arrows removed; the first-row deliverable was aligned to the canonical value.
+- Pencil master/details for the tablet and mobile rows were normalized to Geist 11px with `#A3A3A3`.
+
+### 16.3 Mobile drawer
+
+- Header: wordmark and close control at the top.
+- Navigation: primary destinations only (`About`, `Projects`, `Experience`, `Services`, `Contact`); no numbering.
+- Footer: pinned to the bottom area with EN/ES switching plus confirmed GitHub and LinkedIn links. The disabled résumé action is absent from the drawer.
+- Layout: `100dvh` minimum and maximum height, internal `overflow-y: auto`, `overscroll-behavior: contain`, safe-area bottom padding, and `-webkit-overflow-scrolling: touch`.
+- Keyboard: explicit Tab/Shift+Tab wrapping inside the open `<dialog>`; Escape closes and restores focus to the menu button; backdrop click closes; body scroll is locked while open.
+- No-JS navigation fallback remains intact.
+- Pencil `Mobile Navigation` frame was rebuilt to the same composition: five primary items, display typography, separator rules, bottom language/social footer, and a fill spacer so the footer is pinned.
+
+### 16.4 Continuous experience timeline
+
+- `Timeline.astro` now renders one semantic `<ol class="timeline">` containing professional entries and education. Education is no longer a separate disconnected block.
+- Each entry owns a rail segment that runs from its marker center to the next marker center; the final education entry closes the rail with no trailing segment.
+- Rail geometry is content-driven through CSS variables and flex spacing. There is no fixed rail height or hard-coded offset.
+- Markers increased from `12px` to `14px`. Current is filled accent; previous is outlined; education is accent-outlined.
+- Metadata hierarchy: organization/status line, then dates beneath it; role, location/summary, and stack follow. Education keeps the larger institution heading and degree line.
+- The same geometry is used at 1440, 834, 402, 390, and 320px.
+- A temporary test-only fixture clones two additional entries in the DOM to verify rail continuity with five entries. The fixture is never published and is not part of canonical content.
+
+### 16.5 Pencil synchronization
+
+`DESIGN.pen` was edited through Pencil MCP and saved successfully.
+
+Applied:
+
+- Removed decorative project cover indexes from the project card master and all homepage project instances.
+- Removed service indexes, repeated `DELIVERABLE` labels, and decorative arrows from homepage, Services page, and component-library service frames.
+- Removed mobile drawer numbers from the Application Shell demonstration and the `Mobile Navigation` frame.
+- Merged education entries into each Experience timeline frame (homepage desktop/tablet/mobile/320 and the dedicated Experience page).
+- Recalculated every timeline rail from marker centers; enlarged marker masters, states, and instances from 12px to 14px.
+- Removed duplicated organization prefixes from detail lines where the kind line already carries the organization.
+- Rebuilt the mobile navigation footer with language and social links and pinned it to the bottom.
+- Saved state: `DESIGN.pen` (414 insertions / 1203 deletions against the pre-correction commit; the larger delta is primarily node removals, node moves, and marker/rail recalculation).
+
+No unrelated approved page composition was intentionally redesigned.
+
+### 16.6 Before/after evidence
+
+Generated from the pre-correction commit in a temporary worktree and the current build. The temporary worktree and its preview server were removed after capture.
+
+- `test-results/corrections/before/<locale>-<width>-projects.png`
+- `test-results/corrections/before/<locale>-<width>-services.png`
+- `test-results/corrections/before/<locale>-<width>-experience.png`
+- `test-results/corrections/before/<locale>-<width>-drawer.png` (402/390/320)
+- `test-results/corrections/before/<locale>-<width>-nav.png` (1440/834)
+- `test-results/corrections/after/…` — same matrix
+- `test-results/corrections/before/fixture-extra-entries.png`
+- `test-results/corrections/after/fixture-extra-entries.png`
+
+Matrix: EN/ES × 1440/834/402/390/320 = 80 targeted section/navigation images plus 2 fixture images (82 total). Old images under `test-results/before-03.1.1` were local artifacts and are not part of the repository.
+
+### 16.7 Final regression gates
+
+```text
+bun run lint                      PASS (0 errors, 0 warnings)
+bun run format:check              PASS
+bun run check                     PASS (0 errors)
+bun run validate:content          PASS (0 warnings)
+bun run test                      PASS (28/28)
+bun run build                     PASS (2 static pages)
+bun run test:e2e                  PASS (51/51)
+```
+
+- E2E increased from 42 to 51: 7 targeted correction tests plus 2 open-drawer Axe tests.
+- New assertions cover decorative-number absence in both locales, continuous-rail geometry at 1440/834/390/320, a five-entry temporary fixture, approved service-row composition, drawer social/language links, Tab/Shift+Tab containment, Escape focus restoration, short-viewport internal scrolling, page-overflow absence, and Axe on the open drawer.
+- Axe: zero serious/critical WCAG A/AA violations at 1440/834/390/320 in EN/ES and with the drawer open at 390px in both locales.
+- Lighthouse was not re-run for this correction pass. The earlier Phase 03.1.1 Lighthouse figures are not re-claimed for the changed layout.
+
+### 16.8 Acceptance criteria for this pass
+
+| Criterion                                                | Status                 |
+| -------------------------------------------------------- | ---------------------- |
+| Project numbering removed with reserved spacing          | PASS                   |
+| Service numbering, labels, and decorative arrows removed | PASS                   |
+| Mobile drawer numbering and reserved column removed      | PASS                   |
+| Genuine metadata/comments/sequences preserved            | PASS                   |
+| Service rows align to content grid                       | PASS                   |
+| Right-side desktop deliverables; no repeated label       | PASS                   |
+| Final service row aligned                                | PASS                   |
+| Natural Spanish service wrapping                         | PASS                   |
+| Drawer bottom area uses GitHub/LinkedIn/EN-ES            | PASS                   |
+| Drawer short-viewport scrolling and safe area            | PASS                   |
+| Drawer keyboard trap and focus restoration               | PASS                   |
+| One continuous timeline rail through education           | PASS                   |
+| Larger markers                                           | PASS — 14px            |
+| Data-driven rail height                                  | PASS                   |
+| Extra-entry fixture verification                         | PASS — test-only       |
+| Pencil synchronized and saved                            | PASS                   |
+| Full regression suite                                    | PASS — 28 unit, 51 E2E |
+| No horizontal overflow                                   | PASS                   |
+| Axe serious/critical                                     | PASS — zero violations |
+| Owner visual approval                                    | OPEN                   |
+| No Phase 03.2 / push / deploy                            | PASS                   |
+
+### 16.9 Remaining limitations
+
+- Owner visual acceptance against the synchronized Pencil frames remains open.
+- The Pencil 320 service stress variant remains approximate; production behavior is covered by the 320 implementation and E2E checks.
+- Secondary page compositions remain unimplemented and unsynchronized.
+- Manual screen-reader and Firefox/WebKit checks remain pending.
+- Screenshots live under ignored `test-results/`; any subsequent Playwright run resets that directory.
+- No push, deployment, or Phase 03.2 work has been started.

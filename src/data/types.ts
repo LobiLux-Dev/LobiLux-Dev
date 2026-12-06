@@ -125,7 +125,6 @@ export interface Education {
 
 export interface Service {
   id: string;
-  index: string;
   title: Localized<string>;
   summary: Localized<string>;
   deliverables: Localized<string[]>;
@@ -148,7 +147,6 @@ export interface ProjectAction {
 
 export interface ProjectMeta {
   id: string;
-  index: string;
   category: ProjectCategory;
   categoryLabel: Localized<string>;
   status: ProjectStatus;

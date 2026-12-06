@@ -103,7 +103,6 @@ export const educationSchema = z.object({
 
 export const serviceSchema = z.object({
   id: z.string().min(1),
-  index: z.string().min(1),
   title: localizedStringSchema,
   summary: localizedStringSchema,
   deliverables: localizedStringArraySchema,
@@ -121,7 +120,6 @@ const projectActionSchema = z.object({
 
 export const projectSchema = z.object({
   id: z.string().min(1),
-  index: z.string().min(1),
   category: z.enum(['professional', 'personal', 'academic', 'open-source']),
   categoryLabel: localizedStringSchema,
   status: z.enum(['in-progress', 'exploring', 'completed', 'archived']),

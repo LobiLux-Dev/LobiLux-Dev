@@ -3,7 +3,6 @@ import type { ProjectMeta } from './types';
 export const projects: ProjectMeta[] = [
   {
     id: 'disags-erp',
-    index: '01',
     category: 'professional',
     categoryLabel: { en: 'Professional', es: 'Profesional' },
     status: 'in-progress',
@@ -50,7 +49,6 @@ export const projects: ProjectMeta[] = [
   },
   {
     id: 'esp32-sensor-node',
-    index: '02',
     category: 'personal',
     categoryLabel: { en: 'Personal / Lab', es: 'Personal / Lab' },
     status: 'exploring',
@@ -80,7 +78,6 @@ export const projects: ProjectMeta[] = [
   },
   {
     id: 'interface-experiments',
-    index: '03',
     category: 'personal',
     categoryLabel: { en: 'Personal / Lab', es: 'Personal / Lab' },
     status: 'exploring',
@@ -109,7 +106,6 @@ export const projects: ProjectMeta[] = [
   },
   {
     id: 'lobilux-portfolio',
-    index: '04',
     category: 'personal',
     categoryLabel: { en: 'Personal / Design', es: 'Personal / Diseño' },
     status: 'in-progress',

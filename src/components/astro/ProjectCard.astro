@@ -33,7 +33,6 @@ const titleAction = visibleActions.find((action) => action.href);
 <article class="project-card" aria-labelledby={`project-${project.id}-title`}>
   <div class="project-card__cover">
     <div class="project-card__cover-top">
-      <span class="project-card__index">PROJECT / {project.index}</span>
       <span class="project-card__note">{project.cover.note?.[locale]}</span>
     </div>
     <span class="project-card__word">{project.cover.word ?? project.title[locale]}</span>

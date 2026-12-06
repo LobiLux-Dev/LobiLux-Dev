@@ -33,60 +33,78 @@ const professional = experiences
   .filter((experience) => experience.kind === 'professional' && experience.visibility === 'public')
   .sort((a, b) => a.order - b.order);
 const degree = education.find((item) => item.visibility === 'public');
+
+type TimelineItem = {
+  id: string;
+  kind: string;
+  date: string;
+  title: string;
+  detail?: string;
+  stack?: string;
+  markerClass: 'current' | 'previous' | 'education';
+  education?: boolean;
+};
+
+const items: TimelineItem[] = professional.map((experience) => {
+  const current = experience.end === null;
+  return {
+    id: experience.id,
+    kind: `${experience.organization} · ${
+      current ? t(locale, 'experience.current') : t(locale, 'experience.previous')
+    }`,
+    date: `${formatMonth(experience.start)} — ${
+      experience.end ? formatMonth(experience.end) : t(locale, 'experience.present')
+    }`,
+    title: experience.role[locale],
+    detail: `${experience.location.city}, ${experience.location.country} — ${
+      experience.summary[locale]
+    }`,
+    stack: techLine(experience.technologyIds),
+    markerClass: current ? 'current' : 'previous',
+  };
+});
+
+if (degree) {
+  const expected = degree.endExpected ? ` (${t(locale, 'experience.expected')})` : '';
+  items.push({
+    id: degree.id,
+    kind: t(locale, 'experience.education'),
+    date: `${degree.startYear} — ${degree.endYear}${expected} · ${t(
+      locale,
+      'experience.inProgress',
+    )}.`,
+    title: degree.institution,
+    detail: degree.degree[locale],
+    markerClass: 'education',
+    education: true,
+  });
+}
 ---
 
-<div class="timeline">
-  <div class="timeline-employment">
-    {professional.map((experience) => {
-      const current = experience.end === null;
-      return (
-        <article class="timeline-entry">
-          <span
-            class:list={[
-              'timeline-marker',
-              current ? 'timeline-marker--current' : 'timeline-marker--previous',
-            ]}
-            aria-hidden="true"
-          />
-          <div class="timeline-entry__meta">
-            <span class="timeline-entry__kind">
-              {experience.organization} ·{' '}
-              {current ? t(locale, 'experience.current') : t(locale, 'experience.previous')}
-            </span>
-            <span>
-              <time datetime={experience.start}>{formatMonth(experience.start)}</time>
-              {' — '}
-              {experience.end ? (
-                <time datetime={experience.end}>{formatMonth(experience.end)}</time>
-              ) : (
-                t(locale, 'experience.present')
-              )}
-            </span>
-          </div>
-          <h3 class="timeline-entry__title">{experience.role[locale]}</h3>
-          <p class="timeline-entry__org">
-            {experience.organization} · {experience.location.city}, {experience.location.country}
-          </p>
-          <p class="timeline-entry__detail">{experience.summary[locale]}</p>
-          <p class="timeline-entry__tech">{techLine(experience.technologyIds)}</p>
-        </article>
-      );
-    })}
-  </div>
-
-  {degree && (
-    <article class="timeline-education">
-      <span class="timeline-marker timeline-marker--education" aria-hidden="true" />
-      <div class="timeline-entry__meta">
-        <span class="timeline-entry__kind">{t(locale, 'experience.education')}</span>
-        <span>
-          {degree.startYear} — {degree.endYear}
-          {degree.endExpected ? ` (${t(locale, 'experience.expected')})` : ''} ·{' '}
-          {t(locale, 'experience.inProgress')}.
-        </span>
+<ol class="timeline">
+  {items.map((item, index) => (
+    <li class:list={['timeline-entry', item.education && 'timeline-entry--education']}>
+      {index < items.length - 1 && <span class="timeline-entry__rail" aria-hidden="true" />}
+      <span
+        class:list={['timeline-marker', `timeline-marker--${item.markerClass}`]}
+        aria-hidden="true"
+      />
+      <div class="timeline-entry__content">
+        <div class="timeline-entry__meta">
+          <span class="timeline-entry__kind">{item.kind}</span>
+          <span class="timeline-entry__dates">{item.date}</span>
+        </div>
+        <h3
+          class:list={[
+            'timeline-entry__title',
+            item.education && 'timeline-entry__title--education',
+          ]}
+        >
+          {item.title}
+        </h3>
+        {item.detail && <p class="timeline-entry__detail">{item.detail}</p>}
+        {item.stack && <p class="timeline-entry__tech">{item.stack}</p>}
       </div>
-      <h3 class="timeline-entry__title">{degree.institution}</h3>
-      <p class="timeline-entry__org">{degree.degree[locale]}</p>
-    </article>
-  )}
-</div>
+    </li>
+  ))}
+</ol>

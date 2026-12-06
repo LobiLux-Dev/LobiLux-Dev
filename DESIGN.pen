@@ -6075,19 +6075,6 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "type": "text",
-                              "id": "szyqJ",
-                              "name": "N",
-                              "fill": "$n-accent-text",
-                              "textGrowth": "fixed-width",
-                              "width": 24,
-                              "content": "02",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 9,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
                               "type": "frame",
                               "id": "ezqUH",
                               "name": "S",
@@ -6129,16 +6116,6 @@
                               "fontSize": 7,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "icon",
-                              "id": "dwkfk",
-                              "name": "I",
-                              "width": 13,
-                              "height": 13,
-                              "icon": "arrow-up-right",
-                              "library": "lucide",
-                              "fill": "$n-text-3"
                             }
                           ]
                         }
@@ -9400,19 +9377,8 @@
                               "id": "v3II6C",
                               "name": "Cover Top",
                               "width": "fill_container",
-                              "justifyContent": "space_between",
+                              "justifyContent": "end",
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "piIQH",
-                                  "name": "Cover Index",
-                                  "fill": "$n-accent-text",
-                                  "content": "PROJECT / 01",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7.5,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "KXLIP",
@@ -13839,8 +13805,8 @@
               "id": "QInbK",
               "name": "Timeline Marker Master",
               "reusable": true,
-              "width": 12,
-              "height": 12,
+              "width": 14,
+              "height": 14,
               "layout": "none",
               "children": [
                 {
@@ -13850,8 +13816,8 @@
                   "y": 0,
                   "name": "Dot",
                   "fill": "$n-accent",
-                  "width": 12,
-                  "height": 12
+                  "width": 14,
+                  "height": 14
                 }
               ]
             },
@@ -13886,8 +13852,8 @@
                       "type": "ref",
                       "ref": "QInbK",
                       "name": "Marker",
-                      "width": 12,
-                      "height": 12,
+                      "width": 14,
+                      "height": 14,
                       "descendants": {
                         "mTFWN": {
                           "fill": "$n-accent",
@@ -13921,8 +13887,8 @@
                       "type": "ref",
                       "ref": "QInbK",
                       "name": "Marker",
-                      "width": 12,
-                      "height": 12,
+                      "width": 14,
+                      "height": 14,
                       "descendants": {
                         "mTFWN": {
                           "fill": "$n-canvas",
@@ -13956,8 +13922,8 @@
                       "type": "ref",
                       "ref": "QInbK",
                       "name": "Marker",
-                      "width": 12,
-                      "height": 12,
+                      "width": 14,
+                      "height": 14,
                       "descendants": {
                         "mTFWN": {
                           "fill": "$n-canvas",
@@ -13994,8 +13960,8 @@
                   "type": "ref",
                   "ref": "QInbK",
                   "name": "Marker",
-                  "width": 12,
-                  "height": 12,
+                  "width": 14,
+                  "height": 14,
                   "descendants": {
                     "mTFWN": {
                       "fill": "$n-accent",
@@ -14093,8 +14059,8 @@
                       "type": "ref",
                       "ref": "QInbK",
                       "name": "Marker",
-                      "width": 12,
-                      "height": 12,
+                      "width": 14,
+                      "height": 14,
                       "descendants": {
                         "mTFWN": {
                           "fill": "$n-accent",
@@ -14159,8 +14125,8 @@
                       "type": "ref",
                       "ref": "QInbK",
                       "name": "Marker",
-                      "width": 12,
-                      "height": 12,
+                      "width": 14,
+                      "height": 14,
                       "descendants": {
                         "mTFWN": {
                           "fill": "$n-canvas",
@@ -15184,389 +15150,11 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "C2sDrT",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "fill": "$n-surface",
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "pbOeZ",
-                          "name": "L",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "IBWEh",
-                              "name": "Active",
-                              "fill": "#00000000",
-                              "width": 2,
-                              "height": 16
-                            },
-                            {
-                              "type": "text",
-                              "id": "cKXDv",
-                              "name": "T",
-                              "fill": "$n-text",
-                              "content": "About",
-                              "fontFamily": "$n-body",
-                              "fontSize": 16,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "b3yPp",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "content": "01",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "wgnrb",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "fill": "#00000000",
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "IyfDv",
-                          "name": "L",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "ZhpK0",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "Projects",
-                              "fontFamily": "$n-body",
-                              "fontSize": 16,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "lBNu6",
-                          "name": "N",
-                          "fill": "$n-text-3",
-                          "content": "02",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "nzm5A",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "fill": "#00000000",
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "TzlZg",
-                          "name": "L",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "wUUo6",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "Experience",
-                              "fontFamily": "$n-body",
-                              "fontSize": 16,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "ADJX8",
-                          "name": "N",
-                          "fill": "$n-text-3",
-                          "content": "03",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "Y7j4O",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "fill": "#00000000",
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "gkSz3",
-                          "name": "L",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "h6yOR",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "Services",
-                              "fontFamily": "$n-body",
-                              "fontSize": 16,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "ZZcUl",
-                          "name": "N",
-                          "fill": "$n-text-3",
-                          "content": "04",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "XMz5v",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "fill": "#00000000",
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "iE4V2",
-                          "name": "L",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "MhgcM",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "Writing",
-                              "fontFamily": "$n-body",
-                              "fontSize": 16,
-                              "fontWeight": "normal"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "Z00Tp",
-                          "name": "N",
-                          "fill": "$n-text-3",
-                          "content": "05",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "S9IRDk",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "sZfSj",
-                          "name": "T",
-                          "fill": "$n-text-2",
-                          "content": "Uses",
-                          "fontFamily": "$n-body",
-                          "fontSize": 16,
-                          "fontWeight": "normal"
-                        },
-                        {
-                          "type": "text",
-                          "id": "uN72c",
-                          "name": "N",
-                          "fill": "$n-text-3",
-                          "content": "06",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "dx4P7",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "N3Y3tT",
-                          "name": "T",
-                          "fill": "$n-text-2",
-                          "content": "Lab",
-                          "fontFamily": "$n-body",
-                          "fontSize": 16,
-                          "fontWeight": "normal"
-                        },
-                        {
-                          "type": "text",
-                          "id": "Hw2MA",
-                          "name": "N",
-                          "fill": "$n-text-3",
-                          "content": "07",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "ecoE6",
-                      "name": "Menu Item",
-                      "width": 390,
-                      "height": 56,
-                      "stroke": "$n-border",
-                      "strokeWidth": {
-                        "bottom": 1
-                      },
-                      "padding": [
-                        0,
-                        20
-                      ],
-                      "justifyContent": "space_between",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "pP0C1",
-                          "name": "T",
-                          "fill": "$n-text-2",
-                          "content": "Contact",
-                          "fontFamily": "$n-body",
-                          "fontSize": 16,
-                          "fontWeight": "normal"
-                        },
-                        {
-                          "type": "text",
-                          "id": "nHItk",
-                          "name": "N",
-                          "fill": "$n-text-3",
-                          "content": "08",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 8,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
                       "id": "bo4zd",
                       "name": "Header",
                       "width": 390,
                       "height": 60,
-                      "stroke": "$n-border",
+                      "stroke": "#292929",
                       "strokeWidth": {
                         "bottom": 1
                       },
@@ -15634,23 +15222,346 @@
                     },
                     {
                       "type": "frame",
-                      "id": "IfJoe",
-                      "name": "Footer",
+                      "id": "C2sDrT",
+                      "name": "Menu Item",
                       "width": 390,
-                      "layout": "vertical",
-                      "gap": 10,
-                      "padding": 20,
+                      "height": 56,
+                      "fill": "#00000000",
+                      "stroke": "#292929",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pbOeZ",
+                          "name": "L",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "IBWEh",
+                              "name": "Active",
+                              "fill": "#00000000",
+                              "width": 2,
+                              "height": 16
+                            },
+                            {
+                              "type": "text",
+                              "id": "cKXDv",
+                              "name": "T",
+                              "fill": "#F5F5F5",
+                              "content": "About",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 24,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wgnrb",
+                      "name": "Menu Item",
+                      "width": 390,
+                      "height": 56,
+                      "fill": "#00000000",
+                      "stroke": "#292929",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "IyfDv",
+                          "name": "L",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZhpK0",
+                              "name": "T",
+                              "fill": "#F5F5F5",
+                              "content": "Projects",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 24,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nzm5A",
+                      "name": "Menu Item",
+                      "width": 390,
+                      "height": 56,
+                      "fill": "#00000000",
+                      "stroke": "#292929",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TzlZg",
+                          "name": "L",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wUUo6",
+                              "name": "T",
+                              "fill": "#F5F5F5",
+                              "content": "Experience",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 24,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y7j4O",
+                      "name": "Menu Item",
+                      "width": 390,
+                      "height": 56,
+                      "fill": "#00000000",
+                      "stroke": "#292929",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gkSz3",
+                          "name": "L",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "h6yOR",
+                              "name": "T",
+                              "fill": "#F5F5F5",
+                              "content": "Services",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 24,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ecoE6",
+                      "name": "Menu Item",
+                      "width": 390,
+                      "height": 56,
+                      "fill": "#00000000",
+                      "stroke": "#292929",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
                       "children": [
                         {
                           "type": "text",
-                          "id": "b1L6uc",
-                          "name": "Note",
-                          "fill": "$n-text-3",
-                          "content": "ALL DESTINATIONS LIVE IN THIS DRAWER. ESC CLOSES; FOCUS IS TRAPPED WHILE OPEN.",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
+                          "id": "pP0C1",
+                          "name": "T",
+                          "fill": "#F5F5F5",
+                          "content": "Contact",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 24,
                           "fontWeight": "normal",
-                          "letterSpacing": 0.3
+                          "letterSpacing": -0.72
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FgqD6",
+                      "name": "Footer Spacer",
+                      "width": "fill_container",
+                      "height": "fill_container"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IfJoe",
+                      "name": "Footer",
+                      "width": "fill_container",
+                      "stroke": "#292929",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "padding": [
+                        18,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fBe3E",
+                          "name": "Language",
+                          "gap": 4,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "H8Ku4w",
+                              "name": "EN",
+                              "fill": "#FF936B",
+                              "content": "EN",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 0.4
+                            },
+                            {
+                              "type": "text",
+                              "id": "O3PAPs",
+                              "name": "Divider",
+                              "fill": "#8A8A8A",
+                              "content": "/",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "O0KQxL",
+                              "name": "ES",
+                              "fill": "#8A8A8A",
+                              "content": "ES",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 0.4
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EKvYl",
+                          "name": "Actions",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "V7HXx",
+                              "name": "GitHub Link",
+                              "stroke": "#292929",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                8,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YJF3K",
+                                  "name": "Label",
+                                  "fill": "#F5F5F5",
+                                  "content": "GitHub",
+                                  "fontFamily": "Geist",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "SybNr",
+                                  "name": "Icon",
+                                  "fill": "#F5F5F5",
+                                  "content": "↗",
+                                  "fontFamily": "Geist",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "C7owL",
+                              "name": "LinkedIn Link",
+                              "stroke": "#292929",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                8,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "h9wjf",
+                                  "name": "Label",
+                                  "fill": "#F5F5F5",
+                                  "content": "LinkedIn",
+                                  "fontFamily": "Geist",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "sUhwp",
+                                  "name": "Icon",
+                                  "fill": "#F5F5F5",
+                                  "content": "↗",
+                                  "fontFamily": "Geist",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -18070,10 +17981,6 @@
                             "cejWa": {
                               "height": 190
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 01",
-                              "fontSize": 10
-                            },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM",
                               "fontSize": 10
@@ -18127,10 +18034,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 190
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 02",
-                              "fontSize": 10
                             },
                             "KXLIP": {
                               "content": "EMBEDDED SYSTEMS",
@@ -18195,10 +18098,6 @@
                             "cejWa": {
                               "height": 190
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 03",
-                              "fontSize": 10
-                            },
                             "KXLIP": {
                               "content": "STUDIES",
                               "fontSize": 10
@@ -18252,10 +18151,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 190
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 04",
-                              "fontSize": 10
                             },
                             "KXLIP": {
                               "content": "PORTFOLIO SYSTEM",
@@ -18744,21 +18639,10 @@
                       "type": "frame",
                       "id": "bzBWq",
                       "name": "Development History",
-                      "width": 756,
+                      "width": "fill_container",
                       "layout": "vertical",
                       "gap": 14,
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "amQPf",
-                          "name": "Label",
-                          "fill": "$n-accent-text",
-                          "content": "PROFESSIONAL EXPERIENCE",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "hx9Jr",
@@ -18771,12 +18655,12 @@
                               "type": "rectangle",
                               "id": "uadCG",
                               "layoutPosition": "absolute",
-                              "x": 5,
-                              "y": 6,
+                              "x": 6,
+                              "y": 7,
                               "name": "Rail",
                               "fill": "#3A3A3A",
                               "width": 2,
-                              "height": 98
+                              "height": 204
                             },
                             {
                               "type": "frame",
@@ -18790,8 +18674,8 @@
                                   "type": "ref",
                                   "ref": "QInbK",
                                   "name": "Marker",
-                                  "width": 12,
-                                  "height": 12,
+                                  "width": 14,
+                                  "height": 14,
                                   "descendants": {
                                     "mTFWN": {
                                       "fill": "$n-accent",
@@ -18847,7 +18731,7 @@
                                       "fill": "$n-text-2",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                                      "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 10,
@@ -18869,8 +18753,8 @@
                                   "type": "ref",
                                   "ref": "QInbK",
                                   "name": "Marker",
-                                  "width": 12,
-                                  "height": 12,
+                                  "width": 14,
+                                  "height": 14,
                                   "descendants": {
                                     "mTFWN": {
                                       "fill": "$n-canvas",
@@ -18926,7 +18810,7 @@
                                       "fill": "$n-text-2",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Universidad Politécnica de Aguascalientes · Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
+                                      "content": "Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 10,
@@ -18935,93 +18819,83 @@
                                   ]
                                 }
                               ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "nGGgG",
-                      "name": "Education",
-                      "width": 460,
-                      "layout": "vertical",
-                      "gap": 10,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "kFVX7",
-                          "name": "Education Entry",
-                          "width": "fill_container",
-                          "gap": 24,
-                          "children": [
-                            {
-                              "id": "k2ySS",
-                              "type": "ref",
-                              "ref": "QInbK",
-                              "name": "Marker",
-                              "width": 12,
-                              "height": 12,
-                              "descendants": {
-                                "mTFWN": {
-                                  "fill": "$n-canvas",
-                                  "stroke": "$n-accent",
-                                  "strokeWidth": 2
-                                }
-                              }
                             },
                             {
                               "type": "frame",
-                              "id": "G4TX1",
-                              "name": "Content",
+                              "id": "kFVX7",
+                              "name": "Education Entry",
                               "width": "fill_container",
-                              "layout": "vertical",
-                              "gap": 6,
+                              "gap": 24,
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "r6F5wn",
-                                  "name": "Label",
-                                  "fill": "$n-accent-text",
-                                  "content": "EDUCATION / IN PROGRESS",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 9,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.4
+                                  "id": "k2ySS",
+                                  "type": "ref",
+                                  "ref": "QInbK",
+                                  "name": "Marker",
+                                  "width": 14,
+                                  "height": 14,
+                                  "descendants": {
+                                    "mTFWN": {
+                                      "fill": "$n-canvas",
+                                      "stroke": "$n-accent",
+                                      "strokeWidth": 2
+                                    }
+                                  }
                                 },
                                 {
-                                  "type": "text",
-                                  "id": "WbB0m",
-                                  "name": "University",
-                                  "fill": "$n-text",
-                                  "textGrowth": "fixed-width",
+                                  "type": "frame",
+                                  "id": "G4TX1",
+                                  "name": "Content",
                                   "width": "fill_container",
-                                  "content": "Universidad Politécnica de Aguascalientes",
-                                  "lineHeight": 1.15,
-                                  "fontFamily": "$n-display",
-                                  "fontSize": 34,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "QezPp",
-                                  "name": "Degree",
-                                  "fill": "$n-text",
-                                  "content": "Computer Systems Engineering",
-                                  "fontFamily": "$n-body",
-                                  "fontSize": 17,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "H5HBNO",
-                                  "name": "Note",
-                                  "fill": "$n-text-3",
-                                  "content": "2023 — 2027 (Expected) · In progress.",
-                                  "lineHeight": 1.6,
-                                  "fontFamily": "$n-body",
-                                  "fontSize": 11,
-                                  "fontWeight": "normal"
+                                  "layout": "vertical",
+                                  "gap": 6,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "r6F5wn",
+                                      "name": "Label",
+                                      "fill": "$n-accent-text",
+                                      "content": "EDUCATION / IN PROGRESS",
+                                      "fontFamily": "$n-mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": 0.4
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "WbB0m",
+                                      "name": "University",
+                                      "fill": "$n-text",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "Universidad Politécnica de Aguascalientes",
+                                      "lineHeight": 1.15,
+                                      "fontFamily": "$n-display",
+                                      "fontSize": 34,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "QezPp",
+                                      "name": "Degree",
+                                      "fill": "$n-text",
+                                      "content": "Computer Systems Engineering",
+                                      "fontFamily": "$n-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "H5HBNO",
+                                      "name": "Note",
+                                      "fill": "$n-text-3",
+                                      "content": "2023 — 2027 (Expected) · In progress.",
+                                      "lineHeight": 1.6,
+                                      "fontFamily": "$n-body",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -19146,19 +19020,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "uvoc7",
-                          "name": "Index",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 40,
-                          "content": "01",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
-                          "type": "text",
                           "id": "q0feet",
                           "name": "Title",
                           "fill": "$n-text",
@@ -19194,36 +19055,15 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "lrA2f",
-                              "name": "Label",
-                              "fill": "$n-text-3",
-                              "content": "DELIVERABLE",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.4
-                            },
-                            {
-                              "type": "text",
                               "id": "W7JEz",
                               "name": "Text",
                               "fill": "$n-text-2",
-                              "content": "A scoped build",
+                              "content": "Sites, dashboards, web apps",
                               "fontFamily": "$n-body",
                               "fontSize": 11,
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "Tie9t",
-                          "name": "Arrow",
-                          "width": 14,
-                          "height": 14,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -19243,19 +19083,6 @@
                       ],
                       "alignItems": "center",
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "OgTn2",
-                          "name": "Index",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 40,
-                          "content": "02",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "text",
                           "id": "bKdd3",
@@ -19293,17 +19120,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "m0IRIT",
-                              "name": "Label",
-                              "fill": "$n-text-3",
-                              "content": "DELIVERABLE",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.4
-                            },
-                            {
-                              "type": "text",
                               "id": "htUPU",
                               "name": "Text",
                               "fill": "$n-text-2",
@@ -19313,16 +19129,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "L9x2Vu",
-                          "name": "Arrow",
-                          "width": 14,
-                          "height": 14,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -19342,19 +19148,6 @@
                       ],
                       "alignItems": "center",
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "lZjt3",
-                          "name": "Index",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 40,
-                          "content": "03",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "text",
                           "id": "B7xhfL",
@@ -19392,17 +19185,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "tQVfw",
-                              "name": "Label",
-                              "fill": "$n-text-3",
-                              "content": "DELIVERABLE",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.4
-                            },
-                            {
-                              "type": "text",
                               "id": "J4oVK",
                               "name": "Text",
                               "fill": "$n-text-2",
@@ -19412,16 +19194,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "Fqqb7",
-                          "name": "Arrow",
-                          "width": 14,
-                          "height": 14,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -19441,19 +19213,6 @@
                       ],
                       "alignItems": "center",
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "W3kora",
-                          "name": "Index",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 40,
-                          "content": "04",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "text",
                           "id": "hADNM",
@@ -19491,17 +19250,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "CtjUk",
-                              "name": "Label",
-                              "fill": "$n-text-3",
-                              "content": "DELIVERABLE",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.4
-                            },
-                            {
-                              "type": "text",
                               "id": "k0Cm55",
                               "name": "Text",
                               "fill": "$n-text-2",
@@ -19511,16 +19259,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "KcYWJ",
-                          "name": "Arrow",
-                          "width": 14,
-                          "height": 14,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     }
@@ -21503,10 +21241,6 @@
                             "cejWa": {
                               "height": 170
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 01",
-                              "fontSize": 10
-                            },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM",
                               "fontSize": 10
@@ -21560,10 +21294,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 170
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 02",
-                              "fontSize": 10
                             },
                             "KXLIP": {
                               "content": "EMBEDDED SYSTEMS",
@@ -21628,10 +21358,6 @@
                             "cejWa": {
                               "height": 170
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 03",
-                              "fontSize": 10
-                            },
                             "KXLIP": {
                               "content": "STUDIES",
                               "fontSize": 10
@@ -21685,10 +21411,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 170
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 04",
-                              "fontSize": 10
                             },
                             "KXLIP": {
                               "content": "PORTFOLIO SYSTEM",
@@ -22179,12 +21901,12 @@
                       "type": "rectangle",
                       "id": "Vgde6",
                       "layoutPosition": "absolute",
-                      "x": 5,
-                      "y": 6,
+                      "x": 6,
+                      "y": 7,
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 96
+                      "height": 200
                     },
                     {
                       "type": "frame",
@@ -22198,8 +21920,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-accent",
@@ -22255,7 +21977,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                              "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -22277,8 +21999,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -22334,7 +22056,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Universidad Politécnica de Aguascalientes · Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
+                              "content": "Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -22343,17 +22065,7 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "i8nOQF",
-                  "name": "Education",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
+                    },
                     {
                       "type": "frame",
                       "id": "U1ohcX",
@@ -22366,8 +22078,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -22535,19 +22247,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "ZJWh0",
-                              "name": "N",
-                              "fill": "$n-accent-text",
-                              "textGrowth": "fixed-width",
-                              "width": 26,
-                              "content": "01",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 8,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "sIQD3",
                               "name": "T",
                               "fill": "$n-text",
@@ -22576,10 +22275,10 @@
                           "type": "text",
                           "id": "CTm1s",
                           "name": "Del",
-                          "fill": "$n-text-3",
-                          "content": "DELIVERABLE — A SCOPED BUILD",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
+                          "fill": "#A3A3A3",
+                          "content": "Sites, dashboards, web apps",
+                          "fontFamily": "Geist",
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         }
@@ -22611,19 +22310,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "fnLYg",
-                              "name": "N",
-                              "fill": "$n-accent-text",
-                              "textGrowth": "fixed-width",
-                              "width": 26,
-                              "content": "02",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 8,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "n77xZ",
                               "name": "T",
                               "fill": "$n-text",
@@ -22652,10 +22338,10 @@
                           "type": "text",
                           "id": "gYb5U",
                           "name": "Del",
-                          "fill": "$n-text-3",
-                          "content": "DELIVERABLE — A WORKING SYSTEM",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
+                          "fill": "#A3A3A3",
+                          "content": "A working internal system",
+                          "fontFamily": "Geist",
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         }
@@ -22687,19 +22373,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "sGPpW",
-                              "name": "N",
-                              "fill": "$n-accent-text",
-                              "textGrowth": "fixed-width",
-                              "width": 26,
-                              "content": "03",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 8,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "IfBrL",
                               "name": "T",
                               "fill": "$n-text",
@@ -22728,10 +22401,10 @@
                           "type": "text",
                           "id": "vbhig",
                           "name": "Del",
-                          "fill": "$n-text-3",
-                          "content": "DELIVERABLE — A DOCUMENTED INTERFACE",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
+                          "fill": "#A3A3A3",
+                          "content": "A documented interface",
+                          "fontFamily": "Geist",
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         }
@@ -22763,19 +22436,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "iVcPw",
-                              "name": "N",
-                              "fill": "$n-accent-text",
-                              "textGrowth": "fixed-width",
-                              "width": 26,
-                              "content": "04",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 8,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "bTtW9",
                               "name": "T",
                               "fill": "$n-text",
@@ -22804,10 +22464,10 @@
                           "type": "text",
                           "id": "XjMkG",
                           "name": "Del",
-                          "fill": "$n-text-3",
-                          "content": "DELIVERABLE — A RELIABLE HANDOFF",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
+                          "fill": "#A3A3A3",
+                          "content": "A reliable handoff",
+                          "fontFamily": "Geist",
+                          "fontSize": 11,
                           "fontWeight": "normal",
                           "letterSpacing": 0.3
                         }
@@ -24537,10 +24197,6 @@
                             "cejWa": {
                               "height": 150
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 01",
-                              "fontSize": 10
-                            },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM",
                               "fontSize": 10
@@ -24603,10 +24259,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 150
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 02",
-                              "fontSize": 10
                             },
                             "KXLIP": {
                               "content": "EMBEDDED SYSTEMS",
@@ -24671,10 +24323,6 @@
                             "cejWa": {
                               "height": 150
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 03",
-                              "fontSize": 10
-                            },
                             "KXLIP": {
                               "content": "STUDIES",
                               "fontSize": 10
@@ -24737,10 +24385,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 150
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 04",
-                              "fontSize": 10
                             },
                             "KXLIP": {
                               "content": "PORTFOLIO SYSTEM",
@@ -25267,12 +24911,12 @@
                       "type": "rectangle",
                       "id": "Q3tJNE",
                       "layoutPosition": "absolute",
-                      "x": 5,
-                      "y": 6,
+                      "x": 6,
+                      "y": 7,
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 105
+                      "height": 204
                     },
                     {
                       "type": "frame",
@@ -25286,8 +24930,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-accent",
@@ -25343,7 +24987,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                              "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -25365,8 +25009,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -25422,7 +25066,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Universidad Politécnica de Aguascalientes · Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
+                              "content": "Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -25431,17 +25075,7 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "iKQZo",
-                  "name": "Education",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
+                    },
                     {
                       "type": "frame",
                       "id": "Wz192",
@@ -25454,8 +25088,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -25616,19 +25250,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "A9T8O",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 20,
-                          "content": "01",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
-                          "type": "text",
                           "id": "W41eek",
                           "name": "T",
                           "fill": "$n-text",
@@ -25657,10 +25278,10 @@
                       "type": "text",
                       "id": "DWn17",
                       "name": "Del",
-                      "fill": "$n-text-3",
-                      "content": "DELIVERABLE — A SCOPED BUILD",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 6.5,
+                      "fill": "#A3A3A3",
+                      "content": "Sites, dashboards, web apps",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -25692,19 +25313,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "baMo8",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 20,
-                          "content": "02",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
-                          "type": "text",
                           "id": "WBCuB",
                           "name": "T",
                           "fill": "$n-text",
@@ -25733,10 +25341,10 @@
                       "type": "text",
                       "id": "JzYXY",
                       "name": "Del",
-                      "fill": "$n-text-3",
-                      "content": "DELIVERABLE — A WORKING SYSTEM",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 6.5,
+                      "fill": "#A3A3A3",
+                      "content": "A working internal system",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -25768,19 +25376,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "vjXXI",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 20,
-                          "content": "03",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
-                          "type": "text",
                           "id": "p1aKn",
                           "name": "T",
                           "fill": "$n-text",
@@ -25809,10 +25404,10 @@
                       "type": "text",
                       "id": "c17WM",
                       "name": "Del",
-                      "fill": "$n-text-3",
-                      "content": "DELIVERABLE — A DOCUMENTED INTERFACE",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 6.5,
+                      "fill": "#A3A3A3",
+                      "content": "A documented interface",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -25844,19 +25439,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "hQAps",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 20,
-                          "content": "04",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 7,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
-                          "type": "text",
                           "id": "skgvF",
                           "name": "T",
                           "fill": "$n-text",
@@ -25885,10 +25467,10 @@
                       "type": "text",
                       "id": "IqLtw",
                       "name": "Del",
-                      "fill": "$n-text-3",
-                      "content": "DELIVERABLE — A RELIABLE HANDOFF",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 6.5,
+                      "fill": "#A3A3A3",
+                      "content": "A reliable handoff",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
                       "fontWeight": "normal",
                       "letterSpacing": 0.3
                     }
@@ -27300,9 +26882,6 @@
                     "cejWa": {
                       "height": 110
                     },
-                    "piIQH": {
-                      "fontSize": 10
-                    },
                     "KXLIP": {
                       "content": "ENTERPRISE PLATFORM",
                       "fontSize": 10
@@ -27658,12 +27237,12 @@
                       "type": "rectangle",
                       "id": "koAGH",
                       "layoutPosition": "absolute",
-                      "x": 5,
-                      "y": 6,
+                      "x": 6,
+                      "y": 7,
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 137
+                      "height": 297
                     },
                     {
                       "type": "frame",
@@ -27677,8 +27256,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-accent",
@@ -27734,7 +27313,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                              "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 8.5,
@@ -27781,8 +27360,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -27861,17 +27440,7 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "exWdp",
-                  "name": "Education",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
+                    },
                     {
                       "type": "frame",
                       "id": "nBG6Z",
@@ -27884,8 +27453,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -28014,17 +27583,6 @@
                   ],
                   "children": [
                     {
-                      "type": "text",
-                      "id": "coN5t",
-                      "name": "N",
-                      "fill": "$n-text-3",
-                      "content": "01",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
                       "type": "frame",
                       "id": "GC75w",
                       "name": "C",
@@ -28073,17 +27631,6 @@
                     0
                   ],
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "r2jP1e",
-                      "name": "N",
-                      "fill": "$n-text-3",
-                      "content": "02",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
                     {
                       "type": "frame",
                       "id": "DseQZ",
@@ -28134,17 +27681,6 @@
                   ],
                   "children": [
                     {
-                      "type": "text",
-                      "id": "GPND4",
-                      "name": "N",
-                      "fill": "$n-text-3",
-                      "content": "03",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
                       "type": "frame",
                       "id": "YQLgq",
                       "name": "C",
@@ -28193,17 +27729,6 @@
                     0
                   ],
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "J1nE4",
-                      "name": "N",
-                      "fill": "$n-text-3",
-                      "content": "04",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
                     {
                       "type": "frame",
                       "id": "w7EM9P",
@@ -45397,12 +44922,12 @@
                       "type": "rectangle",
                       "id": "nqaEn",
                       "layoutPosition": "absolute",
-                      "x": 5,
-                      "y": 6,
+                      "x": 6,
+                      "y": 7,
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 128
+                      "height": 242
                     },
                     {
                       "type": "frame",
@@ -45416,8 +44941,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-accent",
@@ -45473,7 +44998,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
+                              "content": "Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 11,
@@ -45520,8 +45045,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -45600,17 +45125,7 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "p08MJx",
-                  "name": "Education",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
+                    },
                     {
                       "type": "frame",
                       "id": "IRjzu",
@@ -45623,8 +45138,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -46360,12 +45875,12 @@
                       "type": "rectangle",
                       "id": "vEdf6",
                       "layoutPosition": "absolute",
-                      "x": 5,
-                      "y": 6,
+                      "x": 6,
+                      "y": 7,
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 138
+                      "height": 247
                     },
                     {
                       "type": "frame",
@@ -46379,8 +45894,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-accent",
@@ -46436,7 +45951,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
+                              "content": "Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 10,
@@ -46483,8 +45998,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -46563,17 +46078,7 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "lMODR",
-                  "name": "Education",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
+                    },
                     {
                       "type": "frame",
                       "id": "x0rx86",
@@ -46586,8 +46091,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -47161,12 +46666,12 @@
                       "type": "rectangle",
                       "id": "wXszy",
                       "layoutPosition": "absolute",
-                      "x": 5,
-                      "y": 6,
+                      "x": 6,
+                      "y": 7,
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 155
+                      "height": 273
                     },
                     {
                       "type": "frame",
@@ -47180,8 +46685,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-accent",
@@ -47237,7 +46742,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
+                              "content": "Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9.5,
@@ -47284,8 +46789,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -47364,17 +46869,7 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "j3g2su",
-                  "name": "Education",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 10,
-                  "children": [
+                    },
                     {
                       "type": "frame",
                       "id": "s0jCf",
@@ -47387,8 +46882,8 @@
                           "type": "ref",
                           "ref": "QInbK",
                           "name": "Marker",
-                          "width": 12,
-                          "height": 12,
+                          "width": 14,
+                          "height": 14,
                           "descendants": {
                             "mTFWN": {
                               "fill": "$n-canvas",
@@ -48311,9 +47806,6 @@
                             "cejWa": {
                               "height": 190
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 01"
-                            },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM"
                             },
@@ -48362,9 +47854,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 190
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 02"
                             },
                             "KXLIP": {
                               "content": "EMBEDDED SYSTEMS"
@@ -48424,9 +47913,6 @@
                             "cejWa": {
                               "height": 190
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 03"
-                            },
                             "KXLIP": {
                               "content": "STUDIES"
                             },
@@ -48475,9 +47961,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 190
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 04"
                             },
                             "KXLIP": {
                               "content": "PORTFOLIO SYSTEM"
@@ -49348,9 +48831,6 @@
                             "cejWa": {
                               "height": 170
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 01"
-                            },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM"
                             },
@@ -49399,9 +48879,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 170
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 02"
                             },
                             "KXLIP": {
                               "content": "EMBEDDED SYSTEMS"
@@ -49461,9 +48938,6 @@
                             "cejWa": {
                               "height": 170
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 03"
-                            },
                             "KXLIP": {
                               "content": "STUDIES"
                             },
@@ -49512,9 +48986,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 170
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 04"
                             },
                             "KXLIP": {
                               "content": "PORTFOLIO SYSTEM"
@@ -50225,9 +49696,6 @@
                             "cejWa": {
                               "height": 150
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 01"
-                            },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM"
                             },
@@ -50285,9 +49753,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 150
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 02"
                             },
                             "KXLIP": {
                               "content": "EMBEDDED SYSTEMS"
@@ -50347,9 +49812,6 @@
                             "cejWa": {
                               "height": 150
                             },
-                            "piIQH": {
-                              "content": "PROJECT / 03"
-                            },
                             "KXLIP": {
                               "content": "STUDIES"
                             },
@@ -50407,9 +49869,6 @@
                           "descendants": {
                             "cejWa": {
                               "height": 150
-                            },
-                            "piIQH": {
-                              "content": "PROJECT / 04"
                             },
                             "KXLIP": {
                               "content": "PORTFOLIO SYSTEM"
@@ -59009,19 +58468,6 @@
                       ],
                       "children": [
                         {
-                          "type": "text",
-                          "id": "o64Nhp",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "01",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
                           "type": "frame",
                           "id": "P6jJrS",
                           "name": "Main",
@@ -59118,16 +58564,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "AzbLS",
-                          "name": "I",
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -59146,19 +58582,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "bo0fy",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "02",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "QiSTf",
@@ -59256,16 +58679,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "dNAVP",
-                          "name": "I",
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -59284,19 +58697,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "FF8cJ",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "03",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "cFRKc",
@@ -59394,16 +58794,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "QGMDm",
-                          "name": "I",
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -59422,19 +58812,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "C9Wmva",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "04",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "G0Xd5",
@@ -59532,16 +58909,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "fQtia",
-                          "name": "I",
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     }
@@ -60564,19 +59931,6 @@
                       ],
                       "children": [
                         {
-                          "type": "text",
-                          "id": "pirIo",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "01",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
                           "type": "frame",
                           "id": "VW05w",
                           "name": "Main",
@@ -60673,19 +60027,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "zAF6C",
-                          "x": 0,
-                          "y": 166,
-                          "name": "I",
-                          "enabled": false,
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -60705,19 +60046,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "W7bSm",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "02",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "sbWSx",
@@ -60815,19 +60143,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "Unnfv",
-                          "x": 0,
-                          "y": 166,
-                          "name": "I",
-                          "enabled": false,
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -60847,19 +60162,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "BZIBC",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "03",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "LLXwk",
@@ -60957,19 +60259,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "pLopu",
-                          "x": 0,
-                          "y": 166,
-                          "name": "I",
-                          "enabled": false,
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     },
@@ -60989,19 +60278,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "vGier",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "04",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "GGeZb",
@@ -61099,19 +60375,6 @@
                               "fontWeight": "normal"
                             }
                           ]
-                        },
-                        {
-                          "type": "icon",
-                          "id": "FPh5p",
-                          "x": 0,
-                          "y": 166,
-                          "name": "I",
-                          "enabled": false,
-                          "width": 13,
-                          "height": 13,
-                          "icon": "arrow-up-right",
-                          "library": "lucide",
-                          "fill": "$n-text-3"
                         }
                       ]
                     }
@@ -61974,19 +61237,6 @@
                       ],
                       "children": [
                         {
-                          "type": "text",
-                          "id": "xULro",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "01",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
                           "type": "frame",
                           "id": "DGSoH",
                           "name": "Main",
@@ -62102,19 +61352,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "HzKwl",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "02",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "LYpPM",
@@ -62232,19 +61469,6 @@
                       ],
                       "children": [
                         {
-                          "type": "text",
-                          "id": "fgwCu",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "03",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
-                        {
                           "type": "frame",
                           "id": "KN7te",
                           "name": "Main",
@@ -62360,19 +61584,6 @@
                         0
                       ],
                       "children": [
-                        {
-                          "type": "text",
-                          "id": "XmR2W",
-                          "name": "N",
-                          "fill": "$n-accent-text",
-                          "textGrowth": "fixed-width",
-                          "width": 34,
-                          "content": "04",
-                          "fontFamily": "$n-mono",
-                          "fontSize": 9,
-                          "fontWeight": "normal",
-                          "letterSpacing": 0.3
-                        },
                         {
                           "type": "frame",
                           "id": "BciHJ",
