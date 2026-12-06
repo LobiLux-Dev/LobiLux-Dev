@@ -14040,8 +14040,8 @@
                   "type": "rectangle",
                   "id": "XiKPO",
                   "layoutPosition": "absolute",
-                  "x": 5,
-                  "y": 6,
+                  "x": 6,
+                  "y": 7,
                   "name": "Rail",
                   "fill": "#3A3A3A",
                   "width": 2,
@@ -18639,10 +18639,21 @@
                       "type": "frame",
                       "id": "bzBWq",
                       "name": "Development History",
-                      "width": "fill_container",
+                      "width": 756,
                       "layout": "vertical",
                       "gap": 14,
                       "children": [
+                        {
+                          "type": "text",
+                          "id": "FgmQf",
+                          "name": "Label",
+                          "fill": "$n-accent-text",
+                          "content": "PROFESSIONAL EXPERIENCE",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 7,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.3
+                        },
                         {
                           "type": "frame",
                           "id": "hx9Jr",
@@ -18660,7 +18671,7 @@
                               "name": "Rail",
                               "fill": "#3A3A3A",
                               "width": 2,
-                              "height": 204
+                              "height": 102
                             },
                             {
                               "type": "frame",
@@ -18731,7 +18742,7 @@
                                       "fill": "$n-text-2",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                                      "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 10,
@@ -18810,7 +18821,7 @@
                                       "fill": "$n-text-2",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
+                                      "content": "Universidad Politécnica de Aguascalientes · Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 10,
@@ -18819,83 +18830,93 @@
                                   ]
                                 }
                               ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K6HLLn",
+                      "name": "Education",
+                      "width": 460,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kFVX7",
+                          "name": "Education Entry",
+                          "width": "fill_container",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "id": "k2ySS",
+                              "type": "ref",
+                              "ref": "QInbK",
+                              "name": "Marker",
+                              "width": 14,
+                              "height": 14,
+                              "descendants": {
+                                "mTFWN": {
+                                  "fill": "$n-canvas",
+                                  "stroke": "$n-accent",
+                                  "strokeWidth": 2
+                                }
+                              }
                             },
                             {
                               "type": "frame",
-                              "id": "kFVX7",
-                              "name": "Education Entry",
+                              "id": "G4TX1",
+                              "name": "Content",
                               "width": "fill_container",
-                              "gap": 24,
+                              "layout": "vertical",
+                              "gap": 6,
                               "children": [
                                 {
-                                  "id": "k2ySS",
-                                  "type": "ref",
-                                  "ref": "QInbK",
-                                  "name": "Marker",
-                                  "width": 14,
-                                  "height": 14,
-                                  "descendants": {
-                                    "mTFWN": {
-                                      "fill": "$n-canvas",
-                                      "stroke": "$n-accent",
-                                      "strokeWidth": 2
-                                    }
-                                  }
+                                  "type": "text",
+                                  "id": "r6F5wn",
+                                  "name": "Label",
+                                  "fill": "$n-accent-text",
+                                  "content": "EDUCATION / IN PROGRESS",
+                                  "fontFamily": "$n-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 0.4
                                 },
                                 {
-                                  "type": "frame",
-                                  "id": "G4TX1",
-                                  "name": "Content",
+                                  "type": "text",
+                                  "id": "WbB0m",
+                                  "name": "University",
+                                  "fill": "$n-text",
+                                  "textGrowth": "fixed-width",
                                   "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 6,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "r6F5wn",
-                                      "name": "Label",
-                                      "fill": "$n-accent-text",
-                                      "content": "EDUCATION / IN PROGRESS",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 9,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.4
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "WbB0m",
-                                      "name": "University",
-                                      "fill": "$n-text",
-                                      "textGrowth": "fixed-width",
-                                      "width": "fill_container",
-                                      "content": "Universidad Politécnica de Aguascalientes",
-                                      "lineHeight": 1.15,
-                                      "fontFamily": "$n-display",
-                                      "fontSize": 34,
-                                      "fontWeight": "normal"
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "QezPp",
-                                      "name": "Degree",
-                                      "fill": "$n-text",
-                                      "content": "Computer Systems Engineering",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 17,
-                                      "fontWeight": "normal"
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "H5HBNO",
-                                      "name": "Note",
-                                      "fill": "$n-text-3",
-                                      "content": "2023 — 2027 (Expected) · In progress.",
-                                      "lineHeight": 1.6,
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 11,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
+                                  "content": "Universidad Politécnica de Aguascalientes",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "$n-display",
+                                  "fontSize": 34,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "QezPp",
+                                  "name": "Degree",
+                                  "fill": "$n-text",
+                                  "content": "Computer Systems Engineering",
+                                  "fontFamily": "$n-body",
+                                  "fontSize": 17,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "H5HBNO",
+                                  "name": "Note",
+                                  "fill": "$n-text-3",
+                                  "content": "2023 — 2027 (Expected) · In progress.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "$n-body",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
                                 }
                               ]
                             }
@@ -21906,7 +21927,7 @@
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 200
+                      "height": 100
                     },
                     {
                       "type": "frame",
@@ -21977,7 +21998,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -22056,7 +22077,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
+                              "content": "Universidad Politécnica de Aguascalientes · Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -22065,7 +22086,17 @@
                           ]
                         }
                       ]
-                    },
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AdkmY",
+                  "name": "Education",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
                     {
                       "type": "frame",
                       "id": "U1ohcX",
@@ -24916,7 +24947,7 @@
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 204
+                      "height": 109
                     },
                     {
                       "type": "frame",
@@ -24987,7 +25018,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -25066,7 +25097,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
+                              "content": "Universidad Politécnica de Aguascalientes · Aguascalientes, Mexico — Angular, NestJS, PostgreSQL, PHP.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9,
@@ -25075,7 +25106,17 @@
                           ]
                         }
                       ]
-                    },
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OmNHa",
+                  "name": "Education",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
                     {
                       "type": "frame",
                       "id": "Wz192",
@@ -27242,7 +27283,7 @@
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 297
+                      "height": 141
                     },
                     {
                       "type": "frame",
@@ -27313,7 +27354,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
+                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software, SAP B1, APIs, access control and automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 8.5,
@@ -27440,7 +27481,17 @@
                           ]
                         }
                       ]
-                    },
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m6gyOM",
+                  "name": "Education",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
                     {
                       "type": "frame",
                       "id": "nBG6Z",
@@ -44927,7 +44978,7 @@
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 242
+                      "height": 128
                     },
                     {
                       "type": "frame",
@@ -44998,7 +45049,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
+                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 11,
@@ -45125,7 +45176,17 @@
                           ]
                         }
                       ]
-                    },
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gFBcu",
+                  "name": "Education",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
                     {
                       "type": "frame",
                       "id": "IRjzu",
@@ -45880,7 +45941,7 @@
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 247
+                      "height": 138
                     },
                     {
                       "type": "frame",
@@ -45951,7 +46012,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
+                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 10,
@@ -46078,7 +46139,17 @@
                           ]
                         }
                       ]
-                    },
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MpIEH",
+                  "name": "Education",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
                     {
                       "type": "frame",
                       "id": "x0rx86",
@@ -46671,7 +46742,7 @@
                       "name": "Rail",
                       "fill": "#3A3A3A",
                       "width": 2,
-                      "height": 273
+                      "height": 155
                     },
                     {
                       "type": "frame",
@@ -46742,7 +46813,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
+                              "content": "DISAGS · Aguascalientes, Mexico — internal enterprise software: catalog, quotations, authorization, API and database architecture, SAP Business One integrations and workflow automation.",
                               "lineHeight": 1.5,
                               "fontFamily": "$n-body",
                               "fontSize": 9.5,
@@ -46869,7 +46940,17 @@
                           ]
                         }
                       ]
-                    },
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AuYlJ",
+                  "name": "Education",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
                     {
                       "type": "frame",
                       "id": "s0jCf",

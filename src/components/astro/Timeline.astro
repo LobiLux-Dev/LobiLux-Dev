@@ -33,78 +33,69 @@ const professional = experiences
   .filter((experience) => experience.kind === 'professional' && experience.visibility === 'public')
   .sort((a, b) => a.order - b.order);
 const degree = education.find((item) => item.visibility === 'public');
-
-type TimelineItem = {
-  id: string;
-  kind: string;
-  date: string;
-  title: string;
-  detail?: string;
-  stack?: string;
-  markerClass: 'current' | 'previous' | 'education';
-  education?: boolean;
-};
-
-const items: TimelineItem[] = professional.map((experience) => {
-  const current = experience.end === null;
-  return {
-    id: experience.id,
-    kind: `${experience.organization} · ${
-      current ? t(locale, 'experience.current') : t(locale, 'experience.previous')
-    }`,
-    date: `${formatMonth(experience.start)} — ${
-      experience.end ? formatMonth(experience.end) : t(locale, 'experience.present')
-    }`,
-    title: experience.role[locale],
-    detail: `${experience.location.city}, ${experience.location.country} — ${
-      experience.summary[locale]
-    }`,
-    stack: techLine(experience.technologyIds),
-    markerClass: current ? 'current' : 'previous',
-  };
-});
-
-if (degree) {
-  const expected = degree.endExpected ? ` (${t(locale, 'experience.expected')})` : '';
-  items.push({
-    id: degree.id,
-    kind: t(locale, 'experience.education'),
-    date: `${degree.startYear} — ${degree.endYear}${expected} · ${t(
-      locale,
-      'experience.inProgress',
-    )}.`,
-    title: degree.institution,
-    detail: degree.degree[locale],
-    markerClass: 'education',
-    education: true,
-  });
-}
+const expected = degree?.endExpected ? ` (${t(locale, 'experience.expected')})` : '';
 ---
 
-<ol class="timeline">
-  {items.map((item, index) => (
-    <li class:list={['timeline-entry', item.education && 'timeline-entry--education']}>
-      {index < items.length - 1 && <span class="timeline-entry__rail" aria-hidden="true" />}
-      <span
-        class:list={['timeline-marker', `timeline-marker--${item.markerClass}`]}
-        aria-hidden="true"
-      />
-      <div class="timeline-entry__content">
-        <div class="timeline-entry__meta">
-          <span class="timeline-entry__kind">{item.kind}</span>
-          <span class="timeline-entry__dates">{item.date}</span>
-        </div>
-        <h3
-          class:list={[
-            'timeline-entry__title',
-            item.education && 'timeline-entry__title--education',
-          ]}
-        >
-          {item.title}
-        </h3>
-        {item.detail && <p class="timeline-entry__detail">{item.detail}</p>}
-        {item.stack && <p class="timeline-entry__tech">{item.stack}</p>}
+<div class="experience-layout">
+  <div class="experience-professional">
+    <p class="experience-label">{t(locale, 'experience.professional')}</p>
+    <ol class="timeline timeline--professional">
+      {professional.map((experience, index) => {
+        const current = experience.end === null;
+        const detail = `${experience.organization} · ${experience.location.city}, ${
+          experience.location.country
+        } — ${experience.summary[locale]}`;
+
+        return (
+          <li class="timeline-entry">
+            {index < professional.length - 1 && (
+              <span class="timeline-entry__rail" aria-hidden="true" />
+            )}
+            <span
+              class:list={[
+                'timeline-marker',
+                current ? 'timeline-marker--current' : 'timeline-marker--previous',
+              ]}
+              aria-hidden="true"
+            />
+            <div class="timeline-entry__content">
+              <div class="timeline-entry__meta">
+                <span class="timeline-entry__kind">
+                  {experience.organization} ·{' '}
+                  {current ? t(locale, 'experience.current') : t(locale, 'experience.previous')}
+                </span>
+                <span class="timeline-entry__dates">
+                  <time datetime={experience.start}>{formatMonth(experience.start)}</time>
+                  {' — '}
+                  {experience.end ? (
+                    <time datetime={experience.end}>{formatMonth(experience.end)}</time>
+                  ) : (
+                    t(locale, 'experience.present')
+                  )}
+                </span>
+              </div>
+              <h3 class="timeline-entry__title">{experience.role[locale]}</h3>
+              <p class="timeline-entry__detail">{detail}</p>
+              <p class="timeline-entry__tech">{techLine(experience.technologyIds)}</p>
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  </div>
+
+  {degree && (
+    <article class="timeline-education">
+      <span class="timeline-marker timeline-marker--education" aria-hidden="true" />
+      <div class="timeline-education__content">
+        <span class="timeline-education__label">{t(locale, 'experience.education')}</span>
+        <h3 class="timeline-education__title">{degree.institution}</h3>
+        <p class="timeline-education__degree">{degree.degree[locale]}</p>
+        <p class="timeline-education__note">
+          {degree.startYear} — {degree.endYear}
+          {expected} · {t(locale, 'experience.inProgress')}.
+        </p>
       </div>
-    </li>
-  ))}
-</ol>
+    </article>
+  )}
+</div>

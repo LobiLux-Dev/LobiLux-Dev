@@ -15,7 +15,9 @@ type TimelineGeometry = {
 
 async function timelineGeometry(page: Page): Promise<TimelineGeometry[]> {
   return page.evaluate(() => {
-    return [...document.querySelectorAll<HTMLElement>('.timeline-entry')].map((entry) => {
+    return [
+      ...document.querySelectorAll<HTMLElement>('.timeline--professional .timeline-entry'),
+    ].map((entry) => {
       const marker = entry.querySelector<HTMLElement>('.timeline-marker');
       const rail = entry.querySelector<HTMLElement>('.timeline-entry__rail');
       const markerBox = marker?.getBoundingClientRect();
@@ -32,7 +34,7 @@ async function timelineGeometry(page: Page): Promise<TimelineGeometry[]> {
 }
 
 function expectContinuousRail(geometry: TimelineGeometry[]) {
-  expect(geometry.length).toBeGreaterThanOrEqual(3);
+  expect(geometry.length).toBeGreaterThanOrEqual(2);
 
   for (let index = 0; index < geometry.length - 1; index += 1) {
     const entry = geometry[index];
@@ -86,54 +88,147 @@ test.describe('visual corrections', () => {
     });
   }
 
-  test('renders one continuous rail through every entry including education', async ({ page }) => {
+  test('keeps the professional rail continuous and education independent', async ({ page }) => {
     for (const width of [1440, 834, 390, 320]) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto('/', { waitUntil: 'networkidle' });
 
       const geometry = await timelineGeometry(page);
-      expect(geometry.length, `${width}px entries`).toBe(3);
+      expect(geometry.length, `${width}px professional entries`).toBe(2);
       expectContinuousRail(geometry);
+
+      const education = await page.evaluate(() => {
+        const block = document.querySelector<HTMLElement>('.timeline-education');
+        const professional = document.querySelector<HTMLElement>('.timeline--professional');
+        const marker = block?.querySelector<HTMLElement>('.timeline-marker');
+        return {
+          exists: Boolean(block),
+          markerCount: block?.querySelectorAll('.timeline-marker').length ?? 0,
+          markerWidth: marker?.getBoundingClientRect().width ?? null,
+          hasRail: Boolean(block?.querySelector('.timeline-entry__rail')),
+          insideProfessional: Boolean(professional?.querySelector('.timeline-education')),
+        };
+      });
+
+      expect(education.exists, `${width}px education block`).toBe(true);
+      expect(education.markerCount).toBe(1);
+      expect(education.markerWidth).toBeCloseTo(14, 0);
+      expect(education.hasRail, 'education is not connected to the rail').toBe(false);
+      expect(education.insideProfessional).toBe(false);
     }
   });
 
-  test('keeps the rail continuous when temporary entries are appended', async ({ page }) => {
+  test('extends the professional rail without changing education', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/', { waitUntil: 'networkidle' });
 
-    const geometry = await page.evaluate(() => {
-      const timeline = document.querySelector<HTMLElement>('.timeline');
-      if (!timeline) throw new Error('timeline missing');
+    const result = await page.evaluate(() => {
+      const timeline = document.querySelector<HTMLElement>('.timeline--professional');
+      if (!timeline) throw new Error('professional timeline missing');
 
       const entries = [...timeline.querySelectorAll<HTMLElement>('.timeline-entry')];
       const last = entries.at(-1);
-      if (!last) throw new Error('timeline entries missing');
+      const source = entries[0];
+      if (!last || !source) throw new Error('professional entries missing');
 
-      // Test-only fixture: clone existing entries in the DOM. Nothing is published.
-      for (const source of entries.slice(0, 2)) {
+      // Test-only fixture: clone the first entry (which owns a rail) in the DOM.
+      for (let index = 0; index < 2; index += 1) {
         const clone = source.cloneNode(true) as HTMLElement;
         clone.querySelector('.timeline-entry__title')!.textContent =
           'Temporary fixture entry with additional content';
         timeline.insertBefore(clone, last);
       }
 
-      return [...timeline.querySelectorAll<HTMLElement>('.timeline-entry')].map((entry) => {
-        const marker = entry.querySelector<HTMLElement>('.timeline-marker');
-        const rail = entry.querySelector<HTMLElement>('.timeline-entry__rail');
-        const markerBox = marker?.getBoundingClientRect();
-        const railBox = rail?.getBoundingClientRect();
-        return {
-          markerCenter: markerBox ? markerBox.top + markerBox.height / 2 : null,
-          markerWidth: markerBox?.width ?? null,
-          markerHeight: markerBox?.height ?? null,
-          railTop: railBox?.top ?? null,
-          railBottom: railBox?.bottom ?? null,
-        };
-      });
+      const geometry = [...timeline.querySelectorAll<HTMLElement>('.timeline-entry')].map(
+        (entry) => {
+          const marker = entry.querySelector<HTMLElement>('.timeline-marker');
+          const rail = entry.querySelector<HTMLElement>('.timeline-entry__rail');
+          const markerBox = marker?.getBoundingClientRect();
+          const railBox = rail?.getBoundingClientRect();
+          return {
+            markerCenter: markerBox ? markerBox.top + markerBox.height / 2 : null,
+            markerWidth: markerBox?.width ?? null,
+            markerHeight: markerBox?.height ?? null,
+            railTop: railBox?.top ?? null,
+            railBottom: railBox?.bottom ?? null,
+          };
+        },
+      );
+
+      return {
+        geometry,
+        professionalCount: timeline.querySelectorAll('.timeline-entry').length,
+        educationCount: document.querySelectorAll('.timeline-education').length,
+        educationInsideProfessional: Boolean(timeline.querySelector('.timeline-education')),
+      };
     });
 
-    expect(geometry.length).toBe(5);
-    expectContinuousRail(geometry);
+    expect(result.geometry.length).toBe(4);
+    expect(result.professionalCount).toBe(4);
+    expect(result.educationCount).toBe(1);
+    expect(result.educationInsideProfessional).toBe(false);
+    expectContinuousRail(result.geometry);
+  });
+
+  test('uses two desktop columns and stacked groups on smaller viewports', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto('/');
+
+    const desktop = await page.evaluate(() => {
+      const layout = document.querySelector<HTMLElement>('.experience-layout');
+      const professional = document.querySelector<HTMLElement>('.experience-professional');
+      const education = document.querySelector<HTMLElement>('.timeline-education');
+      const professionalBox = professional?.getBoundingClientRect();
+      const educationBox = education?.getBoundingClientRect();
+      return {
+        display: layout ? getComputedStyle(layout).display : null,
+        columns: layout
+          ? getComputedStyle(layout).gridTemplateColumns.split(' ').filter(Boolean).length
+          : 0,
+        professionalLeft: professionalBox?.left ?? null,
+        professionalRight: professionalBox?.right ?? null,
+        professionalTop: professionalBox?.top ?? null,
+        educationLeft: educationBox?.left ?? null,
+        educationTop: educationBox?.top ?? null,
+      };
+    });
+
+    expect(desktop.display).toBe('grid');
+    expect(desktop.columns).toBe(2);
+    expect(desktop.professionalLeft).not.toBeNull();
+    expect(desktop.educationLeft).not.toBeNull();
+    expect(desktop.educationLeft as number).toBeGreaterThan(desktop.professionalRight as number);
+    expect(desktop.educationTop as number).toBeCloseTo(desktop.professionalTop as number, 0);
+
+    for (const width of [834, 390, 320]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/');
+
+      const stacked = await page.evaluate(() => {
+        const layout = document.querySelector<HTMLElement>('.experience-layout');
+        const professional = document.querySelector<HTMLElement>('.experience-professional');
+        const education = document.querySelector<HTMLElement>('.timeline-education');
+        const lastEntry = document.querySelector<HTMLElement>(
+          '.timeline--professional .timeline-entry:last-child',
+        );
+        const professionalBox = professional?.getBoundingClientRect();
+        const educationBox = education?.getBoundingClientRect();
+        const lastEntryBox = lastEntry?.getBoundingClientRect();
+        return {
+          display: layout ? getComputedStyle(layout).display : null,
+          professionalLeft: professionalBox?.left ?? null,
+          educationLeft: educationBox?.left ?? null,
+          educationTop: educationBox?.top ?? null,
+          lastEntryBottom: lastEntryBox?.bottom ?? null,
+        };
+      });
+
+      expect(stacked.display, `${width}px layout`).toBe('flex');
+      expect(
+        Math.abs((stacked.educationLeft as number) - (stacked.professionalLeft as number)),
+      ).toBeLessThanOrEqual(1);
+      expect(stacked.educationTop as number).toBeGreaterThan(stacked.lastEntryBottom as number);
+    }
   });
 
   test('service rows use the approved responsive composition', async ({ page }) => {

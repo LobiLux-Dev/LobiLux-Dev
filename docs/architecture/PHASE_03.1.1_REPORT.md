@@ -472,3 +472,109 @@ bun run test:e2e                  PASS (51/51)
 - Manual screen-reader and Firefox/WebKit checks remain pending.
 - Screenshots live under ignored `test-results/`; any subsequent Playwright run resets that directory.
 - No push, deployment, or Phase 03.2 work has been started.
+
+---
+
+## 17. Experience composition restoration
+
+**Status:** Restored to the original approved Pencil composition. Awaiting final owner visual approval.
+**Date:** 2026-12-05
+**Supersedes:** Section 16.4's continuous-timeline interpretation. The continuous requirement now applies only to professional experience entries.
+
+### 17.1 Root cause
+
+The previous correction pass interpreted “continuous timeline” as a single timeline covering both professional experience and education. It:
+
+- Merged professional entries and the education entry into one `<ol>` at every viewport.
+- Removed the approved desktop two-column composition.
+- Made education appear as a third timeline item rather than an independent academic block.
+- Extended the rail toward the education marker at every breakpoint.
+
+The error was conceptual, not a CSS defect: education is a separate data group and must remain visually independent.
+
+### 17.2 Original Pencil references used
+
+The original geometry was recovered from the pre-correction Pencil revision (`7dca917`) and the original full-page desktop export, not from the incorrect browser implementation.
+
+- `b0V478` — Homepage desktop 1440: `756px` professional column + `64px` gap + `460px` education column.
+- `lXucA` — Homepage tablet 834: professional timeline then independent education.
+- `N6GD5` — Homepage mobile 390: same stacked order.
+- `Xs8mc` — Homepage compact 320: same stacked order.
+- `ctaMM`, `MFsVG`, `SChEt` — dedicated Experience page desktop/tablet/mobile: professional timeline then independent education.
+- Timeline marker master and marker states: marker size retained at the improved `14px`.
+
+### 17.3 Restored implementation
+
+- Desktop at ≥1200px uses two independent columns: `minmax(0, 756fr)` and `minmax(0, 460fr)` with a `64px` column gap.
+- Left column: `PROFESSIONAL EXPERIENCE` label, DISAGS entry, Universidad Politécnica entry, and a continuous rail connecting professional marker centers only.
+- Right column: independent education block starting at the row top with its own outlined orange marker.
+- Tablet, mobile, and compact mobile use one column in this order: section heading/description → professional timeline → independent education block.
+- Education is never inside the professional timeline and has no rail segment.
+- Professional entries use per-entry rail segments, so additional jobs extend the rail automatically and the last professional marker closes it.
+- Markers remain `14px`. No fixed rail height or hard-coded entry offsets were introduced.
+- Education hierarchy restored: label, prominent university name, degree, and `2023 — 2027 (Expected) · In progress.`
+- Professional details restored to `Organization · City, Country — summary`, with the technology line retained.
+- All approved non-experience changes — numbering removal, service rows, drawer, hero, terminal, LinkedIn, footer, contact, localization, accessibility — were preserved.
+
+### 17.4 Files modified
+
+- `src/components/astro/Timeline.astro` — split professional and education groups, restored hierarchy and independent education block.
+- `src/styles/homepage.css` — two-column desktop grid, stacked responsive groups, professional-only rails, education typography.
+- `tests/e2e/visual-corrections.spec.ts` — replaced “education connected” assertions with professional-only rail and education-independence checks; added desktop/stacked layout coverage.
+- `DESIGN.pen` — restored original experience composition and saved.
+- `docs/architecture/PHASE_03.1.1_REPORT.md` — this section.
+
+### 17.5 Pencil synchronization
+
+Restored and saved through Pencil MCP:
+
+- Moved education entries back into separate `Education` frames in homepage desktop/tablet/mobile/320 and the dedicated Experience page desktop/tablet/mobile.
+- Recreated the desktop `PROFESSIONAL EXPERIENCE` label.
+- Recalculated all rails against professional markers only; education now sits outside every timeline.
+- Restored the original detail hierarchy and organization/location prefixes.
+- Retained the approved `14px` marker size.
+- Aligned the shared `Timeline Group Master` rail to the 14px marker centers.
+- Node audit: 8 Education frames and 1 label added; no nodes removed; remaining changes are confined to the Homepage, Experience, and shared timeline master frames.
+
+### 17.6 Before/after screenshots
+
+- Before (incorrect merged composition): `test-results/experience-restore/before/<locale>-<width>.png`
+- After (restored composition): `test-results/experience-restore/after/<locale>-<width>.png`
+- Full-page 1440 reference: `test-results/experience-restore/{before,after}/<locale>-1440-full.png`
+
+Matrix: EN/ES × 1920/1440/1366/1280/834/402/390/320 = 32 section images plus 4 full-page references (36 total).
+
+### 17.7 Responsive verification
+
+- Desktop: measured `756px / 460px` columns at 1440 with a `64px` gap; education top aligns with the professional column top; right column is populated.
+- Tablet/mobile/320: measured one-column stacking; education begins below the last professional entry with matching left alignment.
+- Professional rail: connects the first and second professional marker centers at every width; no rail is emitted for the last professional entry.
+- Education: exactly one marker per block, `14px`, no rail, never nested inside `.timeline--professional`.
+- Temporary five-entry fixture: extra professional entries extend the rail correctly; education remains one independent block.
+- Spanish text wraps naturally with no horizontal overflow.
+- Non-experience sections: text content and section dimensions were compared against the pre-restoration commit at 1440/834/390/320 in EN/ES; zero differences were found.
+
+### 17.8 Actual regression results
+
+```text
+bun run lint                      PASS (0 errors, 0 warnings)
+bun run format:check              PASS
+bun run check                     PASS (0 errors)
+bun run validate:content          PASS (0 warnings)
+bun run test                      PASS (28/28)
+bun run build                     PASS (2 static pages)
+bun run test:e2e                  PASS (52/52)
+```
+
+- E2E increased from 51 to 52 with the new desktop-column/stacked-group test.
+- Axe remains zero serious/critical across 1440/834/390/320 in both locales and with the drawer open.
+- Lighthouse was not re-run for this restoration; earlier figures are not re-claimed.
+- No new dependencies were added.
+
+### 17.9 Remaining limitations
+
+- Final owner visual approval remains open.
+- The dedicated Experience page remains stacked at all widths, matching its original Pencil reference; only the homepage desktop uses two columns.
+- Compact 320 retains the existing production education type scale for legibility while preserving the original stacked composition.
+- Manual screen-reader and Firefox/WebKit verification remain pending.
+- No Phase 03.2 work, push, or deployment has been started.

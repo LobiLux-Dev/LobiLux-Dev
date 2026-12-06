@@ -422,12 +422,36 @@
   white-space: nowrap;
 }
 
-.timeline {
+.experience-layout {
   --timeline-marker-size: 14px;
   --timeline-marker-top: 4px;
   --timeline-gap: 32px;
   --timeline-rail-x: 6px;
   display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.experience-professional {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.experience-label {
+  display: none;
+  font-family: var(--font-family-mono);
+  font-size: 0.625rem;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--n-accent-text);
+}
+
+.timeline {
+  display: flex;
+  min-width: 0;
   flex-direction: column;
   gap: var(--timeline-gap);
   margin: 0;
@@ -526,14 +550,53 @@
   color: var(--n-text-3);
 }
 
-.timeline-entry--education .timeline-entry__title {
-  font-size: 1.375rem;
-  line-height: 1.15;
+.timeline-education {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: var(--timeline-marker-size) minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: start;
 }
 
-.timeline-entry--education .timeline-entry__detail {
+.timeline-education .timeline-marker {
+  margin-top: var(--timeline-marker-top);
+}
+
+.timeline-education__content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.timeline-education__label {
+  font-family: var(--font-family-mono);
+  font-size: 0.625rem;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--n-accent-text);
+}
+
+.timeline-education__title {
+  font-family: var(--font-family-display);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--n-text);
+}
+
+.timeline-education__degree {
   color: var(--n-text);
   font-size: 1rem;
+  line-height: 1.45;
+}
+
+.timeline-education__note {
+  color: var(--n-text-3);
+  font-size: 0.6875rem;
+  line-height: 1.6;
 }
 
 .services-list {
@@ -579,11 +642,11 @@
     font-size: 1.125rem;
   }
 
-  .timeline-entry--education .timeline-entry__title {
+  .timeline-education__title {
     font-size: 1.625rem;
   }
 
-  .timeline-entry--education .timeline-entry__detail {
+  .timeline-education__degree {
     font-size: 1.0625rem;
   }
 }
@@ -599,6 +662,18 @@
 }
 
 @media (min-width: 1200px) {
+  .experience-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 756fr) minmax(0, 460fr);
+    column-gap: 64px;
+    row-gap: 0;
+    align-items: start;
+  }
+
+  .experience-label {
+    display: block;
+  }
+
   .service-row {
     display: grid;
     grid-template-columns: 380px minmax(0, 1fr) 230px;
@@ -615,7 +690,7 @@
     text-align: right;
   }
 
-  .timeline-entry--education .timeline-entry__title {
+  .timeline-education__title {
     font-size: 2.125rem;
   }
 }
