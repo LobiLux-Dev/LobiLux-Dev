@@ -1,0 +1,164 @@
+---
+import type { Locale } from '../../data/types';
+import { aboutCuriosity } from '../../data/about';
+import { education, experiences } from '../../data/experience';
+import { profile } from '../../data/profile';
+import { homeAnchorPath, localizedPath } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../ui/Icon.astro';
+import PageHeader from './PageHeader.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const pathname = locale === 'es' ? '/es/about' : '/about';
+const localeCode = locale === 'es' ? 'es-MX' : 'en-US';
+const monthFormatter = new Intl.DateTimeFormat(localeCode, {
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+const school = education.find((item) => item.visibility === 'public');
+const professional = experiences
+  .filter((experience) => experience.kind === 'professional' && experience.visibility === 'public')
+  .sort((a, b) => a.order - b.order);
+
+function formatMonth(value: string): string {
+  const [yearPart, monthPart] = value.split('-');
+  return monthFormatter
+    .format(new Date(Date.UTC(Number(yearPart ?? 1970), Number(monthPart ?? 1) - 1, 1)))
+    .replace('.', '');
+}
+
+const experienceLines = professional.map(
+  (experience) =>
+    `${experience.organization} · ${experience.role[locale]} · ${formatMonth(experience.start)} — ${
+      experience.end ? formatMonth(experience.end) : t(locale, 'experience.present')
+    }`,
+);
+
+const links = [
+  {
+    label: t(locale, 'nav.projects'),
+    description: t(locale, 'about.projectsDesc'),
+    href: localizedPath(locale, '/projects'),
+  },
+  {
+    label: t(locale, 'nav.experience'),
+    description: t(locale, 'about.experienceDesc'),
+    href: localizedPath(locale, '/experience'),
+  },
+  {
+    label: t(locale, 'nav.contactPage'),
+    description: t(locale, 'about.contactDesc'),
+    href: homeAnchorPath(locale, 'contact'),
+  },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.about.title')}
+  description={t(locale, 'meta.about.description')}
+  pathname={pathname}
+>
+  <section class="section page-section" aria-labelledby="about-title">
+    <div class="shell-container">
+      <PageHeader
+        comment={t(locale, 'hero.comment')}
+        title={t(locale, 'about.title')}
+        lede={profile.about[locale][0]}
+        titleClass="page-title--about"
+        id="about-title"
+      />
+
+      <div class="about-layout">
+        <div class="about-body">
+          {profile.about[locale].slice(1).map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+          <blockquote class="about-quote">{profile.pullQuote[locale]}</blockquote>
+        </div>
+
+        <aside class="about-panel" aria-labelledby="about-currently-title">
+          <h2 class="about-panel__label" id="about-currently-title">
+            {t(locale, 'about.currently')}
+          </h2>
+          {school && (
+            <>
+              <div class="about-panel__row">
+                <span class="about-panel__key">{t(locale, 'experience.education')}</span>
+                <span class="about-panel__value">
+                  {school.degree[locale]}
+                  <br />
+                  {school.startYear} — {school.endYear}
+                  {school.endExpected ? ` (${t(locale, 'experience.expected')})` : ''}
+                </span>
+              </div>
+              <div class="about-panel__row">
+                <span class="about-panel__key">{t(locale, 'terminal.university')}</span>
+                <span class="about-panel__value">{school.institution}</span>
+              </div>
+            </>
+          )}
+          <div class="about-panel__row">
+            <span class="about-panel__key">{t(locale, 'terminal.location')}</span>
+            <span class="about-panel__value">
+              {profile.location.city}, {profile.location.country}
+            </span>
+          </div>
+          <div class="about-panel__row">
+            <span class="about-panel__key">{t(locale, 'about.environment')}</span>
+            <span class="about-panel__value">{profile.environment}</span>
+          </div>
+          <div class="about-panel__row">
+            <span class="about-panel__key">{t(locale, 'terminal.focus')}</span>
+            <span class="about-panel__value">{profile.focusAreas[locale].join(' · ')}</span>
+          </div>
+          <div class="about-panel__row">
+            <span class="about-panel__key">{t(locale, 'nav.experience')}</span>
+            <span class="about-panel__value">
+              {experienceLines.map((line) => (
+                <span class="about-panel__line">{line}</span>
+              ))}
+            </span>
+          </div>
+        </aside>
+      </div>
+
+      <section class="about-curiosity" aria-labelledby="about-curiosity-title">
+        <h2 class="page-subhead" id="about-curiosity-title">
+          {t(locale, 'about.curiosityTitle')}
+        </h2>
+        <div class="about-curiosity__grid">
+          {aboutCuriosity.map((item) => (
+            <article class="about-curiosity__item">
+              <h3 class="about-curiosity__title">{item.title[locale]}</h3>
+              <p class="about-curiosity__description">{item.description[locale]}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="about-links" aria-labelledby="about-links-title">
+        <h2 class="page-subhead" id="about-links-title">
+          {t(locale, 'about.linksTitle')}
+        </h2>
+        <div class="about-links__grid">
+          {links.map((link) => (
+            <a class="about-link" href={link.href}>
+              <span class="about-link__label">
+                {link.label}
+                <Icon name="arrow-up-right" size={12} />
+              </span>
+              <span class="about-link__description">{link.description}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

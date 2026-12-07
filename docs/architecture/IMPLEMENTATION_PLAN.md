@@ -1,7 +1,7 @@
 # Implementation Plan — LobiLux Portfolio
 
-**Status:** Phase 03.0 approved. Phase 03.1 implemented. Phase 03.1.1 visual refinement implemented; awaiting owner visual approval. See `PHASE_03.1.1_REPORT.md`.
-**Date:** 2026-12-05
+**Status:** Phase 03.0–03.2 implemented. Phase 03.1.1 and the restored experience composition are approved. Phase 03.2 awaits owner content and visual review. See `PHASE_03.2_REPORT.md`.
+**Date:** 2026-12-06
 
 ## Phase 03.1 owner-approved amendments
 

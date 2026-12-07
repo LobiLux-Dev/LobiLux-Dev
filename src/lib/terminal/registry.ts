@@ -4,6 +4,7 @@ import { socialLinks } from '../../data/social';
 import { projects } from '../../data/projects';
 import { technologies, technologyCategories } from '../../data/technologies';
 import type { Locale } from '../../data/types';
+import { homeAnchorPath, localizedPath } from '../../i18n/routes';
 import { t, type UIKey } from '../../i18n/ui';
 import type { TerminalContext, TerminalLine, TerminalResult } from './types';
 
@@ -28,14 +29,16 @@ export const publicCommands: TerminalCommandInfo[] = [
 
 export const commandNames = publicCommands.map((command) => command.name);
 
-const routeMap: Record<string, string> = {
-  about: '#about',
-  projects: '#projects',
-  experience: '#experience',
-  services: '#services',
-  contact: '#contact',
-  home: '#top',
-};
+function routeMap(locale: Locale): Record<string, string> {
+  return {
+    about: localizedPath(locale, '/about'),
+    projects: localizedPath(locale, '/projects'),
+    experience: localizedPath(locale, '/experience'),
+    services: localizedPath(locale, '/services'),
+    contact: homeAnchorPath(locale, 'contact'),
+    home: localizedPath(locale, '/'),
+  };
+}
 
 const maxInputLength = 64;
 const maxTokens = 4;
@@ -129,13 +132,14 @@ function contact(locale: Locale): TerminalLine[] {
 }
 
 function listRoutes(locale: Locale): TerminalLine[] {
+  const routes = routeMap(locale);
   return [
     line(t(locale, 'terminal.lsTitle'), 'accent'),
-    line('#about'),
-    line('#projects'),
-    line('#experience'),
-    line('#services'),
-    line('#contact'),
+    line(routes.about ?? '/about'),
+    line(routes.projects ?? '/projects'),
+    line(routes.experience ?? '/experience'),
+    line(routes.services ?? '/services'),
+    line(routes.contact ?? '/#contact'),
   ];
 }
 
@@ -197,7 +201,7 @@ export function runTerminalCommand(raw: string, context: TerminalContext): Termi
       };
     case 'cd': {
       const target = args[0]?.toLowerCase();
-      const href = target ? routeMap[target] : undefined;
+      const href = target ? routeMap(context.locale)[target] : undefined;
       if (!href) {
         return {
           action: 'output',

@@ -43,10 +43,18 @@ export interface Profile {
     countryCode: string;
   };
   focus: Localized<string[]>;
+  focusAreas: Localized<string[]>;
   interests: Localized<string[]>;
+  environment: string;
   status: Localized<string>;
   about: Localized<string[]>;
   pullQuote: Localized<string>;
+}
+
+export interface AboutCuriosity {
+  id: string;
+  title: Localized<string>;
+  description: Localized<string>;
 }
 
 export interface SocialLink {

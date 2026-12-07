@@ -1,0 +1,52 @@
+---
+import type { Locale } from '../../data/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const nodes = [
+  {
+    label: locale === 'es' ? 'Cliente' : 'Client',
+    detail: 'React · TypeScript · Apollo',
+  },
+  {
+    label: locale === 'es' ? 'API' : 'API',
+    detail: 'NestJS · GraphQL',
+  },
+  {
+    label: locale === 'es' ? 'Autorización' : 'Authorization',
+    detail: locale === 'es' ? 'Políticas RBAC' : 'RBAC policies',
+  },
+  {
+    label: locale === 'es' ? 'Datos' : 'Data',
+    detail: 'PostgreSQL',
+  },
+  {
+    label: locale === 'es' ? 'SAP' : 'SAP',
+    detail: 'Business One',
+  },
+];
+const label =
+  locale === 'es'
+    ? 'Arquitectura de alto nivel. No es un mapa de despliegue.'
+    : 'High-level architecture. Not a deployment map.';
+---
+
+<figure class="architecture-diagram" aria-label={label}>
+  <ol class="architecture-diagram__flow">
+    {nodes.map((node, index) => (
+      <li class="architecture-diagram__node">
+        <span class="architecture-diagram__label">{node.label}</span>
+        <span class="architecture-diagram__detail">{node.detail}</span>
+        {index < nodes.length - 1 && (
+          <span class="architecture-diagram__arrow" aria-hidden="true">
+            →
+          </span>
+        )}
+      </li>
+    ))}
+  </ol>
+  <figcaption>{label}</figcaption>
+</figure>

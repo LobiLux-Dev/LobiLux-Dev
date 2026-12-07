@@ -1,8 +1,10 @@
+import { aboutCuriosity } from '../../data/about';
 import { education, experiences } from '../../data/experience';
 import { profile } from '../../data/profile';
-import { projects } from '../../data/projects';
+import { projects, projectCategories } from '../../data/projects';
 import { resumeConfig } from '../../data/resume';
 import {
+  aboutCuriositySchema,
   educationSchema,
   experienceSchema,
   profileSchema,
@@ -63,6 +65,7 @@ export function validateContent(): ContentValidationResult {
   }
 
   for (const [label, items, schema] of [
+    ['aboutCuriosity', aboutCuriosity, aboutCuriositySchema],
     ['socialLinks', socialLinks, socialLinkSchema],
     ['technologyCategories', technologyCategories, technologyCategorySchema],
     ['technologies', technologies, technologySchema],
@@ -80,6 +83,7 @@ export function validateContent(): ContentValidationResult {
     }
   }
 
+  uniqueIds(aboutCuriosity, 'aboutCuriosity', errors);
   uniqueIds(socialLinks, 'socialLinks', errors);
   uniqueIds(technologyCategories, 'technologyCategories', errors);
   uniqueIds(technologies, 'technologies', errors);
@@ -87,8 +91,16 @@ export function validateContent(): ContentValidationResult {
   uniqueIds(education, 'education', errors);
   uniqueIds(services, 'services', errors);
   uniqueIds(projects, 'projects', errors);
+  uniqueIds(
+    projectCategories.filter((category) => category.id !== 'all'),
+    'projectCategories',
+    errors,
+  );
 
   const categoryIds = new Set(technologyCategories.map((category) => category.id));
+  const projectCategoryIds = new Set(
+    projectCategories.filter((category) => category.id !== 'all').map((category) => category.id),
+  );
   const technologyIds = new Set(technologies.map((technology) => technology.id));
   const projectIds = new Set(projects.map((project) => project.id));
   const experienceIds = new Set(experiences.map((experience) => experience.id));
@@ -120,6 +132,9 @@ export function validateContent(): ContentValidationResult {
   }
 
   for (const project of projects) {
+    if (!projectCategoryIds.has(project.category)) {
+      errors.push(`projects: "${project.id}" has unknown category "${project.category}"`);
+    }
     for (const technologyId of project.technologyIds) {
       if (!technologyIds.has(technologyId)) {
         errors.push(`projects: "${project.id}" references unknown technology "${technologyId}"`);
@@ -159,6 +174,7 @@ export function validateContent(): ContentValidationResult {
 
   const publicContent = JSON.stringify({
     profile,
+    aboutCuriosity,
     socialLinks,
     technologies,
     technologyCategories,

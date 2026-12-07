@@ -170,7 +170,10 @@ export default function Terminal({ locale }: Props) {
         { kind: 'input', command },
         { kind: 'lines', lines: result.lines },
       ]);
-      if (typeof window !== 'undefined') window.location.hash = result.href;
+      if (typeof window !== 'undefined') {
+        if (result.href.startsWith('#')) window.location.hash = result.href;
+        else window.location.assign(result.href);
+      }
       return;
     }
 

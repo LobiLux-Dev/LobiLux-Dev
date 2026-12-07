@@ -5,6 +5,18 @@ const en = {
   'meta.home.description':
     'Portfolio of José Luis Sánchez Vázquez (LobiLux), a software developer building full-stack systems, APIs and interfaces.',
   'meta.home.ogTitle': 'LobiLux — Software Developer',
+  'meta.about.title': 'About — LobiLux',
+  'meta.about.description':
+    'José Luis Sánchez Vázquez (LobiLux): software developer, systems thinker and Computer Systems Engineering student in Aguascalientes, Mexico.',
+  'meta.projects.title': 'Projects — LobiLux',
+  'meta.projects.description':
+    'Professional systems, personal experiments and interface studies by José Luis Sánchez Vázquez (LobiLux).',
+  'meta.experience.title': 'Experience — LobiLux',
+  'meta.experience.description':
+    'Professional experience, academic background and the technology behind the work of José Luis Sánchez Vázquez.',
+  'meta.services.title': 'Services — LobiLux',
+  'meta.services.description':
+    'Full-stack web systems, internal tools, APIs, integrations and workflow automation by LobiLux.',
 
   'common.skipToContent': 'Skip to content',
   'common.openMenu': 'Open navigation',
@@ -47,6 +59,22 @@ const en = {
   'projects.website': 'Website',
   'projects.github': 'GitHub',
   'projects.comingLater': 'Coming later',
+  'projects.page.title': 'Built, explored, documented.',
+  'projects.page.lede':
+    'Professional systems, personal experiments and interface studies. Private work is labelled; no fictional links or metrics.',
+  'projects.filterLabel': 'Filter / Category',
+  'projects.emptyTitle': 'No projects in this category',
+  'projects.emptyBody': 'Show all projects to return to the full catalog.',
+  'projects.showAll': 'Show all projects',
+
+  'about.title': 'Curiosity is my default state.',
+  'about.currently': 'Currently',
+  'about.environment': 'Environment',
+  'about.curiosityTitle': 'Where curiosity goes',
+  'about.linksTitle': 'Continue exploring',
+  'about.projectsDesc': 'The record so far',
+  'about.experienceDesc': 'How I got here',
+  'about.contactDesc': 'Start a conversation',
 
   'tech.comment': '// tech_stack',
   'tech.title': 'The tools I use to build, test and ship.',
@@ -64,11 +92,37 @@ const en = {
   'experience.present': 'Present',
   'experience.inProgress': 'In progress',
   'experience.expected': 'Expected',
+  'experience.cta': 'Get in touch',
 
   'services.comment': '// services',
   'services.title': 'Turning problems into solutions.',
   'services.note': 'Clear scope, practical delivery.',
   'services.deliverable': 'Deliverable',
+  'services.page.lede':
+    'Practical software for the work that is still living in spreadsheets, disconnected tools and manual steps.',
+  'services.deliverables': 'Deliverables',
+  'services.goodFit': 'Good fit',
+  'services.collaboration': 'Collaboration / 05 steps',
+  'services.ctaTitle': 'Have a problem worth solving?',
+  'services.ctaAction': 'Start a conversation',
+  'services.step.understand.title': 'Understand',
+  'services.step.understand.description': 'The problem, the people, the constraints.',
+  'services.step.define.title': 'Define',
+  'services.step.define.description': 'A scope with a clear definition of done.',
+  'services.step.build.title': 'Build',
+  'services.step.build.description': 'Small increments, visible progress.',
+  'services.step.deliver.title': 'Deliver',
+  'services.step.deliver.description': 'A working system and a handover.',
+  'services.step.iterate.title': 'Iterate',
+  'services.step.iterate.description': 'Improve what the real world teaches us.',
+
+  'caseStudy.contents': 'Contents',
+  'caseStudy.role': 'Role',
+  'caseStudy.status': 'Status',
+  'caseStudy.stack': 'Stack',
+  'caseStudy.scope': 'Scope',
+  'caseStudy.related': 'Related',
+  'caseStudy.back': 'All projects',
 
   'contact.comment': '// contact',
   'contact.titleLine1': "Let's build something",
@@ -142,6 +196,18 @@ const es: Record<UIKey, string> = {
   'meta.home.description':
     'Portafolio de José Luis Sánchez Vázquez (LobiLux), desarrollador de software que construye sistemas full-stack, APIs e interfaces.',
   'meta.home.ogTitle': 'LobiLux — Desarrollador de Software',
+  'meta.about.title': 'Sobre mí — LobiLux',
+  'meta.about.description':
+    'José Luis Sánchez Vázquez (LobiLux): desarrollador de software, estudiante de Ingeniería en Sistemas Computacionales en Aguascalientes, México.',
+  'meta.projects.title': 'Proyectos — LobiLux',
+  'meta.projects.description':
+    'Sistemas profesionales, experimentos personales y estudios de interfaz de José Luis Sánchez Vázquez (LobiLux).',
+  'meta.experience.title': 'Experiencia — LobiLux',
+  'meta.experience.description':
+    'Experiencia profesional, formación académica y la tecnología detrás del trabajo de José Luis Sánchez Vázquez.',
+  'meta.services.title': 'Servicios — LobiLux',
+  'meta.services.description':
+    'Sistemas web full-stack, herramientas internas, APIs, integraciones y automatización de flujos por LobiLux.',
 
   'common.skipToContent': 'Saltar al contenido',
   'common.openMenu': 'Abrir navegación',
@@ -184,6 +250,22 @@ const es: Record<UIKey, string> = {
   'projects.website': 'Sitio web',
   'projects.github': 'GitHub',
   'projects.comingLater': 'Más adelante',
+  'projects.page.title': 'Construido, explorado, documentado.',
+  'projects.page.lede':
+    'Sistemas profesionales, experimentos personales y estudios de interfaz. El trabajo privado está etiquetado; sin enlaces ni métricas inventadas.',
+  'projects.filterLabel': 'Filtrar / Categoría',
+  'projects.emptyTitle': 'No hay proyectos en esta categoría',
+  'projects.emptyBody': 'Muestra todos los proyectos para volver al catálogo completo.',
+  'projects.showAll': 'Mostrar todos los proyectos',
+
+  'about.title': 'La curiosidad es mi estado natural.',
+  'about.currently': 'Actualmente',
+  'about.environment': 'Entorno',
+  'about.curiosityTitle': 'A dónde va la curiosidad',
+  'about.linksTitle': 'Sigue explorando',
+  'about.projectsDesc': 'El registro hasta ahora',
+  'about.experienceDesc': 'Cómo llegué aquí',
+  'about.contactDesc': 'Empecemos una conversación',
 
   'tech.comment': '// stack',
   'tech.title': 'Las herramientas que uso para construir, probar y publicar.',
@@ -201,11 +283,37 @@ const es: Record<UIKey, string> = {
   'experience.present': 'Presente',
   'experience.inProgress': 'En curso',
   'experience.expected': 'Previsto',
+  'experience.cta': 'Hablemos',
 
   'services.comment': '// servicios',
   'services.title': 'Convertir problemas en soluciones.',
   'services.note': 'Alcance claro, entrega práctica.',
   'services.deliverable': 'Entregable',
+  'services.page.lede':
+    'Software práctico para el trabajo que todavía vive en hojas de cálculo, herramientas desconectadas y pasos manuales.',
+  'services.deliverables': 'Entregables',
+  'services.goodFit': 'Encaja bien',
+  'services.collaboration': 'Colaboración / 05 pasos',
+  'services.ctaTitle': '¿Tienes un problema que vale la pena resolver?',
+  'services.ctaAction': 'Iniciemos una conversación',
+  'services.step.understand.title': 'Entender',
+  'services.step.understand.description': 'El problema, las personas y las restricciones.',
+  'services.step.define.title': 'Definir',
+  'services.step.define.description': 'Un alcance con una definición clara de terminado.',
+  'services.step.build.title': 'Construir',
+  'services.step.build.description': 'Incrementos pequeños, progreso visible.',
+  'services.step.deliver.title': 'Entregar',
+  'services.step.deliver.description': 'Un sistema funcionando y una entrega clara.',
+  'services.step.iterate.title': 'Iterar',
+  'services.step.iterate.description': 'Mejorar lo que el mundo real nos enseña.',
+
+  'caseStudy.contents': 'Contenido',
+  'caseStudy.role': 'Rol',
+  'caseStudy.status': 'Estado',
+  'caseStudy.stack': 'Stack',
+  'caseStudy.scope': 'Alcance',
+  'caseStudy.related': 'Relacionado',
+  'caseStudy.back': 'Todos los proyectos',
 
   'contact.comment': '// contacto',
   'contact.titleLine1': 'Construyamos algo',

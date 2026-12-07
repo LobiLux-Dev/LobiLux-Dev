@@ -7,10 +7,10 @@ export const siteContact: SiteContactConfig = {
 };
 
 export const primaryNav = [
-  { id: 'about', href: '#about' },
-  { id: 'projects', href: '#projects' },
-  { id: 'experience', href: '#experience' },
-  { id: 'services', href: '#services' },
+  { id: 'about', href: '/about' },
+  { id: 'projects', href: '/projects' },
+  { id: 'experience', href: '/experience' },
+  { id: 'services', href: '/services' },
 ] as const;
 
 export const moreNav = [
@@ -19,11 +19,11 @@ export const moreNav = [
 ] as const;
 
 export const footerSiteLinks = [
-  { id: 'about', href: '#about' },
-  { id: 'projects', href: '#projects' },
-  { id: 'experience', href: '#experience' },
-  { id: 'services', href: '#services' },
-  { id: 'contact', href: '#contact' },
+  { id: 'about', href: '/about' },
+  { id: 'projects', href: '/projects' },
+  { id: 'experience', href: '/experience' },
+  { id: 'services', href: '/services' },
+  { id: 'contact', href: null, anchor: 'contact' },
 ] as const;
 
 export const footerIndexLinks = [

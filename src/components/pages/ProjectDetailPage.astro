@@ -1,0 +1,98 @@
+---
+import type { MarkdownHeading } from 'astro';
+import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
+import type { Locale, ProjectMeta } from '../../data/types';
+import { experiences } from '../../data/experience';
+import { technologies } from '../../data/technologies';
+import { localizedPath } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../ui/Icon.astro';
+
+interface Props {
+  locale: Locale;
+  project: ProjectMeta;
+  scope?: string | undefined;
+  headings: MarkdownHeading[];
+  Content: AstroComponentFactory;
+}
+
+const { locale, project, scope, headings, Content } = Astro.props;
+const pathname = localizedPath(locale, `/projects/${project.id}`);
+const role = experiences.find((experience) => experience.id === project.experienceId)?.role[locale];
+const stack = project.technologyIds
+  .map((id) => technologies.find((technology) => technology.id === id)?.name ?? id)
+  .join(' · ');
+const sections = headings.filter((heading) => heading.depth === 2);
+---
+
+<BaseLayout
+  locale={locale}
+  title={`${project.title[locale]} — LobiLux`}
+  description={project.summary[locale]}
+  pathname={pathname}
+>
+  <article class="section page-section case-study" aria-labelledby="case-study-title">
+    <div class="shell-container">
+      <header class="page-head">
+        <span class="section-comment">// case study / {project.id}</span>
+        <h1 class="page-title page-title--case-study" id="case-study-title">
+          {project.title[locale]}
+        </h1>
+        <p class="page-lede">{project.summary[locale]}</p>
+      </header>
+
+      <dl class="case-study-meta">
+        {role && (
+          <div class="case-study-meta__item">
+            <dt>{t(locale, 'caseStudy.role')}</dt>
+            <dd>{role}</dd>
+          </div>
+        )}
+        <div class="case-study-meta__item">
+          <dt>{t(locale, 'caseStudy.status')}</dt>
+          <dd>{project.statusLabel[locale]}</dd>
+        </div>
+        <div class="case-study-meta__item">
+          <dt>{t(locale, 'caseStudy.stack')}</dt>
+          <dd>{stack}</dd>
+        </div>
+        {scope && (
+          <div class="case-study-meta__item">
+            <dt>{t(locale, 'caseStudy.scope')}</dt>
+            <dd>{scope}</dd>
+          </div>
+        )}
+      </dl>
+
+      <div class:list={['case-study-layout', sections.length === 0 && 'case-study-layout--plain']}>
+        {sections.length > 0 && (
+          <nav class="case-study-contents" aria-label={t(locale, 'caseStudy.contents')}>
+            <h2>{t(locale, 'caseStudy.contents')}</h2>
+            <ol>
+              {sections.map((section, index) => (
+                <li>
+                  <a href={`#${section.slug}`}>
+                    <span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                    {section.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+
+        <div class="case-study-content">
+          <Content />
+        </div>
+      </div>
+
+      <div class="case-study-footer">
+        <a class="case-study-back" href={localizedPath(locale, '/projects')}>
+          <Icon name="arrow-left" size={12} />
+          {t(locale, 'caseStudy.back')}
+        </a>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

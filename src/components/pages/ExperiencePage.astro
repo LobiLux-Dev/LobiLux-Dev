@@ -1,0 +1,46 @@
+---
+import type { Locale } from '../../data/types';
+import { homeAnchorPath } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../ui/Icon.astro';
+import Timeline from '../astro/Timeline.astro';
+import PageHeader from './PageHeader.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const pathname = locale === 'es' ? '/es/experience' : '/experience';
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.experience.title')}
+  description={t(locale, 'meta.experience.description')}
+  pathname={pathname}
+>
+  <section class="section page-section" aria-labelledby="experience-page-title">
+    <div class="shell-container">
+      <PageHeader
+        comment={t(locale, 'experience.comment')}
+        title={t(locale, 'experience.title')}
+        lede={t(locale, 'experience.note')}
+        titleClass="page-title--experience"
+        id="experience-page-title"
+      />
+      <h2 class="sr-only">
+        {t(locale, 'experience.professional')} · {t(locale, 'experience.education')}
+      </h2>
+      <Timeline locale={locale} variant="page" />
+
+      <div class="experience-page__cta">
+        <a class="btn btn--primary" href={homeAnchorPath(locale, 'contact')}>
+          {t(locale, 'experience.cta')}
+          <Icon name="arrow-right" size={14} />
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

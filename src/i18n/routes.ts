@@ -21,6 +21,11 @@ export function switchLocalePath(pathname: string, target: Locale): string {
   return localizedPath(target, stripLocale(pathname));
 }
 
+export function homeAnchorPath(locale: Locale, anchor: string): string {
+  const base = locale === defaultLocale ? '/' : '/es';
+  return `${base}#${anchor}`;
+}
+
 export function alternatePaths(pathname: string): Record<Locale, string> {
   return {
     en: switchLocalePath(pathname, 'en'),

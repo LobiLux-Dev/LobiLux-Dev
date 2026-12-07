@@ -1,15 +1,26 @@
 ---
 import type { Locale, ProjectMeta } from '../../data/types';
 import { technologies } from '../../data/technologies';
+import { localizedPath } from '../../i18n/routes';
 import { t, type UIKey } from '../../i18n/ui';
+import { getProjectActions } from '../../lib/projects';
 import Icon from '../ui/Icon.astro';
 
 interface Props {
   project: ProjectMeta;
   locale: Locale;
+  variant?: 'home' | 'catalog';
+  headingLevel?: 'h2' | 'h3';
+  publishedCaseStudies?: string[];
 }
 
-const { project, locale } = Astro.props;
+const {
+  project,
+  locale,
+  variant = 'home',
+  headingLevel = 'h3',
+  publishedCaseStudies = [],
+} = Astro.props;
 
 const techNames = project.technologyIds
   .map((id) => technologies.find((technology) => technology.id === id)?.name ?? id)
@@ -19,18 +30,31 @@ const techLine = [techNames, project.stackNote?.[locale]].filter(Boolean).join('
 const actionLabels: Partial<Record<ProjectMeta['actions'][number]['type'], UIKey>> = {
   'case-study': 'projects.caseStudy',
   'private-source': 'projects.privateSource',
-  'lab-entry': 'projects.labEntry',
   website: 'projects.website',
   github: 'projects.github',
 };
 
-const visibleActions = project.actions.filter(
-  (action) => action.available && action.type !== 'case-study' && action.type !== 'lab-entry',
-);
-const titleAction = visibleActions.find((action) => action.href);
+const visibleActions = getProjectActions(project, locale, publishedCaseStudies).map((action) => ({
+  ...action,
+  label: actionLabels[action.type]
+    ? t(locale, actionLabels[action.type] as UIKey)
+    : action.label[locale],
+}));
+const titleHref = visibleActions.find(
+  (action) => action.type === 'case-study' || action.type === 'website' || action.type === 'github',
+)?.href;
+const localizeHref = (href: string) =>
+  href.startsWith('http') ? href : localizedPath(locale, href);
+const catalog = variant === 'catalog';
+const TitleTag = headingLevel;
 ---
 
-<article class="project-card" aria-labelledby={`project-${project.id}-title`}>
+<article
+  class:list={['project-card', catalog && 'project-card--catalog']}
+  aria-labelledby={`project-${project.id}-title`}
+  data-project-card
+  data-category={project.category}
+>
   <div class="project-card__cover">
     <div class="project-card__cover-top">
       <span class="project-card__note">{project.cover.note?.[locale]}</span>
@@ -44,13 +68,13 @@ const titleAction = visibleActions.find((action) => action.href);
       <span class="project-card__status">{project.statusLabel[locale]}</span>
     </div>
 
-    <h3 class="project-card__title" id={`project-${project.id}-title`}>
-      {titleAction?.href ? (
-        <a href={titleAction.href}>{project.title[locale]}</a>
+    <TitleTag class="project-card__title" id={`project-${project.id}-title`}>
+      {titleHref ? (
+        <a href={localizeHref(titleHref)}>{project.title[locale]}</a>
       ) : (
         <span>{project.title[locale]}</span>
       )}
-    </h3>
+    </TitleTag>
 
     <p class="project-card__description">{project.summary[locale]}</p>
     <p class="project-card__tech">{techLine}</p>
@@ -58,27 +82,24 @@ const titleAction = visibleActions.find((action) => action.href);
     {visibleActions.length > 0 && (
       <div class="project-card__actions" aria-label={t(locale, 'aria.projectActions')}>
         {visibleActions.map((action) => {
-          const label = actionLabels[action.type]
-            ? t(locale, actionLabels[action.type] as UIKey)
-            : action.label[locale];
           if (action.href) {
-            const external = action.href.startsWith('http');
+            const external = action.external ?? action.href.startsWith('http');
             return (
               <a
                 class="project-card__action"
-                href={action.href}
+                href={external ? action.href : localizeHref(action.href)}
                 target={external ? '_blank' : undefined}
                 rel={external ? 'noopener noreferrer' : undefined}
               >
                 <Icon name={action.type === 'github' ? 'github' : 'arrow-up-right'} size={10} />
-                {label}
+                {action.label}
               </a>
             );
           }
           return (
-            <span class="project-card__action" aria-label={label}>
+            <span class="project-card__action" aria-label={action.label}>
               <Icon name={action.type === 'private-source' ? 'lock' : 'terminal'} size={10} />
-              {label}
+              {action.label}
             </span>
           );
         })}

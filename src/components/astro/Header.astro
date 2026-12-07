@@ -2,6 +2,7 @@
 import type { Locale } from '../../data/types';
 import { moreNav, primaryNav } from '../../data/site';
 import { socialLinks } from '../../data/social';
+import { homeAnchorPath, localizedPath, stripLocale } from '../../i18n/routes';
 import { t, type UIKey } from '../../i18n/ui';
 import Icon from '../ui/Icon.astro';
 import LanguageSwitcher from '../ui/LanguageSwitcher.astro';
@@ -14,12 +15,20 @@ interface Props {
 
 const { locale, pathname } = Astro.props;
 
+const basePath = stripLocale(pathname);
+const isActive = (id: string) =>
+  id === 'projects'
+    ? basePath === '/projects' || basePath.startsWith('/projects/')
+    : basePath === `/${id}`;
+
 const navItems = primaryNav.map((item) => ({
   ...item,
+  href: localizedPath(locale, item.href),
   label: t(locale, `nav.${item.id}` as UIKey),
+  active: isActive(item.id),
 }));
 
-const contactHref = '#contact';
+const contactHref = homeAnchorPath(locale, 'contact');
 ---
 
 <header class="site-header" data-site-header data-scrolled="false">
@@ -32,7 +41,7 @@ const contactHref = '#contact';
         aria-label={locale === 'es' ? 'Navegación principal' : 'Primary navigation'}
       >
         {navItems.map((item) => (
-          <a class="nav-link" href={item.href} data-nav-link>
+          <a class="nav-link" href={item.href} aria-current={item.active ? 'page' : undefined}>
             {item.label}
           </a>
         ))}
@@ -106,7 +115,12 @@ const contactHref = '#contact';
     </h2>
     <nav class="mobile-nav" aria-labelledby="mobile-nav-title">
       {navItems.map((item) => (
-        <a class="mobile-nav__item" href={item.href} data-mobile-link>
+        <a
+          class="mobile-nav__item"
+          href={item.href}
+          aria-current={item.active ? 'page' : undefined}
+          data-mobile-link
+        >
           <span>{item.label}</span>
         </a>
       ))}
@@ -143,7 +157,7 @@ const contactHref = '#contact';
     aria-label={locale === 'es' ? 'Navegación principal' : 'Primary navigation'}
   >
     {navItems.map((item) => (
-      <a class="nav-link" href={item.href}>
+      <a class="nav-link" href={item.href} aria-current={item.active ? 'page' : undefined}>
         {item.label}
       </a>
     ))}
@@ -182,17 +196,6 @@ const contactHref = '#contact';
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && more?.open) closeMore();
   });
-
-  const setHash = () => {
-    const hash = window.location.hash;
-    for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-nav-link]')) {
-      const target = link.getAttribute('href');
-      if (hash && target === hash) link.setAttribute('aria-current', 'true');
-      else link.removeAttribute('aria-current');
-    }
-  };
-  setHash();
-  window.addEventListener('hashchange', setHash);
 
   if (dialog && openButton && closeButton) {
     openButton.addEventListener('click', () => {
@@ -239,7 +242,9 @@ const contactHref = '#contact';
 
   for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch]')) {
     link.addEventListener('click', () => {
-      if (window.location.hash) link.href = `${link.pathname}${window.location.hash}`;
+      if (window.location.hash || window.location.search) {
+        link.href = `${link.pathname}${window.location.search}${window.location.hash}`;
+      }
     });
   }
 </script>

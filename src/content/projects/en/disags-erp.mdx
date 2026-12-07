@@ -1,0 +1,71 @@
+---
+draft: true
+scope: 'Catalog · quotations · authorization · integration'
+---
+
+import ArchitectureDiagram from '../../../components/mdx/ArchitectureDiagram.astro';
+
+## Context
+
+The platform began with a practical problem: catalog data, quotations and approvals were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.
+
+DISAGS ERP sits at the boundary between a modern web application and SAP Business One. That boundary defines what the interface owns, what the ERP owns, and how both stay understandable.
+
+## Constraints
+
+- Confidential commercial data and internal access boundaries.
+- SAP Business One as an external system with its own rules and latency.
+- Role-based authorization across catalog, quoting and approvals.
+- Operational workflows that cannot stop while the platform changes.
+
+## Responsibilities
+
+- Catalog and quotation workflows, from interface to persistence.
+- A typed GraphQL boundary between the client and backend services.
+- Role-aware behavior and integration work with SAP Business One.
+- Containerized services with PostgreSQL and Docker.
+
+## Technical decisions
+
+### Typed GraphQL boundary
+
+One contract for the client and services; schema visible at the edge. Trade-off: more upfront schema work, and resolvers must stay honest.
+
+### Authorization at the API layer
+
+Permissions are enforced where data leaves the system, not only in the UI. Trade-off: policy complexity moves into the backend.
+
+### SAP as an external source of truth
+
+Keep the ERP's rules explicit instead of duplicating them silently. Trade-off: mapping and failure handling become first-class concerns.
+
+## Architecture
+
+<ArchitectureDiagram locale="en" />
+
+## Selected modules
+
+- **Catalog:** products, categories and the data the quoting flow depends on.
+- **Quotations:** draft, review and approval states with a visible history.
+- **Access:** roles and permissions applied at the API boundary.
+
+## Interfaces
+
+The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.
+
+## Challenges & lessons
+
+- Mapping SAP data without leaking its shape into the UI.
+- Keeping authorization consistent across resolvers.
+- Making failures visible without exposing internals.
+- A boundary is a product decision, not only a technical one.
+- Schema clarity prevents accidental coupling.
+- High-level examples are better than fictional telemetry.
+
+## Status
+
+The platform is internal to its organization. Status and scope are owned by the organization.
+
+## Related
+
+Other projects and experiments are available in the project catalog.

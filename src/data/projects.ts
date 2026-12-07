@@ -128,6 +128,16 @@ export const projects: ProjectMeta[] = [
   },
 ];
 
+export const projectCategories = [
+  { id: 'all', label: { en: 'All', es: 'Todos' } },
+  { id: 'professional', label: { en: 'Professional', es: 'Profesional' } },
+  { id: 'personal', label: { en: 'Personal', es: 'Personal' } },
+  { id: 'academic', label: { en: 'Academic', es: 'Académico' } },
+  { id: 'open-source', label: { en: 'Open source', es: 'Código abierto' } },
+] as const;
+
+export type ProjectFilter = (typeof projectCategories)[number]['id'];
+
 export function getProjectById(id: string): ProjectMeta | undefined {
   return projects.find((project) => project.id === id);
 }

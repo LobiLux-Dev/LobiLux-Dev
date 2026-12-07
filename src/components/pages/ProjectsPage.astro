@@ -1,0 +1,129 @@
+---
+import { getCollection } from 'astro:content';
+import type { Locale } from '../../data/types';
+import { projects, projectCategories } from '../../data/projects';
+import { t } from '../../i18n/ui';
+import { caseStudySlug, selectPublishedCaseStudies } from '../../lib/projects';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectCard from '../astro/ProjectCard.astro';
+import PageHeader from './PageHeader.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const pathname = locale === 'es' ? '/es/projects' : '/projects';
+const entries = await getCollection('projects');
+const publishedCaseStudies = selectPublishedCaseStudies(entries, locale).map((entry) =>
+  caseStudySlug(entry.id),
+);
+const visibleProjects = projects
+  .filter((project) => project.visibility === 'public')
+  .sort((a, b) => a.order - b.order);
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.projects.title')}
+  description={t(locale, 'meta.projects.description')}
+  pathname={pathname}
+>
+  <section class="section page-section" aria-labelledby="projects-page-title">
+    <div class="shell-container">
+      <PageHeader
+        comment={t(locale, 'projects.comment')}
+        title={t(locale, 'projects.page.title')}
+        lede={t(locale, 'projects.page.lede')}
+        titleClass="page-title--projects"
+        id="projects-page-title"
+      />
+
+      <div class="project-filters" role="group" aria-label={t(locale, 'projects.filterLabel')}>
+        <span class="project-filters__label">{t(locale, 'projects.filterLabel')}</span>
+        <div class="project-filters__controls">
+          {projectCategories.map((category) => (
+            <button
+              class="project-filter"
+              type="button"
+              data-project-filter={category.id}
+              aria-pressed={category.id === 'all' ? 'true' : 'false'}
+            >
+              {category.label[locale]}
+            </button>
+          ))}
+        </div>
+      </div>
+      <noscript>
+        <style>
+          .project-filters {
+            display: none;
+          }
+        </style>
+      </noscript>
+
+      <div class="project-catalog-grid" data-project-grid>
+        {visibleProjects.map((project) => (
+          <ProjectCard
+            project={project}
+            locale={locale}
+            variant="catalog"
+            headingLevel="h2"
+            publishedCaseStudies={publishedCaseStudies}
+          />
+        ))}
+      </div>
+
+      <div class="project-empty" data-project-empty hidden>
+        <h2 class="project-empty__title">{t(locale, 'projects.emptyTitle')}</h2>
+        <p class="project-empty__body">{t(locale, 'projects.emptyBody')}</p>
+        <button class="project-empty__reset" type="button" data-project-reset>
+          {t(locale, 'projects.showAll')}
+        </button>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const filters = [...document.querySelectorAll<HTMLButtonElement>('[data-project-filter]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-project-card]')];
+  const empty = document.querySelector<HTMLElement>('[data-project-empty]');
+  const reset = document.querySelector<HTMLButtonElement>('[data-project-reset]');
+  const valid = new Set(filters.map((filter) => filter.dataset.projectFilter ?? 'all'));
+
+  const apply = (value: string, updateUrl = true) => {
+    const filter = valid.has(value) ? value : 'all';
+    let visible = 0;
+
+    for (const card of cards) {
+      const matches = filter === 'all' || card.dataset.category === filter;
+      card.hidden = !matches;
+      if (matches) visible += 1;
+    }
+
+    for (const button of filters) {
+      button.setAttribute(
+        'aria-pressed',
+        button.dataset.projectFilter === filter ? 'true' : 'false',
+      );
+    }
+
+    if (empty) empty.hidden = visible > 0;
+
+    if (updateUrl) {
+      const url = new URL(window.location.href);
+      if (filter === 'all') url.searchParams.delete('category');
+      else url.searchParams.set('category', filter);
+      window.history.replaceState({}, '', url);
+    }
+  };
+
+  const initial = new URLSearchParams(window.location.search).get('category') ?? 'all';
+  apply(initial, false);
+
+  for (const filter of filters) {
+    filter.addEventListener('click', () => apply(filter.dataset.projectFilter ?? 'all'));
+  }
+  reset?.addEventListener('click', () => apply('all'));
+</script>

@@ -1,5 +1,6 @@
 ---
 type IconName =
+  | 'arrow-left'
   | 'arrow-right'
   | 'arrow-up-right'
   | 'chevron-down'
@@ -24,6 +25,7 @@ interface Props {
 const { name, size = 16, class: className, title } = Astro.props;
 
 const paths: Record<IconName, string> = {
+  'arrow-left': '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
   'arrow-right': '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
   'arrow-up-right': '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
   'chevron-down': '<path d="m6 9 6 6 6-6"/>',

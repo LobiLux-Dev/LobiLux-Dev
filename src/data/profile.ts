@@ -31,10 +31,15 @@ export const profile: Profile = {
     en: ['Full-stack & systems'],
     es: ['Full-stack y sistemas'],
   },
+  focusAreas: {
+    en: ['Software', 'systems', 'interfaces'],
+    es: ['Software', 'sistemas', 'interfaces'],
+  },
   interests: {
     en: ['Security', 'electronics', 'architecture'],
     es: ['Seguridad', 'electrónica', 'arquitectura'],
   },
+  environment: 'Arch Linux · Zed',
   status: {
     en: 'Always learning',
     es: 'Siempre aprendiendo',

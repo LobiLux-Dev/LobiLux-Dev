@@ -2,6 +2,7 @@
 import type { Locale } from '../../data/types';
 import { profile } from '../../data/profile';
 import { socialLinks } from '../../data/social';
+import { homeAnchorPath, localizedPath } from '../../i18n/routes';
 import { t } from '../../i18n/ui';
 import Terminal from '../islands/Terminal';
 import Icon from '../ui/Icon.astro';
@@ -43,7 +44,7 @@ const visibleSocials = socialLinks.filter((link) => link.visible);
       <p class="hero-support">{profile.summary[locale]}</p>
 
       <div class="hero-actions">
-        <a class="btn btn--primary" href="#projects">
+        <a class="btn btn--primary" href={localizedPath(locale, '/projects')}>
           {t(locale, 'hero.primary')}
           <Icon name="arrow-right" size={14} />
         </a>
@@ -70,7 +71,7 @@ const visibleSocials = socialLinks.filter((link) => link.visible);
             <span class="sr-only"> ({t(locale, 'common.externalLink')})</span>
           </a>
         ))}
-        <a href="#contact">
+        <a href={homeAnchorPath(locale, 'contact')}>
           <Icon name="mail" size={13} />
           {t(locale, 'hero.contactLink')}
         </a>

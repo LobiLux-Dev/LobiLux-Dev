@@ -145,17 +145,18 @@ test.describe('terminal island', () => {
     await expect(output).toContainText('Command not found: deploy');
   });
 
-  test('navigates only to allowlisted anchors', async ({ page }) => {
+  test('navigates only to allowlisted routes', async ({ page }) => {
     const input = page.getByLabel('Terminal command');
-    await input.fill('cd projects');
-    await input.press('Enter');
-    await expect(page).toHaveURL(/#projects$/);
-    await expect(page.getByRole('log')).toContainText('Navigating to #projects');
 
     await input.fill('cd https://example.com');
     await input.press('Enter');
     await expect(page.getByRole('log')).toContainText('That route is not available');
     await expect(page).not.toHaveURL(/example\.com/);
+
+    await input.fill('cd projects');
+    await input.press('Enter');
+    await expect(page).toHaveURL(/\/projects$/);
+    await expect(page.getByRole('heading', { name: 'Built, explored, documented.' })).toBeVisible();
   });
 
   test('supports history, clear, and restore', async ({ page }) => {

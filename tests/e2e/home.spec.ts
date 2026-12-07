@@ -61,16 +61,14 @@ test.describe('homepage — English', () => {
     await expect(page.locator('footer').getByText('// SITE')).toBeVisible();
   });
 
-  test('navigates primary sections and footer contact', async ({ page }) => {
+  test('navigates primary routes and footer contact', async ({ page }) => {
     const header = page.locator('header');
     await header.getByRole('link', { name: 'Projects' }).click();
-    await expect(page).toHaveURL(/#projects$/);
-    await expect(
-      page.getByRole('heading', { name: 'From ideas to running systems.' }),
-    ).toBeVisible();
+    await expect(page).toHaveURL(/\/projects$/);
+    await expect(page.getByRole('heading', { name: 'Built, explored, documented.' })).toBeVisible();
 
     await page.locator('footer').getByRole('link', { name: 'Contact' }).click();
-    await expect(page).toHaveURL(/#contact$/);
+    await expect(page).toHaveURL(/\/#contact$/);
     await expect(page.getByRole('heading', { name: /Let's build something/ })).toBeVisible();
   });
 

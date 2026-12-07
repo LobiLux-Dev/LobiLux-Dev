@@ -1,0 +1,107 @@
+---
+import type { Locale } from '../../data/types';
+import { services } from '../../data/services';
+import { homeAnchorPath } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../ui/Icon.astro';
+import PageHeader from './PageHeader.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const pathname = locale === 'es' ? '/es/services' : '/services';
+const visibleServices = services
+  .filter((service) => service.visible)
+  .sort((a, b) => a.order - b.order);
+const steps = [
+  {
+    id: 'understand',
+    title: t(locale, 'services.step.understand.title'),
+    description: t(locale, 'services.step.understand.description'),
+  },
+  {
+    id: 'define',
+    title: t(locale, 'services.step.define.title'),
+    description: t(locale, 'services.step.define.description'),
+  },
+  {
+    id: 'build',
+    title: t(locale, 'services.step.build.title'),
+    description: t(locale, 'services.step.build.description'),
+  },
+  {
+    id: 'deliver',
+    title: t(locale, 'services.step.deliver.title'),
+    description: t(locale, 'services.step.deliver.description'),
+  },
+  {
+    id: 'iterate',
+    title: t(locale, 'services.step.iterate.title'),
+    description: t(locale, 'services.step.iterate.description'),
+  },
+] satisfies Array<{ id: string; title: string; description: string }>;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.services.title')}
+  description={t(locale, 'meta.services.description')}
+  pathname={pathname}
+>
+  <section class="section page-section" aria-labelledby="services-page-title">
+    <div class="shell-container">
+      <PageHeader
+        comment={t(locale, 'services.comment')}
+        title={t(locale, 'services.title')}
+        lede={t(locale, 'services.page.lede')}
+        titleClass="page-title--services"
+        id="services-page-title"
+      />
+
+      <div class="service-detail-list">
+        {visibleServices.map((service) => (
+          <article class="service-detail">
+            <div class="service-detail__main">
+              <h2 class="service-detail__title">{service.title[locale]}</h2>
+              <p class="service-detail__summary">{service.summary[locale]}</p>
+            </div>
+            <div class="service-detail__column">
+              <h3 class="service-detail__label">{t(locale, 'services.deliverables')}</h3>
+              <p class="service-detail__value">{service.deliverables[locale].join(' · ')}</p>
+            </div>
+            <div class="service-detail__column">
+              <h3 class="service-detail__label">{t(locale, 'services.goodFit')}</h3>
+              <p class="service-detail__value">{service.goodFit[locale].join(' · ')}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <section class="service-process" aria-labelledby="service-process-title">
+        <h2 class="page-subhead" id="service-process-title">
+          {t(locale, 'services.collaboration')}
+        </h2>
+        <ol class="service-process__grid">
+          {steps.map((step, index) => (
+            <li class="service-process__step">
+              <span class="service-process__number">{String(index + 1).padStart(2, '0')}</span>
+              <h3 class="service-process__title">{step.title}</h3>
+              <p class="service-process__description">{step.description}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <div class="service-cta">
+        <h2 class="service-cta__title">{t(locale, 'services.ctaTitle')}</h2>
+        <a class="btn btn--primary" href={homeAnchorPath(locale, 'contact')}>
+          {t(locale, 'services.ctaAction')}
+          <Icon name="arrow-right" size={14} />
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

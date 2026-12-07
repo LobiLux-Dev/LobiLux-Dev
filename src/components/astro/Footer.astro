@@ -1,6 +1,7 @@
 ---
 import type { Locale } from '../../data/types';
 import { footerIndexLinks, footerSiteLinks } from '../../data/site';
+import { homeAnchorPath, localizedPath } from '../../i18n/routes';
 import { t, type UIKey } from '../../i18n/ui';
 import Icon from '../ui/Icon.astro';
 import LanguageSwitcher from '../ui/LanguageSwitcher.astro';
@@ -40,7 +41,14 @@ const indexLabels: Record<string, UIKey> = {
         <div class="footer-column">
           <h2 class="footer-column__title">{t(locale, 'footer.site')}</h2>
           {footerSiteLinks.map((link) => (
-            <a class="footer-link" href={link.href}>
+            <a
+              class="footer-link"
+              href={
+                link.href
+                  ? localizedPath(locale, link.href)
+                  : homeAnchorPath(locale, 'anchor' in link ? link.anchor : 'contact')
+              }
+            >
               {t(locale, siteLabels[link.id] ?? 'nav.about')}
             </a>
           ))}

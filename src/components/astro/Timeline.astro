@@ -6,9 +6,10 @@ import { t } from '../../i18n/ui';
 
 interface Props {
   locale: Locale;
+  variant?: 'home' | 'page';
 }
 
-const { locale } = Astro.props;
+const { locale, variant = 'home' } = Astro.props;
 const localeCode = locale === 'es' ? 'es-MX' : 'en-US';
 const monthFormatter = new Intl.DateTimeFormat(localeCode, {
   month: 'short',
@@ -36,7 +37,7 @@ const degree = education.find((item) => item.visibility === 'public');
 const expected = degree?.endExpected ? ` (${t(locale, 'experience.expected')})` : '';
 ---
 
-<div class="experience-layout">
+<div class:list={['experience-layout', variant === 'page' && 'experience-layout--stacked']}>
   <div class="experience-professional">
     <p class="experience-label">{t(locale, 'experience.professional')}</p>
     <ol class="timeline timeline--professional">

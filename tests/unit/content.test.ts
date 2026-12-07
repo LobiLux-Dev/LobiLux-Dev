@@ -4,6 +4,7 @@ import { projects } from '../../src/data/projects';
 import { technologies } from '../../src/data/technologies';
 import { experiences } from '../../src/data/experience';
 import { socialLinks } from '../../src/data/social';
+import { aboutCuriosity } from '../../src/data/about';
 import { ui } from '../../src/i18n/ui';
 
 describe('canonical content', () => {
@@ -13,9 +14,10 @@ describe('canonical content', () => {
     expect(result.ok).toBe(true);
   });
 
-  it('has unique technology and project identifiers', () => {
+  it('has unique technology, project and about identifiers', () => {
     expect(new Set(technologies.map((technology) => technology.id)).size).toBe(technologies.length);
     expect(new Set(projects.map((project) => project.id)).size).toBe(projects.length);
+    expect(new Set(aboutCuriosity.map((item) => item.id)).size).toBe(aboutCuriosity.length);
   });
 
   it('resolves every project technology reference', () => {

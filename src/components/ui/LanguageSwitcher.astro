@@ -15,6 +15,7 @@ const labels: Record<Locale, string> = {
   en: t(locale, 'lang.en'),
   es: t(locale, 'lang.es'),
 };
+const suffix = `${Astro.url.search}${Astro.url.hash}`;
 ---
 
 <nav class:list={['lang-switch', className]} aria-label={t(locale, 'aria.languageSwitcher')}>
@@ -32,7 +33,7 @@ const labels: Record<Locale, string> = {
         </span>
       ) : (
         <a
-          href={switchLocalePath(pathname, target)}
+          href={`${switchLocalePath(pathname, target)}${suffix}`}
           class="lang-switch__link"
           hreflang={target}
           lang={target}

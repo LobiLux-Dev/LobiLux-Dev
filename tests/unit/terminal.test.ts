@@ -70,10 +70,14 @@ describe('terminal registry', () => {
     }
   });
 
-  it('navigates only to allowlisted anchors', () => {
+  it('navigates only to allowlisted routes', () => {
     const projects = runTerminalCommand('cd projects', context);
     expect(projects.action).toBe('navigate');
-    if (projects.action === 'navigate') expect(projects.href).toBe('#projects');
+    if (projects.action === 'navigate') expect(projects.href).toBe('/projects');
+
+    const contact = runTerminalCommand('cd contact', context);
+    expect(contact.action).toBe('navigate');
+    if (contact.action === 'navigate') expect(contact.href).toBe('/#contact');
 
     const blocked = runTerminalCommand('cd https://example.com', context);
     expect(blocked.action).toBe('output');

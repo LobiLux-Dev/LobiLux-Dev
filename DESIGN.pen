@@ -19776,7 +19776,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "PKTyR",
+                          "id": "tYvDm",
                           "name": "Link",
                           "fill": "$n-text-3",
                           "content": "EN / ES",
@@ -41155,17 +41155,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "FUjt2",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "01",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "hRiOG",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -41210,17 +41199,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "VONEC",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "02",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "wYL41",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -41263,17 +41241,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "q17nFq",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "03",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "tjppr",
@@ -41328,17 +41295,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "OLaCQ",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "04",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "O99cgF",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -41383,17 +41339,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "z2Gd5a",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "05",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "j8TOwW",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -41436,17 +41381,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "Z0BSX",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "06",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "bVqy9",
@@ -41512,7 +41446,7 @@
                           "id": "rViGF",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Services",
+                          "content": "Projects",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -41546,7 +41480,7 @@
                           "id": "MgCKw",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Uses",
+                          "content": "Experience",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -41556,7 +41490,7 @@
                           "id": "DrOTI",
                           "name": "D",
                           "fill": "$n-text-3",
-                          "content": "THE WORKING ENVIRONMENT",
+                          "content": "HOW I GOT HERE",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -41580,7 +41514,7 @@
                           "id": "HkbWU",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Lab",
+                          "content": "Contact",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -41590,7 +41524,7 @@
                           "id": "L4FL35",
                           "name": "D",
                           "fill": "$n-text-3",
-                          "content": "WHAT HAPPENS IF...",
+                          "content": "START A CONVERSATION",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -41749,7 +41683,7 @@
                               "id": "McVcj",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -41780,7 +41714,7 @@
                               "id": "sJh0d",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -41790,7 +41724,7 @@
                               "id": "IRowX",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -41800,17 +41734,7 @@
                               "id": "cbvig",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "iFUVI",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -42592,17 +42516,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "thrcW",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "01",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "SoB0Z",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -42645,17 +42558,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "yb3lC",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "02",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "vLtUl",
@@ -42710,17 +42612,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "T6J3S",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "03",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "F9olS",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -42763,17 +42654,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "sBIcJ",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "04",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "Jgdnm",
@@ -42828,17 +42708,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "wzoCz",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "05",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "JMRpE",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -42881,17 +42750,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "AeTPm",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "06",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "uRTCK",
@@ -42957,7 +42815,7 @@
                           "id": "KzLhm",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Services",
+                          "content": "Projects",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -42991,7 +42849,7 @@
                           "id": "svy6x",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Uses",
+                          "content": "Experience",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -43001,7 +42859,7 @@
                           "id": "M1dBf",
                           "name": "D",
                           "fill": "$n-text-3",
-                          "content": "THE WORKING ENVIRONMENT",
+                          "content": "HOW I GOT HERE",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -43025,7 +42883,7 @@
                           "id": "H4eKUM",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Lab",
+                          "content": "Contact",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -43035,7 +42893,7 @@
                           "id": "JUWLz",
                           "name": "D",
                           "fill": "$n-text-3",
-                          "content": "WHAT HAPPENS IF...",
+                          "content": "START A CONVERSATION",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -43194,7 +43052,7 @@
                               "id": "gUh1E",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -43225,7 +43083,7 @@
                               "id": "An976",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -43235,7 +43093,7 @@
                               "id": "fclPS",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -43245,17 +43103,7 @@
                               "id": "lARfL",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "F74sAZ",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -43876,17 +43724,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "xOvaw",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "01",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "T1HlUJ",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -43937,17 +43774,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "FXtnK",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "02",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "H3FcV",
@@ -44002,17 +43828,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "N0o09I",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "03",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "y3KFt",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -44063,17 +43878,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "a5zEe2",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "04",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "mzZe7",
@@ -44128,17 +43932,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "id": "tOcEQ",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "05",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
-                                  "type": "text",
                                   "id": "Y1bMgt",
                                   "name": "T",
                                   "fill": "$n-text",
@@ -44189,17 +43982,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "W9YlNt",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "content": "06",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 7,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "text",
                                   "id": "w3IRE",
@@ -44266,7 +44048,7 @@
                           "id": "Np16P",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Services",
+                          "content": "Projects",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -44300,7 +44082,7 @@
                           "id": "aIQdd",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Uses",
+                          "content": "Experience",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -44310,7 +44092,7 @@
                           "id": "R0OQeO",
                           "name": "D",
                           "fill": "$n-text-3",
-                          "content": "THE WORKING ENVIRONMENT",
+                          "content": "HOW I GOT HERE",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -44334,7 +44116,7 @@
                           "id": "fDC6p",
                           "name": "T",
                           "fill": "$n-text",
-                          "content": "Lab",
+                          "content": "Contact",
                           "fontFamily": "$n-body",
                           "fontSize": 12,
                           "fontWeight": "normal"
@@ -44344,7 +44126,7 @@
                           "id": "NCX2E",
                           "name": "D",
                           "fill": "$n-text-3",
-                          "content": "WHAT HAPPENS IF...",
+                          "content": "START A CONVERSATION",
                           "fontFamily": "$n-mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
@@ -44504,7 +44286,7 @@
                               "id": "cjHY8",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -44535,7 +44317,7 @@
                               "id": "jS4x0",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -44545,7 +44327,7 @@
                               "id": "soU7S",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -44555,17 +44337,7 @@
                               "id": "NUsfy",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "W4QmNi",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -45474,7 +45246,7 @@
                               "id": "DbUUG",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -45505,7 +45277,7 @@
                               "id": "C9UXL",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -45515,7 +45287,7 @@
                               "id": "Y0TG7",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -45525,17 +45297,7 @@
                               "id": "N2gwy",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "ZJLUw",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -46437,7 +46199,7 @@
                               "id": "v2l7f",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -46468,7 +46230,7 @@
                               "id": "gVKiZ",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -46478,7 +46240,7 @@
                               "id": "l6zVwa",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -46488,17 +46250,7 @@
                               "id": "ij4Br",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "c71EJ",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -47239,7 +46991,7 @@
                               "id": "s0ZCa",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -47270,7 +47022,7 @@
                               "id": "JBf4q",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -47280,7 +47032,7 @@
                               "id": "b4T9T",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -47290,17 +47042,7 @@
                               "id": "VH8af",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "TPNY9",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -48271,7 +48013,7 @@
                               "id": "n9WkM",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -48302,7 +48044,7 @@
                               "id": "jP5Sq",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -48312,7 +48054,7 @@
                               "id": "RAaTz",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -48322,17 +48064,7 @@
                               "id": "XjH57",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "ndVAd",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -49296,7 +49028,7 @@
                               "id": "sF0YT",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -49327,7 +49059,7 @@
                               "id": "tsmAR",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -49337,7 +49069,7 @@
                               "id": "dC33e",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -49347,17 +49079,7 @@
                               "id": "T4qgdu",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "gtfTZ",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -50180,7 +49902,7 @@
                               "id": "T1VDY",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -50211,7 +49933,7 @@
                               "id": "U3gi7",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -50221,7 +49943,7 @@
                               "id": "B7gJ4v",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -50231,17 +49953,7 @@
                               "id": "sfgoo",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "GSHtY",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -52899,7 +52611,7 @@
                               "id": "SbRZo",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -52930,7 +52642,7 @@
                               "id": "yDHHm",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -52940,7 +52652,7 @@
                               "id": "wvIoE",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -52950,17 +52662,7 @@
                               "id": "Lzvhy",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "PvTUy",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -55567,7 +55269,7 @@
                               "id": "xpgfk",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -55598,7 +55300,7 @@
                               "id": "iI5Df",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -55608,7 +55310,7 @@
                               "id": "pspFF",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -55618,17 +55320,7 @@
                               "id": "Vwq0v",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "OrldF",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -58061,7 +57753,7 @@
                               "id": "Veqi4",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -58092,7 +57784,7 @@
                               "id": "NXAXr",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -58102,7 +57794,7 @@
                               "id": "b7usxc",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -58112,17 +57804,7 @@
                               "id": "re4mq",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "Li6d1",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -59530,7 +59212,7 @@
                               "id": "zlsIN",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -59561,7 +59243,7 @@
                               "id": "iYrem",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -59571,7 +59253,7 @@
                               "id": "kF5TR",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -59581,17 +59263,7 @@
                               "id": "vkiSV",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "azrR3",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -60996,7 +60668,7 @@
                               "id": "AWf7C",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -61027,7 +60699,7 @@
                               "id": "e4YnE",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -61037,7 +60709,7 @@
                               "id": "O3ghjN",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -61047,17 +60719,7 @@
                               "id": "cygdH",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "JLPqm",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -62294,7 +61956,7 @@
                               "id": "FP5sy",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Writing",
+                              "content": "Contact",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -62325,7 +61987,7 @@
                               "id": "Msi2M",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Services",
+                              "content": "LinkedIn",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -62335,7 +61997,7 @@
                               "id": "ABRav",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Uses",
+                              "content": "GitHub",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
@@ -62345,17 +62007,7 @@
                               "id": "GNQ0Y",
                               "name": "T",
                               "fill": "$n-text-2",
-                              "content": "Lab",
-                              "fontFamily": "$n-body",
-                              "fontSize": 9,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
-                              "id": "sWlEu",
-                              "name": "T",
-                              "fill": "$n-text-2",
-                              "content": "More",
+                              "content": "Résumé",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"

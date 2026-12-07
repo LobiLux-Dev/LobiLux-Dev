@@ -1,7 +1,18 @@
 # Content Model — LobiLux Portfolio
 
-**Status:** Phase 03.0 approved; Phase 03.1 foundation implemented. Secondary content pending.
-**Date:** 2026-12-05
+**Status:** Phase 03.2 core content routes implemented. Writing/Lab/Uses content remains Phase 03.3.
+**Date:** 2026-12-06
+
+## Phase 03.2 amendments
+
+- `Profile` adds `focusAreas` and `environment`.
+- About curiosity records are canonical in `src/data/about.ts`.
+- Project filter categories are canonical in `src/data/projects.ts`.
+- Project MDX frontmatter adds optional `scope`; `draft` remains the publication gate.
+- Case-study routes are generated only from published locale entries.
+- DISAGS case-study MDX is present as a draft pair and is not published.
+- Catalog filtering uses category values from canonical data and a validated query parameter.
+- No pricing, testimonial, metric, or employer-confidential fields were added.
 
 This document defines the data contracts that keep the website, terminal, résumé PDFs, and GitHub README consistent.
 

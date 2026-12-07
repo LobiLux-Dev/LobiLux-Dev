@@ -28,10 +28,18 @@ export const profileSchema = z.object({
     countryCode: z.string().length(2),
   }),
   focus: localizedStringArraySchema,
+  focusAreas: localizedStringArraySchema,
   interests: localizedStringArraySchema,
+  environment: z.string().min(1),
   status: localizedStringSchema,
   about: localizedStringArraySchema,
   pullQuote: localizedStringSchema,
+});
+
+export const aboutCuriositySchema = z.object({
+  id: z.string().min(1),
+  title: localizedStringSchema,
+  description: localizedStringSchema,
 });
 
 export const socialLinkSchema = z.object({

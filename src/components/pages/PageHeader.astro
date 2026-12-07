@@ -1,0 +1,19 @@
+---
+interface Props {
+  comment: string;
+  title: string;
+  lede?: string | undefined;
+  titleClass?: string | undefined;
+  id?: string | undefined;
+}
+
+const { comment, title, lede, titleClass = '', id } = Astro.props;
+---
+
+<header class="page-head">
+  <span class="section-comment">{comment}</span>
+  <h1 class:list={['page-title', titleClass]} id={id}>
+    {title}
+  </h1>
+  {lede && <p class="page-lede">{lede}</p>}
+</header>

@@ -6,6 +6,7 @@ const projects = defineCollection({
   loader: glob({ base: './src/content/projects', pattern: '**/*.mdx' }),
   schema: z.object({
     draft: z.boolean().default(true),
+    scope: z.string().min(1).max(160).optional(),
   }),
 });
 

@@ -1,0 +1,29 @@
+---
+import { getCollection, render } from 'astro:content';
+import { projects } from '../../data/projects';
+import { caseStudySlug, selectPublishedCaseStudies } from '../../lib/projects';
+import ProjectDetailPage from '../../components/pages/ProjectDetailPage.astro';
+
+export async function getStaticPaths() {
+  const entries = selectPublishedCaseStudies(await getCollection('projects'), 'en');
+
+  return entries.map((entry) => {
+    const slug = caseStudySlug(entry.id);
+    const project = projects.find((item) => item.id === slug);
+    if (!project) throw new Error(`No project metadata for case study "${slug}"`);
+
+    return { params: { slug }, props: { entry, project } };
+  });
+}
+
+const { entry, project } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+
+<ProjectDetailPage
+  locale="en"
+  project={project}
+  scope={entry.data.scope}
+  headings={headings}
+  Content={Content}
+/>

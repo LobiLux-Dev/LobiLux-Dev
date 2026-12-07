@@ -1,7 +1,17 @@
 # Routes and Localization — LobiLux Portfolio
 
-**Status:** Phase 03.1 homepage routes implemented; secondary routes pending.
-**Date:** 2026-12-05
+**Status:** Phase 03.2 core content routes implemented. Writing, Uses, Lab and 404 remain Phase 03.3.
+**Date:** 2026-12-06
+
+## Phase 03.2 amendments
+
+- Implemented `/about`, `/projects`, `/projects/[slug]`, `/experience`, `/services` and `/es/...` equivalents.
+- Project detail routes are generated only from published MDX entries. No case study is currently published; DISAGS remains draft.
+- Primary navigation uses real routes. Contact remains a localized homepage anchor.
+- Project catalog filtering uses a validated `category` query parameter and works without JavaScript.
+- Language switching preserves the current route, project slug, query and hash.
+- Writing, Uses and Lab remain unlinked and unimplemented.
+- The sitemap includes only generated routes; unpublished case studies are excluded.
 
 ## Phase 03.1 amendments
 
@@ -151,9 +161,10 @@ If a lab entry has no body, it appears as a card without a detail link. Do not p
 `About · Projects · Experience · Services · More · EN/ES · Let's talk`
 
 - `More` is a disclosure. No `/more` route.
-- In Phase 03.1, primary links target homepage anchors because secondary pages are not implemented: `#about` (hero), `#projects`, `#experience`, `#services`, `#contact`.
+- Primary links target real routes: `/about`, `/projects`, `/experience`, `/services`.
 - `More` contains only available/approved items. Writing and Lab are hidden until publishable content exists. A deferred résumé item is shown as unavailable, not a dead link.
-- `Let's talk` links to `#contact` in Phase 03.1; `/contact` in 03.2.
+- `Let's talk` links to the localized homepage contact anchor (`/#contact` or `/es#contact`) until a dedicated contact route exists.
+- Active route state uses `aria-current="page"`; project detail paths activate Projects.
 - The wordmark links home.
 - Active route/section gets a 1px underline/indicator.
 - `EN / ES` is a compact real-link language selector; it preserves the current path.
@@ -162,7 +173,7 @@ If a lab entry has no body, it appears as a card without a detail link. Do not p
 ### 4.2 Mobile navigation
 
 - 56px header with wordmark and 44px menu button.
-- Full-screen `<dialog>` drawer with 44px rows. Phase 03.1: `About`, `Projects`, `Experience`, `Services`, `Contact`, `EN / ES`, and a deferred résumé action. Writing/Lab are hidden.
+- Full-screen `<dialog>` drawer with real route links: `About`, `Projects`, `Experience`, `Services`, `Contact`, `EN / ES`, and confirmed social links. Writing/Lab are hidden.
 - Escape closes; focus is trapped while open; focus returns to the menu button.
 - `EN / ES` is a real-link selector; no JavaScript-only toggle.
 
