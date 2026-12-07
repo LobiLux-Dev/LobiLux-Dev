@@ -31,7 +31,7 @@ for (const width of [1440, 834, 390, 320]) {
   }
 }
 
-for (const route of ['/about', '/projects', '/experience', '/services']) {
+for (const route of ['/about', '/projects', '/projects/disags-erp', '/experience', '/services']) {
   for (const [locale, prefix] of [
     ['en', ''],
     ['es', '/es'],

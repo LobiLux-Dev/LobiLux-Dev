@@ -147,11 +147,26 @@ export function validateContent(): ContentValidationResult {
     }
     for (const action of project.actions) {
       if (action.href) checkInternalHref(action.href, `projects:${project.id}`, errors);
-      if (action.available && action.type !== 'private-source' && !action.href) {
+      // Case-study hrefs are derived from published MDX entries at build time.
+      if (
+        action.available &&
+        action.type !== 'private-source' &&
+        action.type !== 'case-study' &&
+        !action.href
+      ) {
         warnings.push(
           `projects: "${project.id}" has available action "${action.type}" without an href`,
         );
       }
+    }
+
+    const mediaIds = new Set<string>();
+    for (const media of project.caseStudyMedia ?? []) {
+      if (mediaIds.has(media.id)) {
+        errors.push(`projects: "${project.id}" has duplicate media id "${media.id}"`);
+      }
+      mediaIds.add(media.id);
+      checkInternalHref(media.src, `projects:${project.id}:media:${media.id}`, errors);
     }
   }
 

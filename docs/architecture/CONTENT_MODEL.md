@@ -3,6 +3,15 @@
 **Status:** Phase 03.2 core content routes implemented. Writing/Lab/Uses content remains Phase 03.3.
 **Date:** 2026-12-06
 
+## Phase 03.2.1 amendments
+
+- DISAGS ERP is the only publicly displayed project.
+- The employer-authorized DISAGS case study is published in English and Spanish.
+- `esp32-sensor-node` and `interface-experiments` were removed as demonstration records.
+- `lobilux-portfolio` was removed from the canonical inventory to keep the public bundles and generated output limited to DISAGS.
+- `ProjectMedia` supports approved screenshots with localized alt text/caption, order, viewport, feature association and approval status. No screenshots are published yet.
+- The project catalog remains data-driven and supports future projects, filters and case studies without structural redesign.
+
 ## Phase 03.2 amendments
 
 - `Profile` adds `focusAreas` and `environment`.
@@ -311,9 +320,19 @@ export interface ProjectAction {
   label: Localized<string>;
 }
 
+export interface ProjectMedia {
+  id: string;
+  src: string; // root-relative public asset or approved HTTPS URL
+  alt: Localized<string>;
+  caption?: Localized<string>;
+  order: number;
+  viewport?: 'desktop' | 'mobile';
+  feature?: string;
+  approved: boolean;
+}
+
 export interface ProjectMeta {
   id: string; // stable slug: 'disags-erp'
-  index: string; // '01'
   category: ProjectCategory;
   categoryLabel: Localized<string>;
   status: ProjectStatus;
@@ -325,7 +344,7 @@ export interface ProjectMeta {
   summary: Localized<string>;
   cover: {
     type: ProjectCover;
-    word?: string; // 'DISAGS', 'ESP32', 'INTERFACE', 'LL'
+    word?: string; // 'DISAGS', 'LL'
     note?: Localized<string>;
     image?: string; // approved asset only
   };
@@ -333,23 +352,19 @@ export interface ProjectMeta {
   actions: ProjectAction[];
   experienceId?: string;
   confidentialityNote?: Localized<string>;
+  caseStudyMedia?: ProjectMedia[];
 }
 ```
 
 **Confirmed projects (design-approved):**
 
-| ID                      | Title                 | Category          | Status                | Stack IDs                                                                | Actions                           |
-| ----------------------- | --------------------- | ----------------- | --------------------- | ------------------------------------------------------------------------ | --------------------------------- |
-| `disags-erp`            | DISAGS ERP            | professional      | in-progress (private) | react, typescript, nestjs, graphql, postgresql, docker, sap-business-one | case study, private source        |
-| `esp32-sensor-node`     | ESP32 sensor node     | personal / lab    | exploring             | esp32 (plus C/C++, telemetry as text)                                    | lab entry                         |
-| `interface-experiments` | Interface experiments | personal / lab    | exploring             | typescript, react                                                        | lab entry                         |
-| `lobilux-portfolio`     | LobiLux Portfolio     | personal / design | in-progress           | react, typescript, pencil                                                | website/github only when approved |
+| ID           | Title      | Category     | Status                 | Stack IDs                                                                | Actions                              |
+| ------------ | ---------- | ------------ | ---------------------- | ------------------------------------------------------------------------ | ------------------------------------ |
+| `disags-erp` | DISAGS ERP | professional | in-progress (internal) | react, typescript, nestjs, graphql, postgresql, docker, sap-business-one | published case study, private source |
 
 Rules:
 
-- `disags-erp`: no screenshots, internal URLs, source, credentials, customer data, or infrastructure details. The high-level architecture diagram and stack are subject to owner/employer approval.
-- `esp32-sensor-node`, `interface-experiments`: no results, performance claims, or repository links until real.
-- `lobilux-portfolio`: link to this repository only when the owner approves public linkage.
+- `disags-erp`: employer-authorized high-level case study. Never publish internal URLs, source, credentials, customer data, pricing logic, proprietary business rules, infrastructure details, or unsanitized screenshots. Screenshots require explicit approval and a final confidentiality review.
 - Filter categories `academic` and `open-source` exist in the UI; initial data has no such projects, so the empty state is real.
 
 ### 2.8 Experiments (Lab)
@@ -778,11 +793,10 @@ Rules:
 export const projects: ProjectMeta[] = [
   {
     id: 'disags-erp',
-    index: '01',
     category: 'professional',
     categoryLabel: { en: 'Professional', es: 'Profesional' },
     status: 'in-progress',
-    statusLabel: { en: 'Private', es: 'Privado' },
+    statusLabel: { en: 'Internal', es: 'Interno' },
     visibility: 'public',
     featured: true,
     order: 1,
@@ -808,15 +822,19 @@ export const projects: ProjectMeta[] = [
     actions: [
       {
         type: 'case-study',
-        href: '/projects/disags-erp',
         label: { en: 'Case study', es: 'Caso de estudio' },
+        available: true,
       },
-      { type: 'private-source', label: { en: 'Private source', es: 'Código privado' } },
+      {
+        type: 'private-source',
+        label: { en: 'Private source', es: 'Código privado' },
+        available: true,
+      },
     ],
     experienceId: 'disags-intern',
     confidentialityNote: {
-      en: 'Internal / private. No source, screenshots or infrastructure details.',
-      es: 'Interno / privado. Sin código, capturas ni detalles de infraestructura.',
+      en: 'Internal / private. Source, credentials and sensitive business logic are not public.',
+      es: 'Interno / privado. El código, las credenciales y la lógica de negocio sensible no son públicos.',
     },
   },
 ];
@@ -863,10 +881,9 @@ This example is a **draft template**, not published content.
 3. Exact Spanish translations and tone; owner review required.
 4. Whether to publish the DISAGS case study and its high-level architecture diagram.
 5. Whether to publish the four Lab entries at launch or show an empty Lab.
-6. Whether the `lobilux-portfolio` project links to this repository.
-7. Résumé project/technology inclusion and file naming.
-8. Availability wording ("open to opportunities", "available for freelance") — do not invent.
-9. Whether to include an avatar/photograph (design currently has none).
-10. Production domain and canonical URL.
-11. Asset provenance/licensing for technology marks.
-12. Whether to add a privacy notice for contact data.
+6. Résumé project/technology inclusion and file naming.
+7. Availability wording ("open to opportunities", "available for freelance") — do not invent.
+8. Whether to include an avatar/photograph (design currently has none).
+9. Production domain and canonical URL.
+10. Asset provenance/licensing for technology marks.
+11. Whether to add a privacy notice for contact data.

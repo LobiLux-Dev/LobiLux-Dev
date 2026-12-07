@@ -17977,9 +17977,11 @@
                           "ref": "CtRkv",
                           "name": "Selected Project 0",
                           "width": "fill_container",
+                          "layout": "horizontal",
                           "descendants": {
                             "cejWa": {
-                              "height": 190
+                              "height": "fill_container",
+                              "width": 420
                             },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM",
@@ -17988,12 +17990,15 @@
                             "IJVdB": {
                               "content": "DISAGS"
                             },
+                            "g5y01": {
+                              "width": "fill_container"
+                            },
                             "bKVrT": {
                               "content": "PROFESSIONAL",
                               "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "PRIVATE",
+                              "content": "INTERNAL",
                               "fontSize": 10
                             },
                             "CyB7v": {
@@ -18022,177 +18027,6 @@
                             },
                             "c96ZQM": {
                               "enabled": true
-                            }
-                          }
-                        },
-                        {
-                          "id": "WrKTy",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 1",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 190
-                            },
-                            "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "ESP32"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "ESP32 sensor node",
-                              "fontSize": 24
-                            },
-                            "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "VNAk7",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "J0lK91",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 2",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 190
-                            },
-                            "KXLIP": {
-                              "content": "STUDIES",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "INTERFACE"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "Interface experiments",
-                              "fontSize": 24
-                            },
-                            "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        },
-                        {
-                          "id": "b6rQPI",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 3",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 190
-                            },
-                            "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "LL"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / DESIGN",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "IN PROGRESS",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "LobiLux Portfolio",
-                              "fontSize": 24
-                            },
-                            "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": false
-                            },
-                            "XhM5p": {
-                              "content": ""
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
                             }
                           }
                         }
@@ -21258,9 +21092,11 @@
                           "ref": "CtRkv",
                           "name": "Selected Project 0",
                           "width": "fill_container",
+                          "layout": "horizontal",
                           "descendants": {
                             "cejWa": {
-                              "height": 170
+                              "height": "fill_container",
+                              "width": 360
                             },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM",
@@ -21269,12 +21105,15 @@
                             "IJVdB": {
                               "content": "DISAGS"
                             },
+                            "g5y01": {
+                              "width": "fill_container"
+                            },
                             "bKVrT": {
                               "content": "PROFESSIONAL",
                               "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "PRIVATE",
+                              "content": "INTERNAL",
                               "fontSize": 10
                             },
                             "CyB7v": {
@@ -21303,177 +21142,6 @@
                             },
                             "c96ZQM": {
                               "enabled": true
-                            }
-                          }
-                        },
-                        {
-                          "id": "nJVWw",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 1",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 170
-                            },
-                            "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "ESP32"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "ESP32 sensor node",
-                              "fontSize": 22
-                            },
-                            "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "vv7ej",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "sbSWH",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 2",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 170
-                            },
-                            "KXLIP": {
-                              "content": "STUDIES",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "INTERFACE"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "Interface experiments",
-                              "fontSize": 22
-                            },
-                            "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        },
-                        {
-                          "id": "dKTWV",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 3",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 170
-                            },
-                            "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "LL"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / DESIGN",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "IN PROGRESS",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "LobiLux Portfolio",
-                              "fontSize": 22
-                            },
-                            "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": false
-                            },
-                            "XhM5p": {
-                              "content": ""
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
                             }
                           }
                         }
@@ -24240,7 +23908,7 @@
                               "fontSize": 10
                             },
                             "fPZrh": {
-                              "content": "PRIVATE",
+                              "content": "INTERNAL",
                               "fontSize": 10
                             },
                             "CyB7v": {
@@ -24269,195 +23937,6 @@
                             },
                             "c96ZQM": {
                               "enabled": true
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "Wn81U",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "F6K1Xl",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 1",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 150
-                            },
-                            "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "ESP32"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "ESP32 sensor node",
-                              "fontSize": 20
-                            },
-                            "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "SXfOA",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "Us7Sl",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 2",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 150
-                            },
-                            "KXLIP": {
-                              "content": "STUDIES",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "INTERFACE"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "Interface experiments",
-                              "fontSize": 20
-                            },
-                            "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "AE52Z",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "jDZCq",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Selected Project 3",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 150
-                            },
-                            "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM",
-                              "fontSize": 10
-                            },
-                            "IJVdB": {
-                              "content": "LL"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / DESIGN",
-                              "fontSize": 10
-                            },
-                            "fPZrh": {
-                              "content": "IN PROGRESS",
-                              "fontSize": 10
-                            },
-                            "CyB7v": {
-                              "content": "LobiLux Portfolio",
-                              "fontSize": 20
-                            },
-                            "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal.",
-                              "fontSize": 14
-                            },
-                            "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL",
-                              "fontSize": 10
-                            },
-                            "akBEg": {
-                              "enabled": false
-                            },
-                            "XhM5p": {
-                              "content": ""
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
                             }
                           }
                         }
@@ -26935,7 +26414,7 @@
                       "fontSize": 10
                     },
                     "fPZrh": {
-                      "content": "PRIVATE",
+                      "content": "INTERNAL",
                       "fontSize": 10
                     },
                     "CyB7v": {
@@ -47429,180 +46908,11 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": 740,
-                  "content": "Professional systems, personal experiments and interface studies. Private work is labelled; no fictional links or metrics.",
+                  "content": "Professional systems and engineering case studies. Private work is labelled; no fictional links or metrics.",
                   "lineHeight": 1.65,
                   "fontFamily": "$n-body",
                   "fontSize": 14,
                   "fontWeight": "normal"
-                },
-                {
-                  "type": "frame",
-                  "id": "mAn8W",
-                  "name": "Filters",
-                  "width": "fill_container",
-                  "stroke": "$n-border",
-                  "strokeWidth": {
-                    "top": 1
-                  },
-                  "layout": "vertical",
-                  "gap": 8,
-                  "padding": [
-                    4,
-                    0,
-                    0,
-                    0
-                  ],
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "zhWqT",
-                      "name": "L",
-                      "fill": "$n-text-3",
-                      "content": "FILTER / CATEGORY",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "frame",
-                      "id": "zD3ON",
-                      "name": "Row",
-                      "gap": 8,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "K5me7",
-                          "name": "Filter",
-                          "fill": "$n-accent-tint",
-                          "cornerRadius": 2,
-                          "stroke": "$n-accent",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "C8Qtd",
-                              "name": "T",
-                              "fill": "$n-accent-text",
-                              "content": "All",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "aOPf0",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "B7ebWE",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Professional",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "RcqPZ",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "aQVWd",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Personal",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "AkqpF",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "LCC9W",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Academic",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "zIpMQ",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "y8cby2",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Open source",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
                 },
                 {
                   "type": "frame",
@@ -47625,9 +46935,11 @@
                           "ref": "CtRkv",
                           "name": "Work Project 0",
                           "width": "fill_container",
+                          "layout": "horizontal",
                           "descendants": {
                             "cejWa": {
-                              "height": 190
+                              "height": "fill_container",
+                              "width": 420
                             },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM"
@@ -47635,11 +46947,14 @@
                             "IJVdB": {
                               "content": "DISAGS"
                             },
+                            "g5y01": {
+                              "width": "fill_container"
+                            },
                             "bKVrT": {
                               "content": "PROFESSIONAL"
                             },
                             "fPZrh": {
-                              "content": "PRIVATE"
+                              "content": "INTERNAL"
                             },
                             "CyB7v": {
                               "content": "DISAGS ERP",
@@ -47667,202 +46982,8 @@
                               "enabled": true
                             }
                           }
-                        },
-                        {
-                          "id": "QF7wT",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 1",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 190
-                            },
-                            "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS"
-                            },
-                            "IJVdB": {
-                              "content": "ESP32"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB"
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING"
-                            },
-                            "CyB7v": {
-                              "content": "ESP32 sensor node",
-                              "fontSize": 24
-                            },
-                            "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry."
-                            },
-                            "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY"
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
                         }
                       ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "mb3O7",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "Y5emj",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 2",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 190
-                            },
-                            "KXLIP": {
-                              "content": "STUDIES"
-                            },
-                            "IJVdB": {
-                              "content": "INTERFACE"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB"
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING"
-                            },
-                            "CyB7v": {
-                              "content": "Interface experiments",
-                              "fontSize": 24
-                            },
-                            "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities."
-                            },
-                            "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT"
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        },
-                        {
-                          "id": "D1pwg",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 3",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 190
-                            },
-                            "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM"
-                            },
-                            "IJVdB": {
-                              "content": "LL"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / DESIGN"
-                            },
-                            "fPZrh": {
-                              "content": "IN PROGRESS"
-                            },
-                            "CyB7v": {
-                              "content": "LobiLux Portfolio",
-                              "fontSize": 24
-                            },
-                            "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal."
-                            },
-                            "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL"
-                            },
-                            "akBEg": {
-                              "enabled": false
-                            },
-                            "XhM5p": {
-                              "content": ""
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "ViKYU",
-                  "name": "Empty",
-                  "width": "fill_container",
-                  "stroke": "$n-border-strong",
-                  "strokeWidth": 1,
-                  "strokeDash": [
-                    4,
-                    4
-                  ],
-                  "layout": "vertical",
-                  "gap": 4,
-                  "padding": 10,
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "DVuC6",
-                      "name": "T",
-                      "fill": "$n-text-3",
-                      "content": "NO PROJECTS IN THIS CATEGORY",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "QUM4c",
-                      "name": "D",
-                      "fill": "$n-text-3",
-                      "content": "Show all projects to return to the full catalog.",
-                      "fontFamily": "$n-body",
-                      "fontSize": 9,
-                      "fontWeight": "normal"
                     }
                   ]
                 }
@@ -48444,180 +47565,11 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": 740,
-                  "content": "Professional systems, personal experiments and interface studies. Private work is labelled; no fictional links or metrics.",
+                  "content": "Professional systems and engineering case studies. Private work is labelled; no fictional links or metrics.",
                   "lineHeight": 1.65,
                   "fontFamily": "$n-body",
                   "fontSize": 14,
                   "fontWeight": "normal"
-                },
-                {
-                  "type": "frame",
-                  "id": "QhJZC",
-                  "name": "Filters",
-                  "width": "fill_container",
-                  "stroke": "$n-border",
-                  "strokeWidth": {
-                    "top": 1
-                  },
-                  "layout": "vertical",
-                  "gap": 8,
-                  "padding": [
-                    4,
-                    0,
-                    0,
-                    0
-                  ],
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "Lcw4j",
-                      "name": "L",
-                      "fill": "$n-text-3",
-                      "content": "FILTER / CATEGORY",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "frame",
-                      "id": "aQ4jc",
-                      "name": "Row",
-                      "gap": 8,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "efYas",
-                          "name": "Filter",
-                          "fill": "$n-accent-tint",
-                          "cornerRadius": 2,
-                          "stroke": "$n-accent",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "iqW4l",
-                              "name": "T",
-                              "fill": "$n-accent-text",
-                              "content": "All",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "vkkzw",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "OS0mz",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Professional",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "NC7zr",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "F9xVVM",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Personal",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "Y5Btr",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "gQkFq",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Academic",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "M27HHW",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "r9a2ix",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Open source",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
                 },
                 {
                   "type": "frame",
@@ -48640,9 +47592,11 @@
                           "ref": "CtRkv",
                           "name": "Work Project 0",
                           "width": "fill_container",
+                          "layout": "horizontal",
                           "descendants": {
                             "cejWa": {
-                              "height": 170
+                              "height": "fill_container",
+                              "width": 360
                             },
                             "KXLIP": {
                               "content": "ENTERPRISE PLATFORM"
@@ -48650,11 +47604,14 @@
                             "IJVdB": {
                               "content": "DISAGS"
                             },
+                            "g5y01": {
+                              "width": "fill_container"
+                            },
                             "bKVrT": {
                               "content": "PROFESSIONAL"
                             },
                             "fPZrh": {
-                              "content": "PRIVATE"
+                              "content": "INTERNAL"
                             },
                             "CyB7v": {
                               "content": "DISAGS ERP",
@@ -48682,202 +47639,8 @@
                               "enabled": true
                             }
                           }
-                        },
-                        {
-                          "id": "DbPGr",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 1",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 170
-                            },
-                            "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS"
-                            },
-                            "IJVdB": {
-                              "content": "ESP32"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB"
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING"
-                            },
-                            "CyB7v": {
-                              "content": "ESP32 sensor node",
-                              "fontSize": 22
-                            },
-                            "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry."
-                            },
-                            "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY"
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
                         }
                       ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "t5Q3bq",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "sEiax",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 2",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 170
-                            },
-                            "KXLIP": {
-                              "content": "STUDIES"
-                            },
-                            "IJVdB": {
-                              "content": "INTERFACE"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB"
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING"
-                            },
-                            "CyB7v": {
-                              "content": "Interface experiments",
-                              "fontSize": 22
-                            },
-                            "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities."
-                            },
-                            "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT"
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        },
-                        {
-                          "id": "A6wFFm",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 3",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 170
-                            },
-                            "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM"
-                            },
-                            "IJVdB": {
-                              "content": "LL"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / DESIGN"
-                            },
-                            "fPZrh": {
-                              "content": "IN PROGRESS"
-                            },
-                            "CyB7v": {
-                              "content": "LobiLux Portfolio",
-                              "fontSize": 22
-                            },
-                            "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal."
-                            },
-                            "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL"
-                            },
-                            "akBEg": {
-                              "enabled": false
-                            },
-                            "XhM5p": {
-                              "content": ""
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "YNyi1",
-                  "name": "Empty",
-                  "width": "fill_container",
-                  "stroke": "$n-border-strong",
-                  "strokeWidth": 1,
-                  "strokeDash": [
-                    4,
-                    4
-                  ],
-                  "layout": "vertical",
-                  "gap": 4,
-                  "padding": 10,
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "U8Ye8b",
-                      "name": "T",
-                      "fill": "$n-text-3",
-                      "content": "NO PROJECTS IN THIS CATEGORY",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "XIc9W",
-                      "name": "D",
-                      "fill": "$n-text-3",
-                      "content": "Show all projects to return to the full catalog.",
-                      "fontFamily": "$n-body",
-                      "fontSize": 9,
-                      "fontWeight": "normal"
                     }
                   ]
                 }
@@ -49299,180 +48062,11 @@
                   "fill": "$n-text-2",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Professional systems, personal experiments and interface studies. Private work is labelled; no fictional links or metrics.",
+                  "content": "Professional systems and engineering case studies. Private work is labelled; no fictional links or metrics.",
                   "lineHeight": 1.65,
                   "fontFamily": "$n-body",
                   "fontSize": 12,
                   "fontWeight": "normal"
-                },
-                {
-                  "type": "frame",
-                  "id": "DvJLU",
-                  "name": "Filters",
-                  "width": "fill_container",
-                  "stroke": "$n-border",
-                  "strokeWidth": {
-                    "top": 1
-                  },
-                  "layout": "vertical",
-                  "gap": 8,
-                  "padding": [
-                    4,
-                    0,
-                    0,
-                    0
-                  ],
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "Wsfdr",
-                      "name": "L",
-                      "fill": "$n-text-3",
-                      "content": "FILTER / CATEGORY",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "frame",
-                      "id": "j3D0so",
-                      "name": "Row",
-                      "gap": 8,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "GFKUH",
-                          "name": "Filter",
-                          "fill": "$n-accent-tint",
-                          "cornerRadius": 2,
-                          "stroke": "$n-accent",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "rI0it",
-                              "name": "T",
-                              "fill": "$n-accent-text",
-                              "content": "All",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "UnWor",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "EwoDr",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Professional",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "rolX4",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "ETZRQ",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Personal",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "si42L",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "ectBa",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Academic",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "CzJpa",
-                          "name": "Filter",
-                          "fill": "#00000000",
-                          "cornerRadius": 2,
-                          "stroke": "$n-border",
-                          "strokeWidth": 1,
-                          "padding": [
-                            4,
-                            8
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "WsNlP",
-                              "name": "T",
-                              "fill": "$n-text-3",
-                              "content": "Open source",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
                 },
                 {
                   "type": "frame",
@@ -49509,7 +48103,7 @@
                               "content": "PROFESSIONAL"
                             },
                             "fPZrh": {
-                              "content": "PRIVATE"
+                              "content": "INTERNAL"
                             },
                             "CyB7v": {
                               "content": "DISAGS ERP",
@@ -49539,218 +48133,6 @@
                           }
                         }
                       ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "YKDeU",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "Jhu8s",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 1",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 150
-                            },
-                            "KXLIP": {
-                              "content": "EMBEDDED SYSTEMS"
-                            },
-                            "IJVdB": {
-                              "content": "ESP32"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB"
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING"
-                            },
-                            "CyB7v": {
-                              "content": "ESP32 sensor node",
-                              "fontSize": 20
-                            },
-                            "goID6": {
-                              "content": "A low-power environmental node exploring firmware and telemetry."
-                            },
-                            "Nv8Gw": {
-                              "content": "ESP32 · C/C++ · TELEMETRY"
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "NwVT4",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "mv0Vj",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 2",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 150
-                            },
-                            "KXLIP": {
-                              "content": "STUDIES"
-                            },
-                            "IJVdB": {
-                              "content": "INTERFACE"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / LAB"
-                            },
-                            "fPZrh": {
-                              "content": "EXPLORING"
-                            },
-                            "CyB7v": {
-                              "content": "Interface experiments",
-                              "fontSize": 20
-                            },
-                            "goID6": {
-                              "content": "Small tools and interaction prototypes for dashboards and developer utilities."
-                            },
-                            "Nv8Gw": {
-                              "content": "TYPESCRIPT · REACT"
-                            },
-                            "akBEg": {
-                              "enabled": true
-                            },
-                            "XhM5p": {
-                              "content": "Lab entry"
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "F7NDSM",
-                      "name": "Row",
-                      "width": "fill_container",
-                      "gap": 20,
-                      "children": [
-                        {
-                          "id": "wQjuz",
-                          "type": "ref",
-                          "ref": "CtRkv",
-                          "name": "Work Project 3",
-                          "width": "fill_container",
-                          "descendants": {
-                            "cejWa": {
-                              "height": 150
-                            },
-                            "KXLIP": {
-                              "content": "PORTFOLIO SYSTEM"
-                            },
-                            "IJVdB": {
-                              "content": "LL"
-                            },
-                            "bKVrT": {
-                              "content": "PERSONAL / DESIGN"
-                            },
-                            "fPZrh": {
-                              "content": "IN PROGRESS"
-                            },
-                            "CyB7v": {
-                              "content": "LobiLux Portfolio",
-                              "fontSize": 20
-                            },
-                            "goID6": {
-                              "content": "This portfolio: a design system, editorial layout and interactive terminal."
-                            },
-                            "Nv8Gw": {
-                              "content": "REACT · TYPESCRIPT · PENCIL"
-                            },
-                            "akBEg": {
-                              "enabled": false
-                            },
-                            "XhM5p": {
-                              "content": ""
-                            },
-                            "uAria": {
-                              "enabled": false
-                            },
-                            "kkmYs": {
-                              "enabled": false
-                            },
-                            "c96ZQM": {
-                              "enabled": false
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "mE4UL",
-                  "name": "Empty",
-                  "width": "fill_container",
-                  "stroke": "$n-border-strong",
-                  "strokeWidth": 1,
-                  "strokeDash": [
-                    4,
-                    4
-                  ],
-                  "layout": "vertical",
-                  "gap": 4,
-                  "padding": 10,
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "vvAmJ",
-                      "name": "T",
-                      "fill": "$n-text-3",
-                      "content": "NO PROJECTS IN THIS CATEGORY",
-                      "fontFamily": "$n-mono",
-                      "fontSize": 7,
-                      "fontWeight": "normal",
-                      "letterSpacing": 0.3
-                    },
-                    {
-                      "type": "text",
-                      "id": "mrIEs",
-                      "name": "D",
-                      "fill": "$n-text-3",
-                      "content": "Show all projects to return to the full catalog.",
-                      "fontFamily": "$n-body",
-                      "fontSize": 9,
-                      "fontWeight": "normal"
                     }
                   ]
                 }
@@ -50430,7 +48812,7 @@
                           "fill": "$n-text-2",
                           "textGrowth": "fixed-width",
                           "width": "fill_container",
-                          "content": "Internal / private",
+                          "content": "Internal",
                           "lineHeight": 1.45,
                           "fontFamily": "$n-body",
                           "fontSize": 11,
@@ -52112,6 +50494,63 @@
                         },
                         {
                           "type": "frame",
+                          "id": "z9QTx",
+                          "name": "Section",
+                          "width": "fill_container",
+                          "stroke": "$n-border",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": [
+                            12,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MLb5t",
+                              "name": "N",
+                              "fill": "$n-accent-text",
+                              "content": "07 / INTERFACES",
+                              "fontFamily": "$n-mono",
+                              "fontSize": 7,
+                              "fontWeight": "normal",
+                              "letterSpacing": 0.4
+                            },
+                            {
+                              "type": "text",
+                              "id": "zqzlw",
+                              "name": "T",
+                              "fill": "$n-text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Interfaces that support the workflow.",
+                              "fontFamily": "$n-display",
+                              "fontSize": 26,
+                              "fontWeight": "500",
+                              "letterSpacing": -0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "Z916v",
+                              "name": "P",
+                              "fill": "$n-text-3",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "$n-body",
+                              "fontSize": 9.5,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "KAGWc",
                           "name": "Section",
                           "width": "fill_container",
@@ -52133,7 +50572,7 @@
                               "id": "BoApi",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "09 / CHALLENGES & LESSONS",
+                              "content": "08 / CHALLENGES & LESSONS",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52306,7 +50745,7 @@
                               "id": "iApb9",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "10 / STATUS",
+                              "content": "09 / STATUS",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52363,7 +50802,7 @@
                               "id": "ZVa2Q",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "11 / RELATED",
+                              "content": "10 / RELATED",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52376,7 +50815,7 @@
                               "fill": "$n-text",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Other explorations.",
+                              "content": "Project catalog.",
                               "fontFamily": "$n-display",
                               "fontSize": 26,
                               "fontWeight": "500",
@@ -52402,7 +50841,7 @@
                                   "id": "CLArl",
                                   "name": "T",
                                   "fill": "$n-text",
-                                  "content": "ESP32 sensor node",
+                                  "content": "Project catalog",
                                   "fontFamily": "$n-body",
                                   "fontSize": 10,
                                   "fontWeight": "normal"
@@ -52412,45 +50851,7 @@
                                   "id": "a4xju",
                                   "name": "S",
                                   "fill": "$n-text-3",
-                                  "content": "LAB / EXPLORING",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 6.5,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "r3wdUt",
-                              "name": "Related",
-                              "width": "fill_container",
-                              "stroke": "$n-border",
-                              "strokeWidth": {
-                                "bottom": 1
-                              },
-                              "padding": [
-                                6,
-                                0
-                              ],
-                              "justifyContent": "space_between",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "kVVZC",
-                                  "name": "T",
-                                  "fill": "$n-text",
-                                  "content": "Interface experiments",
-                                  "fontFamily": "$n-body",
-                                  "fontSize": 10,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "nudJJ",
-                                  "name": "S",
-                                  "fill": "$n-text-3",
-                                  "content": "LAB / EXPLORING",
+                                  "content": "ALL PROJECTS",
                                   "fontFamily": "$n-mono",
                                   "fontSize": 6.5,
                                   "fontWeight": "normal",
@@ -53139,7 +51540,7 @@
                           "fill": "$n-text-2",
                           "textGrowth": "fixed-width",
                           "width": "fill_container",
-                          "content": "Internal / private",
+                          "content": "Internal",
                           "lineHeight": 1.45,
                           "fontFamily": "$n-body",
                           "fontSize": 11,
@@ -54579,6 +52980,58 @@
                                   "fontFamily": "$n-mono",
                                   "fontSize": 6.5,
                                   "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Kb79w",
+                                  "x": 560,
+                                  "y": 170,
+                                  "name": "Node",
+                                  "width": 150,
+                                  "height": 56,
+                                  "fill": "#151515",
+                                  "cornerRadius": 2,
+                                  "stroke": "#3D3D3D",
+                                  "strokeWidth": 1,
+                                  "layout": "vertical",
+                                  "gap": 3,
+                                  "padding": [
+                                    10,
+                                    12
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "xmWrV",
+                                      "name": "T",
+                                      "fill": "#FF936B",
+                                      "content": "SAP",
+                                      "fontFamily": "JetBrains Mono",
+                                      "fontSize": 7,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": 0.3
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ayuGX",
+                                      "name": "S",
+                                      "fill": "#A3A3A3",
+                                      "content": "Business One",
+                                      "fontFamily": "Geist",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "GYdaR",
+                                  "x": 490,
+                                  "y": 198,
+                                  "name": "Line",
+                                  "fill": "#3D3D3D",
+                                  "width": 70,
+                                  "height": 1
                                 }
                               ]
                             }
@@ -54770,6 +53223,63 @@
                         },
                         {
                           "type": "frame",
+                          "id": "S50gDu",
+                          "name": "Section",
+                          "width": "fill_container",
+                          "stroke": "$n-border",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": [
+                            12,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FgNH2",
+                              "name": "N",
+                              "fill": "$n-accent-text",
+                              "content": "07 / INTERFACES",
+                              "fontFamily": "$n-mono",
+                              "fontSize": 7,
+                              "fontWeight": "normal",
+                              "letterSpacing": 0.4
+                            },
+                            {
+                              "type": "text",
+                              "id": "USX2z",
+                              "name": "T",
+                              "fill": "$n-text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Interfaces that support the workflow.",
+                              "fontFamily": "$n-display",
+                              "fontSize": 26,
+                              "fontWeight": "500",
+                              "letterSpacing": -0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "R8aLXy",
+                              "name": "P",
+                              "fill": "$n-text-3",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "$n-body",
+                              "fontSize": 9.5,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "EnvJs",
                           "name": "Section",
                           "width": "fill_container",
@@ -54791,7 +53301,7 @@
                               "id": "VxynU",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "09 / CHALLENGES & LESSONS",
+                              "content": "08 / CHALLENGES & LESSONS",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -54964,7 +53474,7 @@
                               "id": "m6lRG",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "10 / STATUS",
+                              "content": "09 / STATUS",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -55021,7 +53531,7 @@
                               "id": "CLxTa",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "11 / RELATED",
+                              "content": "10 / RELATED",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -55034,7 +53544,7 @@
                               "fill": "$n-text",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Other explorations.",
+                              "content": "Project catalog.",
                               "fontFamily": "$n-display",
                               "fontSize": 26,
                               "fontWeight": "500",
@@ -55060,7 +53570,7 @@
                                   "id": "SnsWX",
                                   "name": "T",
                                   "fill": "$n-text",
-                                  "content": "ESP32 sensor node",
+                                  "content": "Project catalog",
                                   "fontFamily": "$n-body",
                                   "fontSize": 10,
                                   "fontWeight": "normal"
@@ -55070,45 +53580,7 @@
                                   "id": "a7fmit",
                                   "name": "S",
                                   "fill": "$n-text-3",
-                                  "content": "LAB / EXPLORING",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 6.5,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "n9OSf",
-                              "name": "Related",
-                              "width": "fill_container",
-                              "stroke": "$n-border",
-                              "strokeWidth": {
-                                "bottom": 1
-                              },
-                              "padding": [
-                                6,
-                                0
-                              ],
-                              "justifyContent": "space_between",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "ldODH",
-                                  "name": "T",
-                                  "fill": "$n-text",
-                                  "content": "Interface experiments",
-                                  "fontFamily": "$n-body",
-                                  "fontSize": 10,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "kIeUM",
-                                  "name": "S",
-                                  "fill": "$n-text-3",
-                                  "content": "LAB / EXPLORING",
+                                  "content": "ALL PROJECTS",
                                   "fontFamily": "$n-mono",
                                   "fontSize": 6.5,
                                   "fontWeight": "normal",
@@ -55637,7 +54109,7 @@
                           "fill": "$n-text-2",
                           "textGrowth": "fixed-width",
                           "width": "fill_container",
-                          "content": "Internal / private",
+                          "content": "Internal",
                           "lineHeight": 1.45,
                           "fontFamily": "$n-body",
                           "fontSize": 9,
@@ -57252,6 +55724,63 @@
                         },
                         {
                           "type": "frame",
+                          "id": "RUSYy",
+                          "name": "Section",
+                          "width": "fill_container",
+                          "stroke": "$n-border",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": [
+                            12,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fYdMT",
+                              "name": "N",
+                              "fill": "$n-accent-text",
+                              "content": "07 / INTERFACES",
+                              "fontFamily": "$n-mono",
+                              "fontSize": 7,
+                              "fontWeight": "normal",
+                              "letterSpacing": 0.4
+                            },
+                            {
+                              "type": "text",
+                              "id": "sgLlP",
+                              "name": "T",
+                              "fill": "$n-text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Interfaces that support the workflow.",
+                              "fontFamily": "$n-display",
+                              "fontSize": 26,
+                              "fontWeight": "500",
+                              "letterSpacing": -0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "pHm13",
+                              "name": "P",
+                              "fill": "$n-text-3",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "$n-body",
+                              "fontSize": 9.5,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "JvrHB",
                           "name": "Section",
                           "width": "fill_container",
@@ -57273,7 +55802,7 @@
                               "id": "JwuB1",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "09 / CHALLENGES & LESSONS",
+                              "content": "08 / CHALLENGES & LESSONS",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -57447,7 +55976,7 @@
                               "id": "C0pHN",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "10 / STATUS",
+                              "content": "09 / STATUS",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -57504,7 +56033,7 @@
                               "id": "g6H4Zf",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "11 / RELATED",
+                              "content": "10 / RELATED",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -57517,7 +56046,7 @@
                               "fill": "$n-text",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "Other explorations.",
+                              "content": "Project catalog.",
                               "fontFamily": "$n-display",
                               "fontSize": 26,
                               "fontWeight": "500",
@@ -57543,7 +56072,7 @@
                                   "id": "nUoJL",
                                   "name": "T",
                                   "fill": "$n-text",
-                                  "content": "ESP32 sensor node",
+                                  "content": "Project catalog",
                                   "fontFamily": "$n-body",
                                   "fontSize": 10,
                                   "fontWeight": "normal"
@@ -57553,45 +56082,7 @@
                                   "id": "u94bmy",
                                   "name": "S",
                                   "fill": "$n-text-3",
-                                  "content": "LAB / EXPLORING",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 6.5,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "lvv8g",
-                              "name": "Related",
-                              "width": "fill_container",
-                              "stroke": "$n-border",
-                              "strokeWidth": {
-                                "bottom": 1
-                              },
-                              "padding": [
-                                6,
-                                0
-                              ],
-                              "justifyContent": "space_between",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "LvTbZ",
-                                  "name": "T",
-                                  "fill": "$n-text",
-                                  "content": "Interface experiments",
-                                  "fontFamily": "$n-body",
-                                  "fontSize": 10,
-                                  "fontWeight": "normal"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "FWzjw",
-                                  "name": "S",
-                                  "fill": "$n-text-3",
-                                  "content": "LAB / EXPLORING",
+                                  "content": "ALL PROJECTS",
                                   "fontFamily": "$n-mono",
                                   "fontSize": 6.5,
                                   "fontWeight": "normal",

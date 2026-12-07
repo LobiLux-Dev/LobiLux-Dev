@@ -2,6 +2,7 @@
 
 **Status:** Implemented. Awaiting owner content and visual review.
 **Date:** 2026-12-06
+**Superseded in part by Phase 03.2.1:** the public project inventory and DISAGS case-study publication status changed. See `PHASE_03.2.1_REPORT.md`.
 **Repository:** `LobiLux-Dev/LobiLux-Dev`
 **Branch:** `main` (no push, no deployment)
 

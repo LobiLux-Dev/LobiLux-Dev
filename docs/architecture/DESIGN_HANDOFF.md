@@ -639,10 +639,8 @@ Order: Nav → Hero → Projects → Tech Stack → Experience → Services → 
 
 ### 7.3 Projects
 
-- DISAGS ERP — professional/private — enterprise platform for a pharmaceutical distributor.
-- ESP32 sensor node — personal/lab/exploring — low-power environmental node, firmware/telemetry.
-- Interface experiments — personal/lab/exploring — dashboards/developer utilities.
-- LobiLux Portfolio — personal/design/in progress — design system, editorial layout, interactive terminal.
+- DISAGS ERP — professional/internal — enterprise platform for a pharmaceutical distributor. **Only public project; employer-authorized case study published.**
+- ESP32 sensor node and Interface experiments — removed as demonstration records.
 
 ### 7.4 Services
 

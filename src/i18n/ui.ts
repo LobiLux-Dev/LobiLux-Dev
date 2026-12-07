@@ -10,7 +10,7 @@ const en = {
     'José Luis Sánchez Vázquez (LobiLux): software developer, systems thinker and Computer Systems Engineering student in Aguascalientes, Mexico.',
   'meta.projects.title': 'Projects — LobiLux',
   'meta.projects.description':
-    'Professional systems, personal experiments and interface studies by José Luis Sánchez Vázquez (LobiLux).',
+    'Professional systems and engineering case studies by José Luis Sánchez Vázquez (LobiLux).',
   'meta.experience.title': 'Experience — LobiLux',
   'meta.experience.description':
     'Professional experience, academic background and the technology behind the work of José Luis Sánchez Vázquez.',
@@ -52,7 +52,7 @@ const en = {
   'projects.comment': '// projects',
   'projects.title': 'From ideas to running systems.',
   'projects.all': 'All projects',
-  'projects.note': 'Four selected projects. Private work is labelled.',
+  'projects.note': 'Selected professional work. Private source is labelled.',
   'projects.privateSource': 'Private source',
   'projects.caseStudy': 'Case study',
   'projects.labEntry': 'Lab entry',
@@ -61,7 +61,7 @@ const en = {
   'projects.comingLater': 'Coming later',
   'projects.page.title': 'Built, explored, documented.',
   'projects.page.lede':
-    'Professional systems, personal experiments and interface studies. Private work is labelled; no fictional links or metrics.',
+    'Professional systems and engineering case studies. Private work is labelled; no fictional links or metrics.',
   'projects.filterLabel': 'Filter / Category',
   'projects.emptyTitle': 'No projects in this category',
   'projects.emptyBody': 'Show all projects to return to the full catalog.',
@@ -117,6 +117,7 @@ const en = {
   'services.step.iterate.description': 'Improve what the real world teaches us.',
 
   'caseStudy.contents': 'Contents',
+  'caseStudy.interfaceShowcase': 'Interface showcase',
   'caseStudy.role': 'Role',
   'caseStudy.status': 'Status',
   'caseStudy.stack': 'Stack',
@@ -201,7 +202,7 @@ const es: Record<UIKey, string> = {
     'José Luis Sánchez Vázquez (LobiLux): desarrollador de software, estudiante de Ingeniería en Sistemas Computacionales en Aguascalientes, México.',
   'meta.projects.title': 'Proyectos — LobiLux',
   'meta.projects.description':
-    'Sistemas profesionales, experimentos personales y estudios de interfaz de José Luis Sánchez Vázquez (LobiLux).',
+    'Sistemas profesionales y casos de estudio de ingeniería de José Luis Sánchez Vázquez (LobiLux).',
   'meta.experience.title': 'Experiencia — LobiLux',
   'meta.experience.description':
     'Experiencia profesional, formación académica y la tecnología detrás del trabajo de José Luis Sánchez Vázquez.',
@@ -243,7 +244,7 @@ const es: Record<UIKey, string> = {
   'projects.comment': '// proyectos',
   'projects.title': 'De las ideas a sistemas en marcha.',
   'projects.all': 'Todos los proyectos',
-  'projects.note': 'Cuatro proyectos seleccionados. El trabajo privado está etiquetado.',
+  'projects.note': 'Trabajo profesional seleccionado. El código privado está etiquetado.',
   'projects.privateSource': 'Código privado',
   'projects.caseStudy': 'Caso de estudio',
   'projects.labEntry': 'Entrada de laboratorio',
@@ -252,7 +253,7 @@ const es: Record<UIKey, string> = {
   'projects.comingLater': 'Más adelante',
   'projects.page.title': 'Construido, explorado, documentado.',
   'projects.page.lede':
-    'Sistemas profesionales, experimentos personales y estudios de interfaz. El trabajo privado está etiquetado; sin enlaces ni métricas inventadas.',
+    'Sistemas profesionales y casos de estudio de ingeniería. El trabajo privado está etiquetado; sin enlaces ni métricas inventadas.',
   'projects.filterLabel': 'Filtrar / Categoría',
   'projects.emptyTitle': 'No hay proyectos en esta categoría',
   'projects.emptyBody': 'Muestra todos los proyectos para volver al catálogo completo.',
@@ -308,6 +309,7 @@ const es: Record<UIKey, string> = {
   'services.step.iterate.description': 'Mejorar lo que el mundo real nos enseña.',
 
   'caseStudy.contents': 'Contenido',
+  'caseStudy.interfaceShowcase': 'Interfaces del sistema',
   'caseStudy.role': 'Rol',
   'caseStudy.status': 'Estado',
   'caseStudy.stack': 'Stack',

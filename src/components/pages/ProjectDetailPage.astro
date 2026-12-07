@@ -6,6 +6,7 @@ import { experiences } from '../../data/experience';
 import { technologies } from '../../data/technologies';
 import { localizedPath } from '../../i18n/routes';
 import { t } from '../../i18n/ui';
+import { getApprovedProjectMedia } from '../../lib/projects';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../ui/Icon.astro';
 
@@ -24,6 +25,7 @@ const stack = project.technologyIds
   .map((id) => technologies.find((technology) => technology.id === id)?.name ?? id)
   .join(' · ');
 const sections = headings.filter((heading) => heading.depth === 2);
+const media = getApprovedProjectMedia(project);
 ---
 
 <BaseLayout
@@ -86,6 +88,30 @@ const sections = headings.filter((heading) => heading.depth === 2);
           <Content />
         </div>
       </div>
+
+      {media.length > 0 && (
+        <section class="case-study-media" aria-labelledby="case-study-media-title">
+          <h2 class="case-study-media__title" id="case-study-media-title">
+            {t(locale, 'caseStudy.interfaceShowcase')}
+          </h2>
+          <div class="case-study-media__grid">
+            {media.map((item) => (
+              <figure
+                class:list={[
+                  'case-study-media__item',
+                  item.viewport === 'mobile' && 'case-study-media__item--mobile',
+                ]}
+              >
+                <img src={item.src} alt={item.alt[locale]} loading="lazy" decoding="async" />
+                <figcaption>
+                  {item.caption?.[locale] ?? item.alt[locale]}
+                  {item.feature && <span class="case-study-media__feature">{item.feature}</span>}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
 
       <div class="case-study-footer">
         <a class="case-study-back" href={localizedPath(locale, '/projects')}>

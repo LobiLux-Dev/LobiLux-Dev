@@ -1,17 +1,18 @@
 # Routes and Localization — LobiLux Portfolio
 
-**Status:** Phase 03.2 core content routes implemented. Writing, Uses, Lab and 404 remain Phase 03.3.
-**Date:** 2026-12-06
+**Status:** Phase 03.2 core content routes implemented. Phase 03.2.1 publishes the DISAGS case study and curates the public project catalog. Writing, Uses, Lab and 404 remain Phase 03.3.
+**Date:** 2026-12-07
 
 ## Phase 03.2 amendments
 
 - Implemented `/about`, `/projects`, `/projects/[slug]`, `/experience`, `/services` and `/es/...` equivalents.
-- Project detail routes are generated only from published MDX entries. No case study is currently published; DISAGS remains draft.
+- Project detail routes are generated only from published MDX entries. The employer-authorized DISAGS case study is published; it is the only public project.
 - Primary navigation uses real routes. Contact remains a localized homepage anchor.
 - Project catalog filtering uses a validated `category` query parameter and works without JavaScript.
 - Language switching preserves the current route, project slug, query and hash.
 - Writing, Uses and Lab remain unlinked and unimplemented.
 - The sitemap includes only generated routes; unpublished case studies are excluded.
+- Phase 03.2.1: DISAGS is the only public project; `/projects/disags-erp` and `/es/projects/disags-erp` are published. The projects catalog hides filters when only one category is meaningful.
 - Production canonical host confirmed: `https://lobilux.dev`. `www.lobilux.dev` redirects to the apex; HTTPS is mandatory.
 
 ## Phase 03.1 amendments
@@ -126,12 +127,9 @@ The design QA counts "14 routes." The authoritative public set above is 13 HTML 
 
 ### 3.1 Projects
 
-| Slug                    | English title         | Spanish title            | Published                                |
-| ----------------------- | --------------------- | ------------------------ | ---------------------------------------- |
-| `disags-erp`            | DISAGS ERP            | DISAGS ERP               | Yes, subject to confidentiality approval |
-| `esp32-sensor-node`     | ESP32 sensor node     | Nodo sensor ESP32        | Yes, status exploring                    |
-| `interface-experiments` | Interface experiments | Experimentos de interfaz | Yes, status exploring                    |
-| `lobilux-portfolio`     | LobiLux Portfolio     | Portafolio LobiLux       | Yes, status in progress                  |
+| Slug         | English title | Spanish title | Published                                      |
+| ------------ | ------------- | ------------- | ---------------------------------------------- |
+| `disags-erp` | DISAGS ERP    | DISAGS ERP    | Yes — published employer-authorized case study |
 
 ### 3.2 Writing
 

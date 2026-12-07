@@ -3,7 +3,11 @@ import { getCollection } from 'astro:content';
 import type { Locale } from '../../data/types';
 import { projects, projectCategories } from '../../data/projects';
 import { t } from '../../i18n/ui';
-import { caseStudySlug, selectPublishedCaseStudies } from '../../lib/projects';
+import {
+  caseStudySlug,
+  selectPublishedCaseStudies,
+  shouldShowProjectFilters,
+} from '../../lib/projects';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProjectCard from '../astro/ProjectCard.astro';
 import PageHeader from './PageHeader.astro';
@@ -21,6 +25,8 @@ const publishedCaseStudies = selectPublishedCaseStudies(entries, locale).map((en
 const visibleProjects = projects
   .filter((project) => project.visibility === 'public')
   .sort((a, b) => a.order - b.order);
+const showFilters = shouldShowProjectFilters(visibleProjects);
+const singleProject = visibleProjects.length === 1;
 ---
 
 <BaseLayout
@@ -39,30 +45,37 @@ const visibleProjects = projects
         id="projects-page-title"
       />
 
-      <div class="project-filters" role="group" aria-label={t(locale, 'projects.filterLabel')}>
-        <span class="project-filters__label">{t(locale, 'projects.filterLabel')}</span>
-        <div class="project-filters__controls">
-          {projectCategories.map((category) => (
-            <button
-              class="project-filter"
-              type="button"
-              data-project-filter={category.id}
-              aria-pressed={category.id === 'all' ? 'true' : 'false'}
-            >
-              {category.label[locale]}
-            </button>
-          ))}
-        </div>
-      </div>
-      <noscript>
-        <style>
-          .project-filters {
-            display: none;
-          }
-        </style>
-      </noscript>
+      {showFilters && (
+        <>
+          <div class="project-filters" role="group" aria-label={t(locale, 'projects.filterLabel')}>
+            <span class="project-filters__label">{t(locale, 'projects.filterLabel')}</span>
+            <div class="project-filters__controls">
+              {projectCategories.map((category) => (
+                <button
+                  class="project-filter"
+                  type="button"
+                  data-project-filter={category.id}
+                  aria-pressed={category.id === 'all' ? 'true' : 'false'}
+                >
+                  {category.label[locale]}
+                </button>
+              ))}
+            </div>
+          </div>
+          <noscript>
+            <style>
+              .project-filters {
+                display: none;
+              }
+            </style>
+          </noscript>
+        </>
+      )}
 
-      <div class="project-catalog-grid" data-project-grid>
+      <div
+        class:list={['project-catalog-grid', singleProject && 'project-grid--single']}
+        data-project-grid
+      >
         {visibleProjects.map((project) => (
           <ProjectCard
             project={project}

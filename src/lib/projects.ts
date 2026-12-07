@@ -1,4 +1,4 @@
-import type { Locale, ProjectAction, ProjectMeta } from '../data/types';
+import type { Locale, ProjectAction, ProjectMedia, ProjectMeta } from '../data/types';
 import { projectCategories, type ProjectFilter } from '../data/projects';
 
 const filterIds = new Set<string>(projectCategories.map((category) => category.id));
@@ -68,6 +68,17 @@ export function getProjectActions(
 
 export function projectHref(locale: Locale, slug: string): string {
   return locale === 'en' ? `/projects/${slug}` : `/es/projects/${slug}`;
+}
+
+export function shouldShowProjectFilters(projects: readonly ProjectMeta[]): boolean {
+  const categories = new Set(projects.map((project) => project.category));
+  return projects.length > 1 && categories.size > 1;
+}
+
+export function getApprovedProjectMedia(project: ProjectMeta): ProjectMedia[] {
+  return [...(project.caseStudyMedia ?? [])]
+    .filter((media) => media.approved)
+    .sort((a, b) => a.order - b.order);
 }
 
 export interface CaseStudyEntryLike {

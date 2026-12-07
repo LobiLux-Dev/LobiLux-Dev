@@ -20,6 +20,15 @@ describe('canonical content', () => {
     expect(new Set(aboutCuriosity.map((item) => item.id)).size).toBe(aboutCuriosity.length);
   });
 
+  it('publishes exactly one project and removes demo records', () => {
+    expect(projects).toHaveLength(1);
+    expect(projects[0]?.id).toBe('disags-erp');
+    expect(projects[0]?.visibility).toBe('public');
+    expect(projects.map((project) => project.id)).not.toContain('esp32-sensor-node');
+    expect(projects.map((project) => project.id)).not.toContain('interface-experiments');
+    expect(projects.map((project) => project.id)).not.toContain('lobilux-portfolio');
+  });
+
   it('resolves every project technology reference', () => {
     const ids = new Set(technologies.map((technology) => technology.id));
     for (const project of projects) {

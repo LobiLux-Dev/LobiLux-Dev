@@ -119,6 +119,17 @@ export const serviceSchema = z.object({
   visible: z.boolean(),
 });
 
+const projectMediaSchema = z.object({
+  id: z.string().min(1),
+  src: z.string().min(1),
+  alt: localizedStringSchema,
+  caption: localizedStringSchema.optional(),
+  order: z.number().int().positive(),
+  viewport: z.enum(['desktop', 'mobile']).optional(),
+  feature: z.string().min(1).optional(),
+  approved: z.boolean(),
+});
+
 const projectActionSchema = z.object({
   type: z.enum(['case-study', 'website', 'github', 'private-source', 'lab-entry']),
   href: z.string().min(1).optional(),
@@ -148,6 +159,7 @@ export const projectSchema = z.object({
   actions: z.array(projectActionSchema),
   experienceId: z.string().min(1).optional(),
   confidentialityNote: localizedStringSchema.optional(),
+  caseStudyMedia: z.array(projectMediaSchema).optional(),
 });
 
 export const resumeConfigSchema = z.object({

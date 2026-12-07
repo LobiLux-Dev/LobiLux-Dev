@@ -6,7 +6,7 @@ export const resumeConfig: ResumeConfig = {
   includeTechnologies: true,
   includeEmail: false,
   includePhone: false,
-  maxProjects: 2,
+  maxProjects: 1,
   sectionOrder: ['summary', 'experience', 'education', 'skills', 'projects'],
   fileName: 'Jose-Luis-Sanchez-Vazquez-Resume',
 };

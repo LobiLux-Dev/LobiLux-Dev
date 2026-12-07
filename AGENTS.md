@@ -60,7 +60,7 @@ The owner is **José Luis Sánchez Vázquez** (LobiLux). The visual identity is 
 - English default at `/`; Spanish at `/es/` with identical route slugs.
 - All human-readable structured content localized. No machine translation.
 - No invented jobs, dates, metrics, clients, repositories, testimonials, results, or contact details.
-- DISAGS work is confidential. Publish only the owner-approved high-level case study. Never expose credentials, internal screenshots, infrastructure details, proprietary source, customer data, or internal URLs.
+- DISAGS work is confidential. The owner has employer authorization to publish a high-level case study and sanitized screenshots of the internal ERP. Never expose credentials, customer data, pricing logic, proprietary source, internal endpoints, infrastructure details, or unsanitized screenshots.
 - No secrets in the repository. No production secrets in GitHub Actions logs. Use placeholders in examples.
 - The contact endpoint never persists messages. No message bodies or email addresses in production logs.
 - The terminal is an allowlisted front-end interpreter. It is never required to access essential information.
@@ -142,7 +142,7 @@ Pin versions exactly in `package.json`. Use `bun install --frozen-lockfile` in C
 - If a fact is unknown, omit it. Do not use `Lorem ipsum`, fake metrics, fake repository links, or fake testimonials.
 - Draft writing is not published. `draft: true` content is excluded from production builds.
 - The Lab may contain `idea` and `exploring` states, but no results or performance claims until measured.
-- The DISAGS case study is high-level and must be approved by the owner and, where required, the employer.
+- The DISAGS case study is high-level and employer-authorized. Screenshots require explicit approval, sanitization and a final confidentiality review.
 - Public contact details are limited to what the owner explicitly approves. The contact form is the default channel.
 - Spanish copy is written and reviewed, never auto-translated at runtime.
 
@@ -220,7 +220,7 @@ Pin versions exactly in `package.json`. Use `bun install --frozen-lockfile` in C
 
 - Never overwrite the owner's profile README without approval.
 - Never commit secrets or personal contact details not approved for publication.
-- Never expose DISAGS confidential information.
+- Never expose DISAGS confidential information or unsanitized screenshots.
 - Never add a database, auth, CMS, monorepo, or backend framework.
 - Never use `eval`, `Function`, arbitrary shell, or user-controlled dynamic imports.
 - Never publish draft content as if it were finished.

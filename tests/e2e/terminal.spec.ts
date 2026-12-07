@@ -138,7 +138,9 @@ test.describe('terminal island', () => {
     await input.fill('projects');
     await input.press('Enter');
     await expect(output).toContainText('DISAGS ERP');
-    await expect(output).toContainText('ESP32 sensor node');
+    await expect(output).not.toContainText('ESP32 sensor node');
+    await expect(output).not.toContainText('Interface experiments');
+    await expect(output).not.toContainText('LobiLux Portfolio');
 
     await input.fill('deploy');
     await input.press('Enter');

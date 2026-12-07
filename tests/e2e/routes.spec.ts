@@ -18,6 +18,13 @@ const routes = [
     nav: { en: 'Projects', es: 'Proyectos' },
   },
   {
+    id: 'case-study',
+    en: '/projects/disags-erp',
+    es: '/es/projects/disags-erp',
+    heading: { en: 'DISAGS ERP', es: 'DISAGS ERP' },
+    nav: { en: 'Projects', es: 'Proyectos' },
+  },
+  {
     id: 'experience',
     en: '/experience',
     es: '/es/experience',
@@ -102,50 +109,63 @@ test.describe('Phase 03.2 routes', () => {
     await expect(page.locator('#projects .section-link')).toHaveAttribute('href', '/projects');
   });
 
-  test('projects catalog filters with shareable URL state', async ({ page }) => {
+  test('publishes exactly one project and hides filters', async ({ page }) => {
     await page.goto('/projects');
-    await expect(page.locator('[data-project-card]')).toHaveCount(4);
-    await expect(page.locator('[data-project-card]:visible')).toHaveCount(4);
-
-    await page.getByRole('button', { name: 'Professional' }).click();
-    await expect(page.locator('[data-project-card]:visible')).toHaveCount(1);
+    await expect(page.locator('[data-project-card]')).toHaveCount(1);
     await expect(page.getByRole('heading', { name: 'DISAGS ERP' })).toBeVisible();
-    await expect(page).toHaveURL(/category=professional$/);
-    await expect(page.getByRole('button', { name: 'Professional' })).toHaveAttribute(
-      'aria-pressed',
-      'true',
-    );
+    await expect(page.locator('.project-catalog-grid')).toHaveClass(/project-grid--single/);
+    await expect(page.locator('.project-filters')).toHaveCount(0);
 
-    await page.getByRole('button', { name: 'Academic' }).click();
-    await expect(page.locator('[data-project-card]:visible')).toHaveCount(0);
-    await expect(page.getByText('No projects in this category')).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Show all projects' })).toBeVisible();
-    await expect(page).toHaveURL(/category=academic$/);
-
-    await page.getByRole('button', { name: 'Show all projects' }).click();
-    await expect(page.locator('[data-project-card]:visible')).toHaveCount(4);
-    await expect(page.getByText('No projects in this category')).toBeHidden();
+    const body = await page.locator('body').innerText();
+    expect(body).not.toContain('ESP32 sensor node');
+    expect(body).not.toContain('Interface experiments');
+    expect(body).not.toContain('LobiLux Portfolio');
   });
 
-  test('language switching preserves the project filter', async ({ page }) => {
-    await page.goto('/projects?category=personal');
-    await expect(page.locator('[data-project-card]:visible')).toHaveCount(3);
+  test('homepage shows only the published project', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.locator('#projects [data-project-card]')).toHaveCount(1);
+    await expect(
+      page.locator('#projects').getByRole('heading', { name: 'DISAGS ERP' }),
+    ).toBeVisible();
+    const projects = await page.locator('#projects').innerText();
+    expect(projects).not.toContain('ESP32 sensor node');
+    expect(projects).not.toContain('Interface experiments');
+    expect(projects).not.toContain('LobiLux Portfolio');
+  });
+
+  test('language switching preserves the projects route', async ({ page }) => {
+    await page.goto('/projects');
     await page
       .locator('header')
       .getByRole('link', { name: /ES.*Switch to Spanish/i })
       .first()
       .click();
-    await expect(page).toHaveURL(/\/es\/projects\?category=personal$/);
-    await expect(page.getByRole('button', { name: 'Personal' })).toHaveAttribute(
-      'aria-pressed',
-      'true',
-    );
-    await expect(page.locator('[data-project-card]:visible')).toHaveCount(3);
+    await expect(page).toHaveURL(/\/es\/projects$/);
+    await expect(
+      page.getByRole('heading', { name: 'Construido, explorado, documentado.' }),
+    ).toBeVisible();
   });
 
-  test('unpublished case study routes return 404', async ({ page }) => {
-    expect((await page.request.get('/projects/disags-erp')).status()).toBe(404);
-    expect((await page.request.get('/es/projects/disags-erp')).status()).toBe(404);
+  test('published DISAGS case study renders in both locales', async ({ page }) => {
+    for (const [locale, path, heading] of [
+      ['en', '/projects/disags-erp', 'DISAGS ERP'],
+      ['es', '/es/projects/disags-erp', 'DISAGS ERP'],
+    ] as const) {
+      const response = await page.goto(path);
+      expect(response?.status()).toBe(200);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
+      await expect(page.locator('.case-study-contents a')).toHaveCount(10);
+      await expect(page.locator('.architecture-diagram')).toHaveCount(1);
+      await expect(page.locator('.case-study-media')).toHaveCount(0);
+      await expect(page.locator('body')).toContainText(
+        locale === 'en' ? 'SAP Business One' : 'SAP Business One',
+      );
+    }
+
+    expect((await page.request.get('/projects/esp32-sensor-node')).status()).toBe(404);
+    expect((await page.request.get('/projects/interface-experiments')).status()).toBe(404);
+    expect((await page.request.get('/projects/lobilux-portfolio')).status()).toBe(404);
   });
 
   test('experience page keeps professional and education groups independent', async ({ page }) => {
@@ -189,14 +209,23 @@ test.describe('Phase 03.2 routes', () => {
     );
   });
 
-  test('sitemap contains implemented routes only', async ({ page }) => {
+  test('sitemap contains published routes only', async ({ page }) => {
     const response = await page.request.get('/sitemap-0.xml');
     expect(response.ok()).toBeTruthy();
     const xml = await response.text();
-    for (const route of ['/about', '/projects', '/experience', '/services']) {
+    for (const route of [
+      '/about',
+      '/projects',
+      '/projects/disags-erp',
+      '/experience',
+      '/services',
+    ]) {
       expect(xml).toContain(route);
     }
-    expect(xml).not.toContain('/projects/disags-erp');
+    expect(xml).toContain('/es/projects/disags-erp');
+    expect(xml).not.toContain('/projects/esp32-sensor-node');
+    expect(xml).not.toContain('/projects/interface-experiments');
+    expect(xml).not.toContain('/projects/lobilux-portfolio');
     expect(xml).not.toContain('/uses');
     expect(xml).not.toContain('/lab');
   });
@@ -205,11 +234,11 @@ test.describe('Phase 03.2 routes', () => {
 test.describe('projects catalog without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('shows the complete catalog and hides filter controls', async ({ page }) => {
+  test('shows the single project and no filter controls', async ({ page }) => {
     await page.goto('/projects');
-    await expect(page.locator('[data-project-card]')).toHaveCount(4);
-    await expect(page.locator('[data-project-card]:visible')).toHaveCount(4);
-    await expect(page.locator('.project-filters')).toBeHidden();
+    await expect(page.locator('[data-project-card]')).toHaveCount(1);
+    await expect(page.locator('[data-project-card]:visible')).toHaveCount(1);
+    await expect(page.locator('.project-filters')).toHaveCount(0);
   });
 });
 

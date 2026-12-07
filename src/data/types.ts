@@ -153,6 +153,17 @@ export interface ProjectAction {
   available: boolean;
 }
 
+export interface ProjectMedia {
+  id: string;
+  src: string;
+  alt: Localized<string>;
+  caption?: Localized<string>;
+  order: number;
+  viewport?: 'desktop' | 'mobile';
+  feature?: string;
+  approved: boolean;
+}
+
 export interface ProjectMeta {
   id: string;
   category: ProjectCategory;
@@ -175,6 +186,7 @@ export interface ProjectMeta {
   actions: ProjectAction[];
   experienceId?: string;
   confidentialityNote?: Localized<string>;
+  caseStudyMedia?: ProjectMedia[];
 }
 
 export interface ResumeConfig {

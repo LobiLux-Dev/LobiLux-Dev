@@ -18,13 +18,13 @@ The repository is public. The site is static except for one contact endpoint. Th
 
 ## 1. Assets and data classification
 
-| Class            | Examples                                                                                                                             | Handling                                                          |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| **Public**       | Published pages, approved profile, public project descriptions, site code                                                            | May be public; still reviewed for accuracy.                       |
-| **Internal**     | Draft copy, unpublished articles, design explorations, analytics notes                                                               | Repository may contain drafts; never built into production.       |
-| **Confidential** | DISAGS proprietary source, credentials, customer data, internal screenshots, infrastructure details, internal URLs, employer metrics | Never commit, never publish.                                      |
-| **Secret**       | `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, Cloudflare API token, `.dev.vars`, private keys                                            | Never commit; Cloudflare secrets / GitHub encrypted secrets only. |
-| **Personal**     | Email, phone, address, birthday, identity documents, private photos                                                                  | Publish only with explicit owner approval.                        |
+| Class            | Examples                                                                                                                                               | Handling                                                          |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| **Public**       | Published pages, approved profile, public project descriptions, site code                                                                              | May be public; still reviewed for accuracy.                       |
+| **Internal**     | Draft copy, unpublished articles, design explorations, analytics notes                                                                                 | Repository may contain drafts; never built into production.       |
+| **Confidential** | DISAGS proprietary source, credentials, customer data, pricing logic, unsanitized screenshots, infrastructure details, internal URLs, employer metrics | Never commit, never publish.                                      |
+| **Secret**       | `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, Cloudflare API token, `.dev.vars`, private keys                                                              | Never commit; Cloudflare secrets / GitHub encrypted secrets only. |
+| **Personal**     | Email, phone, address, birthday, identity documents, private photos                                                                                    | Publish only with explicit owner approval.                        |
 
 Default rule: if classification is unclear, treat it as confidential and ask the owner.
 
@@ -186,22 +186,34 @@ Do not reveal whether an email address exists, whether Turnstile specifically fa
 
 ### 5.1 DISAGS
 
-Publicly allowed (subject to owner/employer approval):
+Employer authorization permits a high-level public case study and sanitized ERP screenshots. Publicly allowed:
 
 - Company name and role.
 - Dates and location.
 - High-level responsibilities and technologies.
 - High-level architecture diagram.
 - The fact that the ERP is internal/private.
+- Explicitly approved, sanitized screenshots from a real demonstration environment.
 
 Never publish:
 
 - Credentials, tokens, connection strings, hostnames, IPs, internal URLs.
 - Customer, supplier, pricing, quotation, or employee data.
+- Proprietary quotation formulas, pricing precedence, or business rules.
 - Proprietary source code or database schemas.
-- Internal screenshots, dashboards, or reconstructed interfaces.
+- Unsanitized internal screenshots, dashboards, or reconstructed interfaces.
 - Security controls, deployment topology, or vulnerability details.
 - Performance metrics or business results unless explicitly approved.
+
+Screenshot rules:
+
+- Only sanitized, explicitly approved images may enter the public repository.
+- Remove sensitive pixels permanently from the exported image; do not rely on CSS overlays or browser-side cropping.
+- Inspect URLs, tabs, tables, tooltips, notifications, user menus, barcodes, identifiers, customer names and prices.
+- Remove unnecessary embedded metadata.
+- Never commit unsanitized originals.
+- Do not store confidential screenshots in `DESIGN.pen`.
+- If safety cannot be verified, exclude the image and request owner review.
 
 The design uses a typographic cover for DISAGS. Do not add a company website screenshot unless the owner provides and approves it.
 

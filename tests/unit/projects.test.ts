@@ -3,11 +3,13 @@ import type { ProjectCategory, ProjectMeta } from '../../src/data/types';
 import {
   caseStudySlug,
   filterProjects,
+  getApprovedProjectMedia,
   getProjectActions,
   isProjectFilter,
   normalizeProjectFilter,
   projectHref,
   selectPublishedCaseStudies,
+  shouldShowProjectFilters,
 } from '../../src/lib/projects';
 
 function project(
@@ -66,6 +68,26 @@ describe('project catalog helpers', () => {
     expect(filterProjects(fixtures, 'academic')).toEqual([]);
   });
 
+  it('shows filters only when multiple categories are meaningful', () => {
+    expect(shouldShowProjectFilters([project('one', 'professional', 1)])).toBe(false);
+    expect(
+      shouldShowProjectFilters([
+        project('one', 'professional', 1),
+        project('two', 'professional', 2),
+      ]),
+    ).toBe(false);
+    expect(
+      shouldShowProjectFilters([project('one', 'professional', 1), project('two', 'personal', 2)]),
+    ).toBe(true);
+    expect(
+      shouldShowProjectFilters(
+        Array.from({ length: 20 }, (_, index) =>
+          project(`project-${index}`, index % 2 === 0 ? 'professional' : 'personal', index + 1),
+        ),
+      ),
+    ).toBe(true);
+  });
+
   it('keeps private-source labels and omits unavailable lab entries', () => {
     const fixtures = [
       project('disags', 'professional', 1, [
@@ -117,6 +139,38 @@ describe('project catalog helpers', () => {
     const actions = getProjectActions(fixtures[0]!, 'en');
     expect(actions[0]?.external).toBe(true);
     expect(projectHref('es', 'portfolio')).toBe('/es/projects/portfolio');
+  });
+
+  it('returns only approved media in display order', () => {
+    const fixture = project('disags', 'professional', 1);
+    fixture.caseStudyMedia = [
+      {
+        id: 'approved-second',
+        src: '/images/disags/second.png',
+        alt: { en: 'Second', es: 'Segunda' },
+        order: 2,
+        approved: true,
+      },
+      {
+        id: 'unapproved',
+        src: '/images/disags/unapproved.png',
+        alt: { en: 'Unapproved', es: 'No aprobada' },
+        order: 1,
+        approved: false,
+      },
+      {
+        id: 'approved-first',
+        src: '/images/disags/first.png',
+        alt: { en: 'First', es: 'Primera' },
+        order: 1,
+        approved: true,
+      },
+    ];
+
+    expect(getApprovedProjectMedia(fixture).map((media) => media.id)).toEqual([
+      'approved-first',
+      'approved-second',
+    ]);
   });
 
   it('selects only published case studies for the active locale', () => {

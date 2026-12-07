@@ -6,7 +6,7 @@ export const projects: ProjectMeta[] = [
     category: 'professional',
     categoryLabel: { en: 'Professional', es: 'Profesional' },
     status: 'in-progress',
-    statusLabel: { en: 'Private', es: 'Privado' },
+    statusLabel: { en: 'Internal', es: 'Interno' },
     visibility: 'public',
     featured: true,
     order: 1,
@@ -33,7 +33,7 @@ export const projects: ProjectMeta[] = [
       {
         type: 'case-study',
         label: { en: 'Case study', es: 'Caso de estudio' },
-        available: false,
+        available: true,
       },
       {
         type: 'private-source',
@@ -43,88 +43,9 @@ export const projects: ProjectMeta[] = [
     ],
     experienceId: 'disags-intern',
     confidentialityNote: {
-      en: 'Internal / private. No source, screenshots or infrastructure details.',
-      es: 'Interno / privado. Sin código, capturas ni detalles de infraestructura.',
+      en: 'Internal / private. Source, credentials and sensitive business logic are not public.',
+      es: 'Interno / privado. El código, las credenciales y la lógica de negocio sensible no son públicos.',
     },
-  },
-  {
-    id: 'esp32-sensor-node',
-    category: 'personal',
-    categoryLabel: { en: 'Personal / Lab', es: 'Personal / Lab' },
-    status: 'exploring',
-    statusLabel: { en: 'Exploring', es: 'Explorando' },
-    visibility: 'public',
-    featured: true,
-    order: 2,
-    title: { en: 'ESP32 sensor node', es: 'Nodo sensor ESP32' },
-    summary: {
-      en: 'A low-power environmental node exploring firmware and telemetry.',
-      es: 'Un nodo ambiental de bajo consumo que explora firmware y telemetría.',
-    },
-    stackNote: { en: 'C/C++ · telemetry', es: 'C/C++ · telemetría' },
-    cover: {
-      type: 'typographic',
-      word: 'ESP32',
-      note: { en: 'Embedded systems', es: 'Sistemas embebidos' },
-    },
-    technologyIds: ['esp32'],
-    actions: [
-      {
-        type: 'lab-entry',
-        label: { en: 'Lab entry', es: 'Entrada de laboratorio' },
-        available: false,
-      },
-    ],
-  },
-  {
-    id: 'interface-experiments',
-    category: 'personal',
-    categoryLabel: { en: 'Personal / Lab', es: 'Personal / Lab' },
-    status: 'exploring',
-    statusLabel: { en: 'Exploring', es: 'Explorando' },
-    visibility: 'public',
-    featured: true,
-    order: 3,
-    title: { en: 'Interface experiments', es: 'Experimentos de interfaz' },
-    summary: {
-      en: 'Small tools and interaction prototypes for dashboards and developer utilities.',
-      es: 'Herramientas pequeñas y prototipos de interacción para paneles y utilidades de desarrollo.',
-    },
-    cover: {
-      type: 'typographic',
-      word: 'INTERFACE',
-      note: { en: 'Studies', es: 'Estudios' },
-    },
-    technologyIds: ['typescript', 'react'],
-    actions: [
-      {
-        type: 'lab-entry',
-        label: { en: 'Lab entry', es: 'Entrada de laboratorio' },
-        available: false,
-      },
-    ],
-  },
-  {
-    id: 'lobilux-portfolio',
-    category: 'personal',
-    categoryLabel: { en: 'Personal / Design', es: 'Personal / Diseño' },
-    status: 'in-progress',
-    statusLabel: { en: 'In progress', es: 'En progreso' },
-    visibility: 'public',
-    featured: true,
-    order: 4,
-    title: { en: 'LobiLux Portfolio', es: 'Portafolio LobiLux' },
-    summary: {
-      en: 'This portfolio: a design system, editorial layout and interactive terminal.',
-      es: 'Este portafolio: un sistema de diseño, una composición editorial y una terminal interactiva.',
-    },
-    cover: {
-      type: 'typographic',
-      word: 'LL',
-      note: { en: 'Portfolio system', es: 'Sistema de portafolio' },
-    },
-    technologyIds: ['react', 'typescript', 'pencil'],
-    actions: [],
   },
 ];
 

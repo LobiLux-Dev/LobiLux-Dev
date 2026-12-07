@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 scope: 'Catálogo · cotizaciones · autorización · integración'
 ---
 
@@ -13,10 +13,10 @@ DISAGS ERP vive en el límite entre una aplicación web moderna y SAP Business O
 
 ## Restricciones
 
-- Datos comerciales confidenciales y límites de acceso internos.
-- SAP Business One como sistema externo con sus propias reglas y latencia.
-- Autorización por roles en catálogo, cotizaciones y aprobaciones.
-- Flujos operativos que no pueden detenerse mientras la plataforma cambia.
+- Los datos comerciales sensibles requerían límites de acceso cuidados.
+- SAP Business One es un sistema externo con sus propias reglas y latencia.
+- La autorización por roles abarca catálogo, cotizaciones y aprobaciones.
+- Los flujos operativos no pueden detenerse mientras la plataforma cambia.
 
 ## Responsabilidades
 
@@ -53,6 +53,8 @@ Mantener explícitas las reglas del ERP en lugar de duplicarlas en silencio. Com
 
 El cliente expone vistas de gestión de catálogo, preparación de cotizaciones y aprobación. Cada interfaz lee del mismo límite de API y respeta los permisos que devuelve el backend.
 
+El ERP sigue siendo un sistema separado. La aplicación se integra con SAP Business One; no lo reemplaza ni lo reimplementa.
+
 ## Retos y aprendizajes
 
 - Mapear datos de SAP sin filtrar su forma hacia la interfaz.
@@ -66,6 +68,8 @@ El cliente expone vistas de gestión de catálogo, preparación de cotizaciones 
 
 La plataforma es interna a su organización. El estado y el alcance pertenecen a la organización.
 
+Este caso de estudio es intencionalmente de alto nivel. Excluye datos de clientes, reglas de precios, endpoints internos y lógica de negocio propietaria.
+
 ## Relacionado
 
-Otros proyectos y experimentos están disponibles en el catálogo de proyectos.
+[Todos los proyectos](/es/projects)
