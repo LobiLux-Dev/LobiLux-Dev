@@ -1,7 +1,16 @@
 # Implementation Plan — LobiLux Portfolio
 
-**Status:** Phase 03.0–03.2.2 implemented. Phase 03.1.1 and the restored experience composition are approved. Phase 03.2.2 completes the design-parity and case-study refinement pass; final owner visual review remains open. See `PHASE_03.2.2_REPORT.md`.
-**Date:** 2026-12-06
+**Status:** Phase 03.0–03.2.3 implemented. Phase 03.1.1, the restored experience composition and Phase 03.2.2 functional outcomes are accepted. Phase 03.2.3 completes the identity, terminal-focus, collaboration-timeline and project-cover refinement pass; final owner visual review remains open. See `PHASE_03.2.3_REPORT.md`.
+**Date:** 2026-12-07
+
+## Phase 03.2.3 owner-requested refinements
+
+- Add CETIS No. 80 technical education (2020–2023, completed) after the university entry; no invented certifications or coursework.
+- Desktop homepage and Experience page use the existing two-column/stacked timeline with an internal education rail; About removes Location metadata and shows both institutions.
+- Eligible desktop homepage visits receive terminal input focus after hydration with `preventScroll`; neutral typing activates the terminal only while the hero is visible. Escape dismisses focus; mobile never autofocuses; a persistent toggle disables auto-focus.
+- Services collaboration becomes a horizontal Experience-style timeline on desktop and a vertical timeline on tablet/mobile, without decorative numbering or cards.
+- Project covers support an optional approved background image through `ProjectMedia` (`cover.mediaId`) with a directional scrim and typographic fallback. No ERP screenshot is supplied or published.
+- Stale Pencil terminal specifications are corrected: 360px desktop viewport, eleven public commands, no Tab autocomplete, and explicit initial/unfocused/mobile states.
 
 ## Phase 03.1 owner-approved amendments
 

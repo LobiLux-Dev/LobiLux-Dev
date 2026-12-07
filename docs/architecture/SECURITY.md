@@ -216,12 +216,25 @@ Screenshot rules:
 - Do not store confidential screenshots in `DESIGN.pen`.
 - If safety cannot be verified, exclude the image and request owner review.
 
-The design uses a typographic cover for DISAGS. Do not add a company website screenshot unless the owner provides and approves it.
+The production cover remains typographic until the owner supplies an approved image. The optional image-backed cover uses `ProjectMedia` (`cover.mediaId`) and renders only when `approved: true`; an unapproved or missing asset falls back to the typographic cover.
+
+Before any DISAGS image is published, verify that it contains no:
+
+- Customer information.
+- Employee personal information.
+- Commercial pricing.
+- Actual stock quantities or sensitive operational data.
+- Internal identifiers that cannot be disclosed.
+- Internal endpoints or credentials.
+- Proprietary business rules.
+
+Use sanitized demonstration data where necessary. The cover image is a decorative CSS background; do not duplicate the project name in image alternative text. `assets/design-only/disags-cover-demo.svg` and its PNG are abstract design specimens, not ERP screenshots, and must never enter the production content pipeline.
 
 ### 5.2 Public contact details
 
 - The contact form is the default channel.
-- Do not publish an email address, phone number, or LinkedIn URL without explicit approval.
+- Do not publish an email address or phone number without explicit approval.
+- LinkedIn is confirmed at `https://www.linkedin.com/in/luis-sanchez-vazquez/`. Do not add other social profiles without approval.
 - The existing README contains a personal email and Twitter link. Preserve it, but do not copy those details into the site/resume without approval.
 - The résumé omits email/phone by default.
 

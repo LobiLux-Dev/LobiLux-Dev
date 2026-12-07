@@ -123,12 +123,13 @@ export interface Education {
   endYear: number;
   endExpected: boolean;
   status: 'in-progress' | 'completed';
-  location: {
+  location?: {
     city: string;
     country: string;
   };
   technologyIds: string[];
   visibility: 'public' | 'private';
+  order: number;
 }
 
 export interface Service {
@@ -181,6 +182,8 @@ export interface ProjectMeta {
     word?: string;
     note?: Localized<string>;
     image?: string;
+    mediaId?: string;
+    imagePosition?: string;
   };
   technologyIds: string[];
   actions: ProjectAction[];

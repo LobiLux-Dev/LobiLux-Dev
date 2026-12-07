@@ -5,6 +5,7 @@ import {
   filterProjects,
   getApprovedProjectMedia,
   getProjectActions,
+  getProjectCoverMedia,
   isProjectFilter,
   normalizeProjectFilter,
   projectHref,
@@ -171,6 +172,28 @@ describe('project catalog helpers', () => {
       'approved-first',
       'approved-second',
     ]);
+  });
+
+  it('uses only approved cover media and falls back when unapproved', () => {
+    const fixture = project('disags', 'professional', 1);
+    fixture.caseStudyMedia = [
+      {
+        id: 'cover',
+        src: '/images/disags/cover.webp',
+        alt: { en: 'Catalog', es: 'Catálogo' },
+        order: 1,
+        approved: true,
+      },
+    ];
+    fixture.cover.mediaId = 'cover';
+    expect(getProjectCoverMedia(fixture)?.src).toBe('/images/disags/cover.webp');
+
+    fixture.caseStudyMedia[0]!.approved = false;
+    expect(getProjectCoverMedia(fixture)).toBeUndefined();
+
+    fixture.caseStudyMedia[0]!.approved = true;
+    fixture.cover.mediaId = 'missing';
+    expect(getProjectCoverMedia(fixture)).toBeUndefined();
   });
 
   it('selects only published case studies for the active locale', () => {

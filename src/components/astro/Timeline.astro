@@ -33,8 +33,9 @@ function techLine(ids: string[]): string {
 const professional = experiences
   .filter((experience) => experience.kind === 'professional' && experience.visibility === 'public')
   .sort((a, b) => a.order - b.order);
-const degree = education.find((item) => item.visibility === 'public');
-const expected = degree?.endExpected ? ` (${t(locale, 'experience.expected')})` : '';
+const degrees = education
+  .filter((item) => item.visibility === 'public')
+  .sort((a, b) => a.order - b.order);
 ---
 
 <div class:list={['experience-layout', variant === 'page' && 'experience-layout--stacked']}>
@@ -85,18 +86,35 @@ const expected = degree?.endExpected ? ` (${t(locale, 'experience.expected')})` 
     </ol>
   </div>
 
-  {degree && (
-    <article class="timeline-education">
-      <span class="timeline-marker timeline-marker--education" aria-hidden="true" />
-      <div class="timeline-education__content">
-        <span class="timeline-education__label">{t(locale, 'experience.education')}</span>
-        <h3 class="timeline-education__title">{degree.institution}</h3>
-        <p class="timeline-education__degree">{degree.degree[locale]}</p>
-        <p class="timeline-education__note">
-          {degree.startYear} — {degree.endYear}
-          {expected} · {t(locale, 'experience.inProgress')}.
-        </p>
-      </div>
-    </article>
+  {degrees.length > 0 && (
+    <div class="experience-education">
+      <p class="experience-label">{t(locale, 'experience.education')}</p>
+      <ol class="education-timeline">
+        {degrees.map((degree, index) => {
+          const expected = degree.endExpected ? ` (${t(locale, 'experience.expected')})` : '';
+          const status =
+            degree.status === 'completed'
+              ? t(locale, 'experience.completed')
+              : t(locale, 'experience.inProgress');
+
+          return (
+            <li class="timeline-education">
+              {index < degrees.length - 1 && (
+                <span class="timeline-entry__rail" aria-hidden="true" />
+              )}
+              <span class="timeline-marker timeline-marker--education" aria-hidden="true" />
+              <div class="timeline-education__content">
+                <h3 class="timeline-education__title">{degree.institution}</h3>
+                <p class="timeline-education__degree">{degree.degree[locale]}</p>
+                <p class="timeline-education__note">
+                  {degree.startYear} — {degree.endYear}
+                  {expected} · {status}.
+                </p>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
   )}
 </div>

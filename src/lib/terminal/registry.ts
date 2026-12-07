@@ -61,6 +61,12 @@ function techName(id: string): string {
   return technologies.find((technology) => technology.id === id)?.name ?? id;
 }
 
+function primaryEducation() {
+  return education
+    .filter((item) => item.visibility === 'public')
+    .sort((a, b) => a.order - b.order)[0];
+}
+
 function projectStack(technologyIds: string[], stackNote?: string): string {
   const names = technologyIds.map(techName);
   return [...names, stackNote].filter(Boolean).join(' · ');
@@ -80,13 +86,16 @@ function help(locale: Locale): TerminalLine[] {
 function whoami(locale: Locale): TerminalLine[] {
   const shortDegree =
     locale === 'es' ? 'Ing. en Sistemas Computacionales' : 'Computer Systems Eng.';
+  const degree = primaryEducation();
   return [
     line(t(locale, 'terminal.fastfetchTitle'), 'accent'),
     line(`${t(locale, 'terminal.name')}      ${profile.legalName}`),
     line(`${t(locale, 'terminal.alias')}     ${profile.alias}`),
     line(`${t(locale, 'terminal.role')}      ${profile.currentRole[locale]}`),
     line(
-      `${t(locale, 'terminal.education')} ${shortDegree} 2023—2027 (${t(locale, 'experience.expected')})`,
+      `${t(locale, 'terminal.education')} ${shortDegree} ${degree?.startYear ?? 2023}—${
+        degree?.endYear ?? 2027
+      } (${t(locale, 'experience.expected')})`,
     ),
     line(`${t(locale, 'terminal.focus')}     ${profile.focus[locale].join(' · ')}`),
     line(
@@ -230,15 +239,18 @@ export interface TerminalIdentityField {
 export function getTerminalIdentityFields(locale: Locale): TerminalIdentityField[] {
   const shortDegree =
     locale === 'es' ? 'Ing. en Sistemas Computacionales' : 'Computer Systems Eng.';
+  const degree = primaryEducation();
   return [
     { label: t(locale, 'terminal.name'), value: profile.legalName },
     { label: t(locale, 'terminal.alias'), value: profile.alias },
     { label: t(locale, 'terminal.role'), value: profile.currentRole[locale] },
     {
       label: t(locale, 'terminal.education'),
-      value: `${shortDegree} 2023—2027 (${t(locale, 'experience.expected')})`,
+      value: `${shortDegree} ${degree?.startYear ?? 2023}—${
+        degree?.endYear ?? 2027
+      } (${t(locale, 'experience.expected')})`,
     },
-    { label: t(locale, 'terminal.university'), value: education[0]?.institution ?? '' },
+    { label: t(locale, 'terminal.university'), value: degree?.institution ?? '' },
     { label: t(locale, 'terminal.focus'), value: profile.focus[locale].join(' & ') },
     { label: t(locale, 'terminal.interests'), value: profile.interests[locale].join(' · ') },
     { label: t(locale, 'terminal.status'), value: profile.status[locale] },

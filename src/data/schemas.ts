@@ -104,9 +104,10 @@ export const educationSchema = z.object({
   endYear: z.number().int().min(1900),
   endExpected: z.boolean(),
   status: z.enum(['in-progress', 'completed']),
-  location: z.object({ city: z.string().min(1), country: z.string().min(1) }),
+  location: z.object({ city: z.string().min(1), country: z.string().min(1) }).optional(),
   technologyIds: z.array(z.string().min(1)),
   visibility: z.enum(['public', 'private']),
+  order: z.number().int().positive(),
 });
 
 export const serviceSchema = z.object({
@@ -154,6 +155,8 @@ export const projectSchema = z.object({
     word: z.string().min(1).optional(),
     note: localizedStringSchema.optional(),
     image: z.string().min(1).optional(),
+    mediaId: z.string().min(1).optional(),
+    imagePosition: z.string().min(1).optional(),
   }),
   technologyIds: z.array(z.string().min(1)),
   actions: z.array(projectActionSchema),

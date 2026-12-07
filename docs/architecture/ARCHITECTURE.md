@@ -468,7 +468,9 @@ Hidden/easter-egg commands from the design are **optional** and must not be list
 
 - Server-render the initial fastfetch output.
 - Terminal window: `#080808`, border `#292929`, radius 3px, 28px title bar `#0F0F0F`, body padding 14px.
-- Fixed output viewport (~430px desktop; compact on mobile) with internal scroll; the page never grows.
+- Fixed output viewport (360px desktop, 340px at ≤639, 320px at ≤359) with internal scroll; the page never grows.
+- Eligible desktop homepage visits focus the real input after hydration with `preventScroll`. Neutral printable typing focuses the terminal only while the hero is visible and no interactive control is active. Direct hashes, restored scroll, reloads and history restoration take precedence.
+- Escape blurs and dismisses focus; typing does not recapture until deliberate reactivation. Mobile never autofocuses. A persistent toggle disables automatic keyboard activation.
 - ASCII L: exact eight lines, left-aligned, no leading whitespace:
 
 ```text
@@ -740,7 +742,7 @@ See `DEPLOYMENT.md` for workflow YAML, Wrangler configuration, headers, and secr
 - Visible 2px accent focus ring at 2px offset; never removed.
 - 44px minimum touch targets.
 - Keyboard-operable header dropdown and mobile drawer (`<dialog>` for focus trap/Escape).
-- Terminal: keyboard-complete, `aria-live`, optional, no focus trap except autocomplete.
+- Terminal: keyboard-complete, `aria-live`, optional, no focus trap; Tab leaves the input and preserves logical page order.
 - Forms: visible labels, `aria-describedby` errors, `aria-invalid`, live status region, no color-only errors.
 - Reduced motion: full alternative; content first.
 - Forced colors: solid text fallback for outlined surname; borders remain visible.

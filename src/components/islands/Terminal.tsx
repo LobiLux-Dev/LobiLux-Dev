@@ -107,6 +107,9 @@ export default function Terminal({ locale }: Props) {
   const [focused, setFocused] = useState(false);
   const [caretLeft, setCaretLeft] = useState(0);
   const [caretVisible, setCaretVisible] = useState(true);
+  const [autofocusEnabled, setAutofocusEnabled] = useState(true);
+  const autofocusEnabledRef = useRef(true);
+  const dismissedRef = useRef(false);
 
   const syncCaret = () => {
     const input = inputRef.current;
@@ -131,6 +134,95 @@ export default function Terminal({ locale }: Props) {
     document.fonts.ready.then(sync).catch(() => undefined);
     window.addEventListener('resize', sync);
     return () => window.removeEventListener('resize', sync);
+  }, []);
+
+  useEffect(() => {
+    let stored: string | null = null;
+    try {
+      stored = window.localStorage.getItem('lobilux-terminal-autofocus');
+    } catch {
+      // Storage can be unavailable in private contexts; default to enabled.
+    }
+    const enabled = stored !== 'off';
+    autofocusEnabledRef.current = enabled;
+    setAutofocusEnabled(enabled);
+    if (!enabled) return;
+
+    const eligible =
+      document.querySelector('.home-hero') !== null &&
+      window.matchMedia('(min-width: 768px) and (pointer: fine)').matches &&
+      !window.location.hash &&
+      window.scrollY === 0 &&
+      document.activeElement !== null &&
+      (document.activeElement === document.body ||
+        document.activeElement === document.documentElement);
+    if (!eligible) return;
+
+    const navigation = performance.getEntriesByType('navigation')[0] as
+      PerformanceNavigationTiming | undefined;
+    if (navigation?.type === 'reload' || navigation?.type === 'back_forward') return;
+
+    let cancelled = false;
+    const frame = requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        if (cancelled || dismissedRef.current || !autofocusEnabledRef.current) return;
+        if (document.activeElement && document.activeElement !== document.body) return;
+        if (window.location.hash || window.scrollY > 0 || !document.hasFocus()) return;
+        inputRef.current?.focus({ preventScroll: true });
+      });
+    });
+
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  useEffect(() => {
+    const onKeyDown = (event: globalThis.KeyboardEvent) => {
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return;
+      if (event.isComposing || event.key.length !== 1 || event.key === ' ') return;
+      if (
+        !autofocusEnabledRef.current ||
+        dismissedRef.current ||
+        !window.matchMedia('(min-width: 768px) and (pointer: fine)').matches
+      ) {
+        return;
+      }
+      const target = event.target;
+      if (
+        target instanceof Element &&
+        target.closest(
+          'input, textarea, select, button, a, summary, [contenteditable="true"], [role="textbox"], [role="combobox"], [role="listbox"]',
+        )
+      ) {
+        return;
+      }
+      if (
+        document.activeElement &&
+        document.activeElement !== document.body &&
+        document.activeElement !== document.documentElement
+      ) {
+        return;
+      }
+      const hero = document.querySelector('.home-hero');
+      if (!hero) return;
+      const rect = hero.getBoundingClientRect();
+      if (rect.bottom <= 0 || rect.top >= window.innerHeight) return;
+
+      event.preventDefault();
+      const input = inputRef.current;
+      if (!input) return;
+      input.focus({ preventScroll: true });
+      setValue((current) => current + event.key);
+      requestAnimationFrame(() => {
+        input.setSelectionRange(input.value.length, input.value.length);
+        syncCaret();
+      });
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
   useEffect(() => {
@@ -217,6 +309,7 @@ export default function Terminal({ locale }: Props) {
     }
 
     if (event.key === 'Escape') {
+      dismissedRef.current = true;
       event.currentTarget.blur();
       return;
     }
@@ -224,6 +317,17 @@ export default function Terminal({ locale }: Props) {
     if (event.key.toLowerCase() === 'l' && event.ctrlKey) {
       event.preventDefault();
       setEntries([]);
+    }
+  };
+
+  const toggleAutofocus = () => {
+    const next = !autofocusEnabledRef.current;
+    autofocusEnabledRef.current = next;
+    setAutofocusEnabled(next);
+    try {
+      window.localStorage.setItem('lobilux-terminal-autofocus', next ? 'on' : 'off');
+    } catch {
+      // Storage can be unavailable in private contexts; the session preference still applies.
     }
   };
 
@@ -272,7 +376,10 @@ export default function Terminal({ locale }: Props) {
               onKeyUp={syncCaret}
               onSelect={syncCaret}
               onClick={syncCaret}
-              onFocus={() => setFocused(true)}
+              onFocus={() => {
+                dismissedRef.current = false;
+                setFocused(true);
+              }}
               onBlur={() => setFocused(false)}
               autoComplete="off"
               autoCapitalize="off"
@@ -291,6 +398,11 @@ export default function Terminal({ locale }: Props) {
 
         <div className="terminal__hint">
           <span>{t(locale, 'terminal.hint')}</span>
+          <button className="terminal__autofocus-toggle" type="button" onClick={toggleAutofocus}>
+            {autofocusEnabled
+              ? t(locale, 'terminal.autofocus.disable')
+              : t(locale, 'terminal.autofocus.enable')}
+          </button>
         </div>
       </div>
     </section>

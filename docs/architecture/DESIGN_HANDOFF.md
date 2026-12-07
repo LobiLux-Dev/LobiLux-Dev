@@ -387,14 +387,16 @@ Each section:
 - Palette swatches: 10×10px, radius 1, colors `#1C1C1C`, `#E85A28`, `#34D399`, `#FBBF24`, `#38BDF8`, `#5A5A5A`, `#22D3EE`, `#F5F5F5`; decorative.
 - Identity rows: Name, Alias, Role, Education, University, Focus, Interests, Status. Location/OS/Editor stay in canonical data for Uses, not the visible fastfetch output.
 - Cursor: 6×11px accent block; 1.1s hard blink; static under reduced motion.
-- Fixed viewport: ~430px desktop; compact mobile; internal scroll; page never grows.
+- Fixed viewport: 360px desktop, 340px at ≤639, 320px at ≤359; internal scroll; page never grows.
 - Initial fastfetch is already rendered; no typing gate.
 - Terminal labels: 12px guideline; output mono 11–12px, `#A3A3A3`/`#F5F5F5`, keys in `#FF936B`.
-- Phase 03.1 commands: fastfetch, help, whoami, stack, projects, contact, clear, ls, cd. Defer `cat resume.pdf` until the PDF exists; never point to a nonexistent file or redirect to Contact.
-- Focus: 2px accent ring at 2px offset.
-- Mobile: stacked; command chips 44px; compact identity rows.
-- Optional autocomplete: suggestions above prompt; fade + 4px; Tab accepts, Escape closes.
-- Accessibility: `aria-live="polite"`, label, keyboard complete, no focus trap except autocomplete.
+- Commands: fastfetch, help, whoami, stack, projects, contact, ls, cd, history, clear, exit. `cat resume.pdf` returns an honest unavailable message until the PDF exists; never point to a nonexistent file or redirect to Contact.
+- Focus: 2px accent ring at 2px offset. On eligible desktop homepage visits the input receives initial focus after hydration with `preventScroll`; direct hashes, restored scroll, reloads and history restoration are not overridden.
+- Scoped keyboard activation: neutral printable typing focuses the terminal only while the hero is visible and no interactive control is focused. Modifier shortcuts, IME composition, Space, Tab and navigation keys are not intercepted.
+- Escape blurs and dismisses focus. Typing does not recapture focus until the visitor deliberately reactivates the terminal. A persistent auto-focus toggle is available in the terminal hint.
+- Mobile: stacked; command chips 44px; compact identity rows; no automatic focus or virtual keyboard.
+- No autocomplete list is implemented in Phase 03.2.3. Tab is not intercepted and leaves the terminal.
+- Accessibility: `aria-live="polite"`, label, keyboard complete, no focus trap, logical Tab order, skip link preserved.
 - Terminal is optional; all essential info is on pages.
 
 ### 5.4 ASCII L mark
@@ -450,13 +452,15 @@ Exact eight lines, left-aligned, no leading whitespace:
 ### 5.7 Project card
 
 - Master: 2-column desktop; natural reflow; 1-column mobile.
-- Cover: 170px height, `#151515`, bottom border, 14/16 padding; cover index mono 7.5px accent; note mono 7px muted; cover word Space Grotesk 38px/600 (DISAGS, ESP32, INTERFACE, LL).
+- Cover: 170px height, `#151515`, bottom border, 14/16 padding; note mono 7px muted; cover word Space Grotesk 38px/600 (DISAGS on the only public project).
 - Body: 14/16/16 padding, gap 7; category mono 8px accent; status mono 8px muted; title Space Grotesk 24px/500; description Geist 11.5px/1.55; tech mono 7.5px; actions mono 8.5px.
 - Actions: case study, website, GitHub, private source, lab entry; only valid actions render.
 - Hover/focus: preview contrast + annotation line 320ms; no lift/scale.
 - Entire card is not a link if multiple actions; title is the primary link; focus ring on links.
-- Variants: typographic, image, website, none; no fake covers; private work uses typographic cover.
-- Stress tests 1/3/6/12 must reflow with CSS grid, not page redesign.
+- Cover variants: typographic fallback and optional approved image. The image is referenced through `ProjectMedia` (`cover.mediaId`) and only renders when `approved: true`; an unapproved or missing asset falls back to the typographic cover.
+- Image cover: edge-to-edge background, directional dark scrim, fixed dimensions and no CLS, focal position via `cover.imagePosition`. No fictional ERP screenshot, stock image, device frame, neon effect or heavy blur.
+- A design-only abstract specimen lives in `assets/design-only/`; it is never production content.
+- Stress-test specimens remain design-only and are not production routes.
 
 ### 5.8 Technology arsenal
 
@@ -473,21 +477,25 @@ Exact eight lines, left-aligned, no leading whitespace:
 ### 5.9 Timeline
 
 - One continuous 2px rail from current marker centre to previous marker centre; no horizontal separators.
-- Markers: 12px; current solid orange; previous hollow `#A3A3A3`; education hollow orange.
-- 24px rail-to-content; 36px between entries.
+- Markers: 14px; 2px border; current solid orange; previous hollow `#A3A3A3`; education hollow orange.
+- 24px rail-to-content; 32–36px between entries.
 - Entry: kind + date range mono 7–8px; role title Space Grotesk 18–24px; organization/location; summary Geist 11px; tech mono 7.5px.
 - No glow, shadow, pulse, or animation.
-- Education is a separate group, same marker language, not connected to employment.
-- Mobile/tablet stack professional before education.
+- Education is a separate group with its own internal rail, not connected to employment.
+- Education order: Universidad Politécnica de Aguascalientes (2023–2027, expected, in progress), then CETIS No. 80 (2020–2023, completed).
+- Mobile/tablet stack professional before education; labels are desktop-only.
 - No hardcoded duration; derive from dates if needed.
 - Markers are decorative; dates and roles are text.
 
 ### 5.10 Service rows
 
 - Editorial rows, not feature cards.
-- Index mono 7.5px accent; title Space Grotesk 18–24px; description Geist 11px; deliverables/good fit mono 7.5px; arrow right.
+- Title Space Grotesk 18–24px; description Geist 11px; deliverables/good fit mono 7.5px; arrow right.
 - Hairline separators; hover row subtle; no card boxes.
-- 4 services + 5-step collaboration process on the services page.
+- 4 services + a five-stage collaboration timeline on the services page.
+- Collaboration timeline reuses the Experience marker/rail language: 14px circular markers, 2px rail, orange accent, no decorative numbering, no cards, no arrows or badges.
+- Desktop: one horizontal rail; markers aligned above their text columns. Tablet/mobile: vertical rail with markers on the left and content on the right; the rail ends at the final stage.
+- No stage is presented as active.
 - No pricing, guarantees, or client logos.
 
 ### 5.11 Section comment
@@ -529,7 +537,7 @@ Exact eight lines, left-aligned, no leading whitespace:
 
 Order: Nav → Hero → Projects → Tech Stack → Experience → Services → Contact → Footer.
 
-- Projects: comment `// projects`, headline `From ideas to running systems.`, action `All projects`, 4 cards.
+- Projects: comment `// projects`, headline `From ideas to running systems.`, action `All projects`, one published project card.
 - Tech: `// tech_stack`, `The tools I use to build, test and ship.`, `Full environment`, 9 categories.
 - Experience: `// experience`, `Building my path.`, note, timeline + education.
 - Services: `// services`, `Turning problems into solutions.`, note, 4 rows.
@@ -540,16 +548,16 @@ Order: Nav → Hero → Projects → Tech Stack → Experience → Services → 
 
 - `// whoami`, `Curiosity is my default state.`
 - Intro, two body paragraphs, pull quote.
-- Currently panel: education, university, location, environment, focus, experience.
-- `WHERE CURIOSITY GOES`: 6 numbered items (Software architecture, Mathematics, Cybersecurity, Electronics, Game development, Continuous learning).
-- Cross-links: Services, Uses, Lab.
+- Currently panel: education (UPA + CETIS), institutions, environment, focus, experience. No Location metadata.
+- `WHERE CURIOSITY GOES`: 6 items (Software architecture, Mathematics, Cybersecurity, Electronics, Game development, Continuous learning).
+- Cross-links: Projects, Experience, Contact.
 - Footer.
 
 ### 6.3 Experience
 
 - `// experience`, `Building my path.`
 - Lede.
-- Timeline: DISAGS current, UPA previous, education group.
+- Timeline: DISAGS current, UPA previous, education group (UPA then CETIS No. 80).
 - `Get in touch` CTA.
 - Footer.
 
@@ -636,7 +644,8 @@ Order: Nav → Hero → Projects → Tech Stack → Experience → Services → 
 - José Luis Sánchez Vázquez / LobiLux.
 - Software Developer; Software Development Intern at DISAGS.
 - Computer Systems Engineering student, Universidad Politécnica de Aguascalientes, 2023–2027 (Expected), in progress.
-- Aguascalientes, Mexico.
+- Technical High School — Programming, CETIS No. 80, 2020–2023, completed.
+- Aguascalientes, Mexico (canonical data only; not shown in the About metadata panel).
 - Arch Linux · Zed; Git · Zsh.
 - Focus: software, systems, interfaces; full-stack & systems.
 - Interests: security, electronics, architecture.
@@ -645,7 +654,7 @@ Order: Nav → Hero → Projects → Tech Stack → Experience → Services → 
 
 - DISAGS — Software Development Intern — Nov 2024–Present — internal enterprise software, SAP B1, APIs, access control, automation.
 - Universidad Politécnica de Aguascalientes — Full-stack Developer — Aug–Nov 2024 — Angular, NestJS, PostgreSQL, PHP.
-- Education as above.
+- Education as above: UPA first, CETIS No. 80 second.
 
 ### 7.3 Projects
 

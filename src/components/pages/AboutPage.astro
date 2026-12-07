@@ -21,7 +21,11 @@ const monthFormatter = new Intl.DateTimeFormat(localeCode, {
   year: 'numeric',
   timeZone: 'UTC',
 });
-const school = education.find((item) => item.visibility === 'public');
+const degrees = education
+  .filter((item) => item.visibility === 'public')
+  .sort((a, b) => a.order - b.order);
+const university = degrees[0];
+const technicalSchool = degrees[1];
 const professional = experiences
   .filter((experience) => experience.kind === 'professional' && experience.visibility === 'public')
   .sort((a, b) => a.order - b.order);
@@ -87,29 +91,42 @@ const links = [
           <h2 class="about-panel__label" id="about-currently-title">
             {t(locale, 'about.currently')}
           </h2>
-          {school && (
-            <>
-              <div class="about-panel__row">
-                <span class="about-panel__key">{t(locale, 'experience.education')}</span>
-                <span class="about-panel__value">
-                  {school.degree[locale]}
-                  <br />
-                  {school.startYear} — {school.endYear}
-                  {school.endExpected ? ` (${t(locale, 'experience.expected')})` : ''}
-                </span>
-              </div>
-              <div class="about-panel__row">
-                <span class="about-panel__key">{t(locale, 'terminal.university')}</span>
-                <span class="about-panel__value">{school.institution}</span>
-              </div>
-            </>
+          {university && (
+            <div class="about-panel__row">
+              <span class="about-panel__key">{t(locale, 'experience.education')}</span>
+              <span class="about-panel__value">
+                {university.degree[locale]}
+                <br />
+                {university.startYear} — {university.endYear}
+                {university.endExpected ? ` (${t(locale, 'experience.expected')})` : ''} ·{' '}
+                {t(locale, 'experience.inProgress')}
+                {technicalSchool && (
+                  <>
+                    <br />
+                    <br />
+                    {technicalSchool.degree[locale]}
+                    <br />
+                    {technicalSchool.startYear} — {technicalSchool.endYear} ·{' '}
+                    {t(locale, 'experience.completed')}
+                  </>
+                )}
+              </span>
+            </div>
           )}
-          <div class="about-panel__row">
-            <span class="about-panel__key">{t(locale, 'terminal.location')}</span>
-            <span class="about-panel__value">
-              {profile.location.city}, {profile.location.country}
-            </span>
-          </div>
+          {degrees.length > 0 && (
+            <div class="about-panel__row">
+              <span class="about-panel__key">{t(locale, 'about.institutions')}</span>
+              <span class="about-panel__value">
+                {university?.institution}
+                {technicalSchool && (
+                  <>
+                    <br />
+                    {technicalSchool.institution}
+                  </>
+                )}
+              </span>
+            </div>
+          )}
           <div class="about-panel__row">
             <span class="about-panel__key">{t(locale, 'about.environment')}</span>
             <span class="about-panel__value">{profile.environment}</span>

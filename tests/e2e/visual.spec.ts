@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const widths = [1920, 1440, 1366, 1280, 834, 390, 320];
+const widths = [1920, 1440, 1366, 1280, 834, 402, 390, 320];
 const locales = [
   { locale: 'en', path: '/' },
   { locale: 'es', path: '/es' },

@@ -95,6 +95,22 @@ export const education: Education[] = [
     },
     technologyIds: [],
     visibility: 'public',
+    order: 1,
+  },
+  {
+    id: 'cetis-80-programming',
+    institution: 'CETIS No. 80',
+    degree: {
+      en: 'Technical High School — Programming',
+      es: 'Bachillerato tecnológico en Programación',
+    },
+    startYear: 2020,
+    endYear: 2023,
+    endExpected: false,
+    status: 'completed',
+    technologyIds: [],
+    visibility: 'public',
+    order: 2,
   },
 ];
 

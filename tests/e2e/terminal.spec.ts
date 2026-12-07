@@ -66,9 +66,10 @@ test.describe('terminal island', () => {
       expect(swatch.height).toBeGreaterThanOrEqual(14);
     }
 
-    await expect(page.locator('.terminal__hint')).toHaveText(
+    await expect(page.locator('.terminal__hint > span')).toHaveText(
       'Type help to discover available commands.',
     );
+    await expect(page.getByRole('button', { name: 'Disable auto-focus' })).toBeVisible();
     await expect(page.locator('.terminal__cursor')).toHaveCount(0);
     await expect(page.locator('.terminal__caret')).toBeVisible();
     expect(
@@ -195,6 +196,154 @@ test.describe('terminal island', () => {
     await input.press('Enter');
     await expect(page.getByRole('log')).toContainText('Résumé PDF is not available yet.');
     await expect(page).not.toHaveURL(/resume\.pdf/);
+  });
+
+  test('focuses the desktop input after hydration without scrolling', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 700 });
+    await page.goto('/');
+    const input = page.getByLabel('Terminal command');
+    await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
+    await expect(input).toBeFocused();
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+    expect(await page.evaluate(() => document.activeElement?.id)).toBe('terminal-input');
+  });
+
+  test('activates on printable input and preserves the first typed character', async ({ page }) => {
+    const input = page.getByLabel('Terminal command');
+    await expect(input).toBeFocused();
+    await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+    await page.keyboard.type('who');
+    await expect(input).toBeFocused();
+    await expect(input).toHaveValue('who');
+  });
+
+  test('Escape dismisses focus and typing does not recapture it until deliberate reactivation', async ({
+    page,
+  }) => {
+    const input = page.getByLabel('Terminal command');
+    await expect(input).toBeFocused();
+
+    await page.keyboard.press('Escape');
+    await expect(input).not.toBeFocused();
+    await page.keyboard.type('x');
+    await expect(input).not.toBeFocused();
+    await expect(input).toHaveValue('');
+
+    await input.click();
+    await page.keyboard.type('y');
+    await expect(input).toBeFocused();
+    await expect(input).toHaveValue('y');
+  });
+
+  test('does not intercept typing outside the hero', async ({ page }) => {
+    const input = page.getByLabel('Terminal command');
+    await expect(input).toBeFocused();
+    await page.evaluate(async () => {
+      document.documentElement.style.scrollBehavior = 'auto';
+      const scroller = document.scrollingElement ?? document.documentElement;
+      scroller.scrollTop = scroller.scrollHeight;
+      (document.activeElement as HTMLElement | null)?.blur();
+      await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()));
+    });
+    expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(0);
+
+    await page.keyboard.type('z');
+    await expect(input).not.toBeFocused();
+    await expect(input).toHaveValue('');
+  });
+
+  test('does not intercept typing while another interactive control is focused', async ({
+    page,
+  }) => {
+    const input = page.getByLabel('Terminal command');
+    await expect(input).toBeFocused();
+    const toggle = page.getByRole('button', { name: 'Disable auto-focus' });
+    await toggle.focus();
+    await page.keyboard.type('q');
+    await expect(input).not.toBeFocused();
+    await expect(input).toHaveValue('');
+    await expect(toggle).toBeFocused();
+  });
+
+  test('does not steal focus from direct hash navigation', async ({ page }) => {
+    await page.goto('/#contact');
+    const input = page.getByLabel('Terminal command');
+    await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
+    await expect(page).toHaveURL(/#contact$/);
+    await page.evaluate(() => {
+      const frame = () =>
+        new Promise<void>((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+        );
+      return frame();
+    });
+    await expect(input).not.toBeFocused();
+  });
+
+  test('does not autofocus on reload', async ({ page }) => {
+    const input = page.getByLabel('Terminal command');
+    await expect(input).toBeFocused();
+    await page.reload();
+    await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
+    await page.evaluate(() => {
+      const frame = () =>
+        new Promise<void>((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+        );
+      return frame();
+    });
+    await expect(input).not.toBeFocused();
+  });
+
+  test('does not autofocus or open the virtual keyboard on mobile', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 900 });
+    await page.goto('/');
+    const input = page.getByLabel('Terminal command');
+    await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
+    await page.evaluate(() => {
+      const frame = () =>
+        new Promise<void>((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+        );
+      return frame();
+    });
+    await expect(input).not.toBeFocused();
+  });
+
+  test('allows Tab to leave the terminal without a keyboard trap', async ({ page }) => {
+    const input = page.getByLabel('Terminal command');
+    await expect(input).toBeFocused();
+    await page.keyboard.press('Tab');
+    const toggleFocused = await page.evaluate(
+      () => document.activeElement?.classList.contains('terminal__autofocus-toggle') ?? false,
+    );
+    expect(toggleFocused).toBe(true);
+    await page.keyboard.press('Tab');
+    expect(await page.evaluate(() => Boolean(document.activeElement?.closest('.terminal')))).toBe(
+      false,
+    );
+  });
+
+  test('offers a persistent way to disable automatic keyboard activation', async ({ page }) => {
+    const input = page.getByLabel('Terminal command');
+    await expect(input).toBeFocused();
+    await page.getByRole('button', { name: 'Disable auto-focus' }).click();
+    await expect(page.getByRole('button', { name: 'Enable auto-focus' })).toBeVisible();
+    await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+    await page.keyboard.type('a');
+    await expect(input).not.toBeFocused();
+
+    await page.reload();
+    await expect(page.locator('astro-island')).not.toHaveAttribute('ssr', '');
+    await expect(page.getByRole('button', { name: 'Enable auto-focus' })).toBeVisible();
+    await page.evaluate(() => {
+      const frame = () =>
+        new Promise<void>((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+        );
+      return frame();
+    });
+    await expect(input).not.toBeFocused();
   });
 
   test('keeps essential information and navigation usable without JavaScript', async ({

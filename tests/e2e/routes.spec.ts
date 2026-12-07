@@ -173,10 +173,11 @@ test.describe('Phase 03.2 routes', () => {
     const state = await page.evaluate(() => {
       const layout = document.querySelector<HTMLElement>('.experience-layout');
       const professional = document.querySelector<HTMLElement>('.timeline--professional');
-      const education = document.querySelector<HTMLElement>('.timeline-education');
+      const education = document.querySelector<HTMLElement>('.education-timeline');
       return {
         display: layout ? getComputedStyle(layout).display : null,
         professionalEntries: professional?.querySelectorAll('.timeline-entry').length ?? 0,
+        educationEntries: education?.querySelectorAll('.timeline-education').length ?? 0,
         educationInsideProfessional: Boolean(professional?.querySelector('.timeline-education')),
         educationRails: education?.querySelectorAll('.timeline-entry__rail').length ?? 0,
       };
@@ -184,8 +185,9 @@ test.describe('Phase 03.2 routes', () => {
 
     expect(state.display).toBe('flex');
     expect(state.professionalEntries).toBe(2);
+    expect(state.educationEntries).toBe(2);
     expect(state.educationInsideProfessional).toBe(false);
-    expect(state.educationRails).toBe(0);
+    expect(state.educationRails).toBe(1);
   });
 
   test('about page links only to available routes', async ({ page }) => {
@@ -202,7 +204,7 @@ test.describe('Phase 03.2 routes', () => {
   test('services page lists every service and collaboration step', async ({ page }) => {
     await page.goto('/services');
     await expect(page.locator('.service-detail')).toHaveCount(4);
-    await expect(page.locator('.service-process__step')).toHaveCount(5);
+    await expect(page.locator('.service-timeline__step')).toHaveCount(5);
     await expect(page.locator('.service-cta').getByRole('link')).toHaveAttribute(
       'href',
       '/#contact',

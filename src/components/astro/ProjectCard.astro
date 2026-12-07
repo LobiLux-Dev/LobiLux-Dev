@@ -3,7 +3,7 @@ import type { Locale, ProjectMeta } from '../../data/types';
 import { technologies } from '../../data/technologies';
 import { localizedPath } from '../../i18n/routes';
 import { t, type UIKey } from '../../i18n/ui';
-import { getProjectActions } from '../../lib/projects';
+import { getProjectActions, getProjectCoverMedia } from '../../lib/projects';
 import Icon from '../ui/Icon.astro';
 
 interface Props {
@@ -47,6 +47,12 @@ const localizeHref = (href: string) =>
   href.startsWith('http') ? href : localizedPath(locale, href);
 const catalog = variant === 'catalog';
 const TitleTag = headingLevel;
+const coverMedia = getProjectCoverMedia(project);
+const coverStyle = coverMedia
+  ? `--project-cover-image: url("${coverMedia.src}"); --project-cover-position: ${
+      project.cover.imagePosition ?? 'center'
+    };`
+  : undefined;
 ---
 
 <article
@@ -55,7 +61,11 @@ const TitleTag = headingLevel;
   data-project-card
   data-category={project.category}
 >
-  <div class="project-card__cover">
+  <div
+    class:list={['project-card__cover', coverMedia && 'project-card__cover--image']}
+    style={coverStyle}
+  >
+    {coverMedia && <span class="project-card__cover-scrim" aria-hidden="true" />}
     <div class="project-card__cover-top">
       <span class="project-card__note">{project.cover.note?.[locale]}</span>
     </div>

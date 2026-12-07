@@ -98,22 +98,32 @@ test.describe('visual corrections', () => {
       expectContinuousRail(geometry);
 
       const education = await page.evaluate(() => {
-        const block = document.querySelector<HTMLElement>('.timeline-education');
+        const block = document.querySelector<HTMLElement>('.education-timeline');
         const professional = document.querySelector<HTMLElement>('.timeline--professional');
-        const marker = block?.querySelector<HTMLElement>('.timeline-marker');
+        const markers = [...(block?.querySelectorAll<HTMLElement>('.timeline-marker') ?? [])];
+        const rails = [...(block?.querySelectorAll<HTMLElement>('.timeline-entry__rail') ?? [])];
+        const firstMarker = markers[0]?.getBoundingClientRect();
+        const secondMarker = markers[1]?.getBoundingClientRect();
+        const rail = rails[0]?.getBoundingClientRect();
         return {
           exists: Boolean(block),
-          markerCount: block?.querySelectorAll('.timeline-marker').length ?? 0,
-          markerWidth: marker?.getBoundingClientRect().width ?? null,
-          hasRail: Boolean(block?.querySelector('.timeline-entry__rail')),
-          insideProfessional: Boolean(professional?.querySelector('.timeline-education')),
+          markerCount: markers.length,
+          markerWidth: firstMarker?.width ?? null,
+          railCount: rails.length,
+          railTop: rail?.top ?? null,
+          railBottom: rail?.bottom ?? null,
+          firstMarkerCenter: firstMarker ? firstMarker.top + firstMarker.height / 2 : null,
+          secondMarkerCenter: secondMarker ? secondMarker.top + secondMarker.height / 2 : null,
+          insideProfessional: Boolean(professional?.querySelector('.education-timeline')),
         };
       });
 
       expect(education.exists, `${width}px education block`).toBe(true);
-      expect(education.markerCount).toBe(1);
+      expect(education.markerCount).toBe(2);
       expect(education.markerWidth).toBeCloseTo(14, 0);
-      expect(education.hasRail, 'education is not connected to the rail').toBe(false);
+      expect(education.railCount, 'education has an internal timeline rail').toBe(1);
+      expect(education.railTop).toBeCloseTo(education.firstMarkerCenter as number, 0);
+      expect(education.railBottom).toBeCloseTo(education.secondMarkerCenter as number, 0);
       expect(education.insideProfessional).toBe(false);
     }
   });
@@ -159,13 +169,16 @@ test.describe('visual corrections', () => {
         geometry,
         professionalCount: timeline.querySelectorAll('.timeline-entry').length,
         educationCount: document.querySelectorAll('.timeline-education').length,
+        educationRails: document.querySelectorAll('.education-timeline .timeline-entry__rail')
+          .length,
         educationInsideProfessional: Boolean(timeline.querySelector('.timeline-education')),
       };
     });
 
     expect(result.geometry.length).toBe(4);
     expect(result.professionalCount).toBe(4);
-    expect(result.educationCount).toBe(1);
+    expect(result.educationCount).toBe(2);
+    expect(result.educationRails).toBe(1);
     expect(result.educationInsideProfessional).toBe(false);
     expectContinuousRail(result.geometry);
   });
@@ -177,7 +190,7 @@ test.describe('visual corrections', () => {
     const desktop = await page.evaluate(() => {
       const layout = document.querySelector<HTMLElement>('.experience-layout');
       const professional = document.querySelector<HTMLElement>('.experience-professional');
-      const education = document.querySelector<HTMLElement>('.timeline-education');
+      const education = document.querySelector<HTMLElement>('.experience-education');
       const professionalBox = professional?.getBoundingClientRect();
       const educationBox = education?.getBoundingClientRect();
       return {
@@ -207,7 +220,7 @@ test.describe('visual corrections', () => {
       const stacked = await page.evaluate(() => {
         const layout = document.querySelector<HTMLElement>('.experience-layout');
         const professional = document.querySelector<HTMLElement>('.experience-professional');
-        const education = document.querySelector<HTMLElement>('.timeline-education');
+        const education = document.querySelector<HTMLElement>('.experience-education');
         const lastEntry = document.querySelector<HTMLElement>(
           '.timeline--professional .timeline-entry:last-child',
         );

@@ -101,7 +101,8 @@ export interface Profile {
 - Role: Software Developer (homepage identity line).
 - Current role: Software Development Intern at DISAGS.
 - Education: Computer Systems Engineering, Universidad Politécnica de Aguascalientes, 2023–2027 (Expected), in progress.
-- Location: Aguascalientes, Mexico.
+- Previous education: Technical High School — Programming, CETIS No. 80, 2020–2023, completed.
+- Location: Aguascalientes, Mexico (canonical data only; not shown in the About metadata panel).
 
 **Open:** public email, phone, avatar/photograph, availability wording, exact hero summary approval for Spanish.
 
@@ -266,13 +267,14 @@ export interface Education {
   endYear: number; // 2027
   endExpected: boolean; // true
   status: 'in-progress' | 'completed';
-  location: { city: string; country: string };
+  location?: { city: string; country: string };
   technologyIds: string[];
   visibility: Visibility;
+  order: number; // reverse-chronological display order
 }
 ```
 
-**Confirmed record:**
+**Confirmed records:**
 
 ```ts
 {
@@ -284,16 +286,32 @@ export interface Education {
   endExpected: true,
   status: 'in-progress',
   location: { city: 'Aguascalientes', country: 'Mexico' },
-  visibility: 'public'
+  visibility: 'public',
+  order: 1
 }
 ```
+
+```ts
+{
+  id: 'cetis-80-programming',
+  institution: 'CETIS No. 80',
+  degree: { en: 'Technical High School — Programming', es: 'Bachillerato tecnológico en Programación' },
+  startYear: 2020,
+  endYear: 2023,
+  endExpected: false,
+  status: 'completed',
+  visibility: 'public',
+  order: 2
+}
+```
+
+No certifications, coursework, grades or languages studied are inferred.
 
 ### 2.6 Services
 
 ```ts
 export interface Service {
   id: string; // 'full-stack-web-systems'
-  index: string; // '01'
   title: Localized<string>;
   summary: Localized<string>;
   deliverables: Localized<string[]>;
@@ -355,7 +373,9 @@ export interface ProjectMeta {
     type: ProjectCover;
     word?: string; // 'DISAGS', 'LL'
     note?: Localized<string>;
-    image?: string; // approved asset only
+    image?: string; // approved local asset path
+    mediaId?: string; // approved ProjectMedia id used as the background
+    imagePosition?: string; // CSS background-position, e.g. 'center right'
   };
   technologyIds: string[];
   actions: ProjectAction[];
@@ -374,6 +394,8 @@ export interface ProjectMeta {
 Rules:
 
 - `disags-erp`: employer-authorized high-level case study. Never publish internal URLs, source, credentials, customer data, pricing logic, proprietary business rules, infrastructure details, or unsanitized screenshots. Screenshots require explicit approval and a final confidentiality review.
+- Project cover images use the existing `ProjectMedia` approval model. `cover.mediaId` must reference an `approved: true` item; otherwise the typographic cover is used. No unapproved image, placeholder or invented ERP screenshot may render.
+- `assets/design-only/` contains abstract specimens only; it is never referenced by project data or the production build.
 - Filter categories `academic` and `open-source` exist in the UI; initial data has no such projects, so the empty state is real.
 
 ### 2.8 Experiments (Lab)
@@ -692,21 +714,22 @@ MDX content is trusted local content. Do not render untrusted MDX or raw HTML fr
 
 ## 5. Canonical inventory and provenance
 
-| Record                     | Source               | Status               | Notes                                 |
-| -------------------------- | -------------------- | -------------------- | ------------------------------------- |
-| Profile identity           | Owner brief + design | Confirmed            | José Luis Sánchez Vázquez / LobiLux   |
-| DISAGS internship          | Owner brief + design | Confirmed            | Nov 2024–Present; internal/private    |
-| UPA full-stack role        | Owner brief + design | Confirmed            | Aug–Nov 2024; no invented projects    |
-| UPA education              | Owner brief + design | Confirmed            | 2023–2027 expected, in progress       |
-| Technology catalog         | Owner brief + design | Confirmed            | No proficiency scores                 |
-| Project catalog            | Design + owner brief | Confirmed            | Four projects; statuses honest        |
-| Services                   | Design               | Design-approved      | No pricing/metrics                    |
-| Social links               | Repository + design  | Partial              | GitHub confirmed; LinkedIn/email open |
-| Writing                    | Design               | Placeholder/template | No published articles                 |
-| Lab entries                | Design               | Design-approved      | Exploring/idea; no results            |
-| Résumé details             | Design + owner brief | Partial              | Email/phone open                      |
-| Domain/contact recipient   | None                 | Open                 | Do not invent                         |
-| Company website screenshot | None                 | Not provided         | Do not use                            |
+| Record                     | Source               | Status               | Notes                               |
+| -------------------------- | -------------------- | -------------------- | ----------------------------------- |
+| Profile identity           | Owner brief + design | Confirmed            | José Luis Sánchez Vázquez / LobiLux |
+| DISAGS internship          | Owner brief + design | Confirmed            | Nov 2024–Present; internal/private  |
+| UPA full-stack role        | Owner brief + design | Confirmed            | Aug–Nov 2024; no invented projects  |
+| UPA education              | Owner brief + design | Confirmed            | 2023–2027 expected, in progress     |
+| CETIS education            | Owner brief          | Confirmed            | 2020–2023, completed                |
+| Technology catalog         | Owner brief + design | Confirmed            | No proficiency scores               |
+| Project catalog            | Design + owner brief | Confirmed            | One public project; statuses honest |
+| Services                   | Design               | Design-approved      | No pricing/metrics                  |
+| Social links               | Repository + design  | Confirmed            | GitHub and LinkedIn confirmed       |
+| Writing                    | Design               | Placeholder/template | No published articles               |
+| Lab entries                | Design               | Design-approved      | Exploring/idea; no results          |
+| Résumé details             | Design + owner brief | Partial              | Email/phone open                    |
+| Domain/contact recipient   | None                 | Open                 | Do not invent                       |
+| Company website screenshot | None                 | Not provided         | Do not use                          |
 
 ---
 

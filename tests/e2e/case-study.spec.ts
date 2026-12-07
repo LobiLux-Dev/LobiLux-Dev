@@ -125,11 +125,12 @@ test.describe('DISAGS card actions', () => {
 test.describe('Services process', () => {
   test('uses markers instead of decorative numbering', async ({ page }) => {
     await page.goto('/services');
-    await expect(page.locator('.service-process__marker')).toHaveCount(5);
+    await expect(page.locator('.service-timeline__marker')).toHaveCount(5);
+    await expect(page.locator('.service-timeline__rail')).toHaveCount(4);
     await expect(page.locator('.service-process__number')).toHaveCount(0);
     await expect(page.getByText('Collaboration process')).toBeVisible();
 
-    const processText = await page.locator('.service-process__grid').innerText();
+    const processText = await page.locator('.service-timeline').innerText();
     expect(processText).not.toMatch(/\b0[1-5]\b/);
     for (const stage of ['Understand', 'Define', 'Build', 'Deliver', 'Iterate']) {
       expect(processText).toContain(stage);

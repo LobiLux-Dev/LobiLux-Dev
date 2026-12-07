@@ -267,10 +267,37 @@
 }
 
 .terminal__hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
   margin-top: 8px;
   font-size: 0.6875rem;
   line-height: 1.4;
   color: var(--n-text-3);
+}
+
+.terminal__autofocus-toggle {
+  position: relative;
+  min-height: 24px;
+  color: var(--n-text-3);
+  font-family: var(--font-family-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.03em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.terminal__autofocus-toggle::after {
+  position: absolute;
+  inset: -10px 0;
+  content: '';
+}
+
+.terminal__autofocus-toggle:hover,
+.terminal__autofocus-toggle:focus-visible {
+  color: var(--n-text);
 }
 
 @media (max-width: 639px) {

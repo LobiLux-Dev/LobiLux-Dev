@@ -6,11 +6,13 @@ Persistent instructions for every agent and contributor working in this reposito
 
 **Phase 03.0 — Repository Audit & Technical Architecture is approved.**
 
-**Phase 03.1.1 — Visual Refinement & Interaction Polish is implemented and awaiting owner visual approval.**
+**Phase 03.1, 03.1.1, 03.2 and 03.2.1 are implemented. Phase 03.2.2 functional outcomes are accepted.**
 
-Phase 03.1 delivered the scaffold, design tokens, application shell, canonical data/i18n, homepage, core terminal, tests, CI, and Pencil synchronization. Phase 03.1.1 removed production design annotations, refined the terminal, added LinkedIn, cleaned the footer/contact copy, and synchronized DESIGN.pen. It did not implement secondary pages, the production contact Worker, résumé PDFs, the README generator, or deployment.
+**Phase 03.2.3 — Identity, Interaction & Visual Refinement is implemented and awaiting owner visual approval.**
 
-Do not push to the remote repository, deploy, begin Phase 03.2, or overwrite `README.md` without owner approval.
+Phase 03.2.3 adds CETIS No. 80 technical education, removes About Location metadata, adds desktop terminal initial focus with scoped type-to-focus, replaces the Services collaboration composition with a horizontal/vertical Experience-style timeline, prepares an optional approved image-backed project cover while preserving the typographic fallback, and corrects stale Pencil specifications. It did not start Phase 03.3, the production contact Worker, résumé PDFs, the README generator, or deployment.
+
+Do not push to the remote repository, deploy, begin Phase 03.3, generate résumé PDFs, implement the contact Worker, or overwrite `README.md` without owner approval.
 
 ## Bidirectional Pencil workflow
 
@@ -61,6 +63,8 @@ The owner is **José Luis Sánchez Vázquez** (LobiLux). The visual identity is 
 - All human-readable structured content localized. No machine translation.
 - No invented jobs, dates, metrics, clients, repositories, testimonials, results, or contact details.
 - DISAGS work is confidential. The owner has employer authorization to publish a high-level case study and sanitized screenshots of the internal ERP. Never expose credentials, customer data, pricing logic, proprietary source, internal endpoints, infrastructure details, or unsanitized screenshots.
+- Education includes Universidad Politécnica de Aguascalientes (2023–2027 expected, in progress) followed by CETIS No. 80 technical high school programming (2020–2023, completed). Do not invent certifications, coursework, grades or languages studied.
+- The About metadata panel does not show Location. Keep institution names and legitimate professional experience locations.
 - No secrets in the repository. No production secrets in GitHub Actions logs. Use placeholders in examples.
 - The contact endpoint never persists messages. No message bodies or email addresses in production logs.
 - The terminal is an allowlisted front-end interpreter. It is never required to access essential information.
@@ -161,17 +165,23 @@ Pin versions exactly in `package.json`. Use `bun install --frozen-lockfile` in C
 - Writing and Lab stay out of public navigation until approved publishable content exists.
 - Do not publish draft templates, invented projects, articles, or experiments.
 - Decorative numbering is not part of the public-facing LobiLux visual language. Do not add arbitrary numeric prefixes to projects, service rows, navigation items, interest categories or editorial article headings. Numbers are acceptable only when they communicate meaningful information such as dates, actual quantities, code line numbers or functional sequential instructions. Preserve meaningful technical metadata and internal design/engineering identifiers.
+- The Services collaboration process reuses the Experience timeline language: 14px circular markers, 2px rail, orange accent, no cards, arrows, badges or active stage. Use one horizontal rail on desktop and a vertical rail on tablet/mobile; end the rail at the final stage.
+- Project covers are typographic by default. An image-backed cover is allowed only through an approved `ProjectMedia` entry referenced by `cover.mediaId`; an unapproved or missing asset must fall back to the typographic cover. Keep the dark directional scrim, stable dimensions, no CLS, and no fabricated ERP screenshot, stock image, device frame, neon effect or heavy blur.
+- `assets/design-only/` contains specimens only. Never reference it from canonical project data or the production build.
 
 ## Terminal rules
 
 - Allowlisted command registry only. No shell, no network, no filesystem, no `eval`.
 - Commands read canonical data and return localized, bounded output.
 - Initial fastfetch content is server-rendered. No typing animation gate.
-- Keyboard: Enter, Tab (optional autocomplete), ↑/↓ history, Ctrl+L clear, Escape dismiss.
-- `aria-live="polite"` for results; focus is never trapped except inside an open autocomplete list.
-- Implement only commands justified by the approved final design and current scope.
+- Keyboard: Enter, ↑/↓ history, Ctrl+L clear, Escape dismiss. Tab is not intercepted and must leave the terminal.
+- Eligible desktop homepage visits focus the real input after hydration with `preventScroll`. Neutral printable typing may focus the terminal only while the hero is visible and no interactive control is active. Do not override direct hashes, restored scroll, reloads or history restoration.
+- Never intercept typing in inputs, textareas, selects, contenteditable elements, buttons or links; never intercept browser/OS shortcuts, Space, Tab or navigation keys; respect IME composition. Escape blurs and dismissed focus is not recaptured until deliberate reactivation.
+- Mobile never autofocuses or opens the virtual keyboard. Preserve explicit tap-to-focus and command shortcuts. Provide a persistent, discoverable auto-focus toggle.
+- `aria-live="polite"` for results; focus is never trapped. Preserve the skip link, logical Tab order and visible focus ring.
+- Implement only commands justified by the approved final design and current scope. No autocomplete list is implemented in Phase 03.2.3.
 - A résumé-related command must never point to a nonexistent file or redirect misleadingly to Contact. Defer it until the PDF exists, or return an honest unavailable message.
-- Easter eggs and advanced autocomplete are optional and must remain safe and localized.
+- Easter eggs remain optional and must stay safe and localized.
 
 ## Contact and security rules
 
@@ -210,8 +220,8 @@ Pin versions exactly in `package.json`. Use `bun install --frozen-lockfile` in C
 
 ## Testing and quality gates
 
-- Unit: data integrity, references, locale parity, terminal registry, contact validation, README generator.
-- E2E: navigation, language switch, terminal keyboard, 320px overflow, reduced motion, Escape/focus restoration, both locales.
+- Unit: data integrity, references, locale parity, education ordering, approved cover media, terminal registry, contact validation, README generator.
+- E2E: navigation, language switch, terminal keyboard, terminal initial focus/type-to-focus/dismissal/no-JS/mobile behavior, 320px overflow, reduced motion, Escape/focus restoration, About metadata, collaboration timeline, project-cover fallback, both locales.
 - Visual: Playwright at 1920/1440/1366/1280/834/390/320 in English and Spanish; compare with Pencil.
 - Accessibility: axe scans on all implemented routes at 320/390/834/1440; manual keyboard walkthrough.
 - Lighthouse targets: Performance 95+, Accessibility 95+, LCP ≤ 2.5 s, CLS ≤ 0.1, INP ≤ 200 ms.

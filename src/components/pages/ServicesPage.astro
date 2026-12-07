@@ -84,12 +84,17 @@ const steps = [
         <h2 class="page-subhead" id="service-process-title">
           {t(locale, 'services.collaboration')}
         </h2>
-        <ol class="service-process__grid">
-          {steps.map((step) => (
-            <li class="service-process__step">
-              <span class="service-process__marker" aria-hidden="true" />
-              <h3 class="service-process__title">{step.title}</h3>
-              <p class="service-process__description">{step.description}</p>
+        <ol class="service-timeline">
+          {steps.map((step, index) => (
+            <li class="service-timeline__step">
+              {index < steps.length - 1 && (
+                <span class="service-timeline__rail" aria-hidden="true" />
+              )}
+              <span class="service-timeline__marker" aria-hidden="true" />
+              <div class="service-timeline__body">
+                <h3 class="service-timeline__title">{step.title}</h3>
+                <p class="service-timeline__description">{step.description}</p>
+              </div>
             </li>
           ))}
         </ol>

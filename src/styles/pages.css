@@ -424,37 +424,58 @@
   margin-top: 64px;
 }
 
-.service-process__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0 24px;
-  margin-top: 16px;
+.service-timeline {
+  --service-marker-size: 14px;
+  --service-marker-center: 7px;
+  --service-gap: 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--service-gap);
+  margin-top: 24px;
+  padding: 0;
   list-style: none;
 }
 
-.service-process__step {
-  padding-block: 16px;
-  border-top: 1px solid var(--n-border);
+.service-timeline__step {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--service-marker-size) minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: start;
 }
 
-.service-process__marker {
-  display: block;
-  width: 6px;
-  height: 6px;
-  margin-bottom: 12px;
+.service-timeline__rail {
+  position: absolute;
+  top: var(--service-marker-center);
+  bottom: calc(-1 * (var(--service-gap) + var(--service-marker-center)));
+  left: 6px;
+  width: 2px;
+  background: var(--n-border-strong);
+}
+
+.service-timeline__marker {
+  z-index: 1;
+  width: var(--service-marker-size);
+  height: var(--service-marker-size);
+  border: 2px solid var(--n-accent);
   border-radius: 50%;
-  background: var(--n-accent);
+  background: var(--n-canvas);
 }
 
-.service-process__title {
-  margin-top: 0;
+.service-timeline__body {
+  min-width: 0;
+}
+
+.service-timeline__title {
   font-family: var(--font-family-display);
   font-size: 1.125rem;
   font-weight: 500;
+  line-height: 1.2;
   color: var(--n-text);
 }
 
-.service-process__description {
+.service-timeline__description {
   margin-top: 6px;
   color: var(--n-text-3);
   font-size: 0.875rem;
@@ -482,12 +503,6 @@
   color: var(--n-text);
 }
 
-@media (min-width: 640px) {
-  .service-process__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 @media (min-width: 1024px) {
   .service-detail {
     grid-template-columns: minmax(0, 1fr) 230px 230px;
@@ -496,8 +511,29 @@
     padding-block: 24px;
   }
 
-  .service-process__grid {
+  .service-timeline {
+    --service-gap: 24px;
+    display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--service-gap);
+  }
+
+  .service-timeline__step {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .service-timeline__rail {
+    top: var(--service-marker-center);
+    bottom: auto;
+    left: var(--service-marker-center);
+    width: calc(100% + var(--service-gap));
+    height: 2px;
+  }
+
+  .service-timeline__marker {
+    margin-bottom: 20px;
   }
 }
 

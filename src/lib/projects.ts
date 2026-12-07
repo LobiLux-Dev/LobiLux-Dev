@@ -81,6 +81,11 @@ export function getApprovedProjectMedia(project: ProjectMeta): ProjectMedia[] {
     .sort((a, b) => a.order - b.order);
 }
 
+export function getProjectCoverMedia(project: ProjectMeta): ProjectMedia | undefined {
+  if (!project.cover.mediaId) return undefined;
+  return getApprovedProjectMedia(project).find((media) => media.id === project.cover.mediaId);
+}
+
 export interface CaseStudyEntryLike {
   id: string;
   data: { draft: boolean };
