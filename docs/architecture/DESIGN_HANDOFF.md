@@ -122,6 +122,16 @@ What it is not:
 - Contact CTA is LinkedIn primary, GitHub secondary; no contact-form status copy.
 - `DESIGN.pen` is synchronized and saved. Secondary-page compositions remain future work.
 
+## 2.2 Public numbering rule
+
+Decorative numbering is not part of the public-facing LobiLux visual language.
+
+- Do not add arbitrary numeric prefixes to project cards, service rows, navigation items, interest categories or editorial article headings.
+- Use section comments such as `// context`, `// services` or `// technical_decisions` instead.
+- Numbers are acceptable only when they communicate meaningful information: dates, actual quantities, code line numbers, or functional sequential instructions.
+- Do not remove internal design frame identifiers or useful engineering documentation numbering.
+- Preserve meaningful technical metadata.
+
 ## 3. Design tokens
 
 ### 3.1 Color
@@ -547,8 +557,7 @@ Order: Nav → Hero → Projects → Tech Stack → Experience → Services → 
 
 - `// projects`, `Built, explored, documented.`
 - Lede: private work labeled; no fictional links/metrics.
-- Filters: All, Professional, Personal, Academic, Open source.
-- 4 cards; empty state.
+- One public project (DISAGS); single-project wide card; no filters or empty-state placeholder.
 - Footer.
 
 ### 6.5 Case study
@@ -556,18 +565,19 @@ Order: Nav → Hero → Projects → Tech Stack → Experience → Services → 
 - `// case study / disags-erp`, `DISAGS ERP`.
 - Lede.
 - Metadata: Role, Status, Stack, Scope.
-- Contents: 01 Context, 02 Constraints, 03 Responsibilities, 04 Technical decisions, 05 Architecture, 06 Selected modules, 07 Interfaces, 08 Challenges & lessons, 09 Status, 10 Related.
-- Sections; architecture diagram (Client React/TypeScript/Apollo → API NestJS/GraphQL → Auth RBAC → Data PostgreSQL → SAP Business One).
-- **[Defect]** Body headings jump from 06 to 09, missing 07 Interfaces and 08; contents list says 10 items but body has 11; tablet diagram omits SAP. Fix in implementation.
-- No private details. Owner/employer approval required.
+- Contents navigation without decorative numbering; sticky on desktop, compact collapsible index on mobile; active section uses `aria-current="location"`.
+- Section comments: `// context`, `// constraints`, `// responsibilities`, `// technical_decisions`, `// architecture`, `// modules`, `// interfaces`, `// challenges_lessons`, `// status`, `// related`.
+- Architecture diagram: Client React/TypeScript/Apollo → API NestJS/GraphQL → Hybrid authorization (RBAC + PBAC) → PostgreSQL → external SAP Business One.
+- Authorization is a backend responsibility, not a separate deployed service.
+- No private details. Employer-authorized high-level content only.
 
 ### 6.6 Services
 
 - `// services`, `Turning problems into solutions.`
 - Lede.
 - 4 service rows with deliverables/good fit.
-- `COLLABORATION / 05 STEPS`: Understand, Define, Build, Deliver, Iterate.
-- CTA `Have a problem worth solving? Start an inquiry`.
+- `COLLABORATION PROCESS`: Understand → Define → Build → Deliver → Iterate. No decorative numbering; subtle connected rules and dot markers.
+- CTA `Have a problem worth solving? Start a conversation`.
 - Footer.
 
 ### 6.7 Writing

@@ -2,6 +2,7 @@
 
 **Status:** Implemented. Awaiting owner visual and confidentiality review.
 **Date:** 2026-12-07
+**Refined by Phase 03.2.2:** case-study navigation, hybrid authorization wording, decorative numbering removal and service process markers. See `PHASE_03.2.2_REPORT.md`.
 **Repository:** `LobiLux-Dev/LobiLux-Dev`
 **Branch:** `main` (no push, no deployment)
 

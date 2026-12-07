@@ -155,7 +155,7 @@ test.describe('Phase 03.2 routes', () => {
       const response = await page.goto(path);
       expect(response?.status()).toBe(200);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
-      await expect(page.locator('.case-study-contents a')).toHaveCount(10);
+      await expect(page.locator('.case-study-nav__desktop a')).toHaveCount(10);
       await expect(page.locator('.architecture-diagram')).toHaveCount(1);
       await expect(page.locator('.case-study-media')).toHaveCount(0);
       await expect(page.locator('body')).toContainText(

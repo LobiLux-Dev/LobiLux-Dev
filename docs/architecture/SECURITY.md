@@ -193,6 +193,7 @@ Employer authorization permits a high-level public case study and sanitized ERP 
 - High-level responsibilities and technologies.
 - High-level architecture diagram.
 - The fact that the ERP is internal/private.
+- The high-level fact that authorization is hybrid: RBAC, grouped PBAC policies and employee-level overrides.
 - Explicitly approved, sanitized screenshots from a real demonstration environment.
 
 Never publish:

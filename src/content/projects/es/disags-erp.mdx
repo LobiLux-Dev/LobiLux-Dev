@@ -5,25 +5,33 @@ scope: 'Catálogo · cotizaciones · autorización · integración'
 
 import ArchitectureDiagram from '../../../components/mdx/ArchitectureDiagram.astro';
 
+<p class="case-study-comment">// contexto</p>
+
 ## Contexto
 
-La plataforma comenzó con un problema práctico: los datos de catálogo, las cotizaciones y las aprobaciones estaban repartidos entre hojas de cálculo y pasos desconectados. El objetivo era un solo flujo interno con una fuente de verdad clara.
+La plataforma comenzó con un problema práctico: los datos de catálogo y las cotizaciones estaban repartidos entre hojas de cálculo y pasos desconectados. El objetivo era un solo flujo interno con una fuente de verdad clara.
 
 DISAGS ERP vive en el límite entre una aplicación web moderna y SAP Business One. Ese límite define qué posee la interfaz, qué posee el ERP y cómo ambos se mantienen comprensibles.
+
+<p class="case-study-comment">// restricciones</p>
 
 ## Restricciones
 
 - Los datos comerciales sensibles requerían límites de acceso cuidados.
+- Autorización híbrida que combina el control de acceso basado en roles (RBAC), políticas de autorización agrupadas (PBAC) y permisos granulares a nivel de empleado.
 - SAP Business One es un sistema externo con sus propias reglas y latencia.
-- La autorización por roles abarca catálogo, cotizaciones y aprobaciones.
 - Los flujos operativos no pueden detenerse mientras la plataforma cambia.
+
+<p class="case-study-comment">// responsabilidades</p>
 
 ## Responsabilidades
 
 - Flujos de catálogo y cotización, desde la interfaz hasta la persistencia.
 - Un límite GraphQL tipado entre el cliente y los servicios backend.
-- Comportamiento por roles e integración con SAP Business One.
+- Comportamiento de autorización híbrida e integración con SAP Business One.
 - Servicios contenedorizados con PostgreSQL y Docker.
+
+<p class="case-study-comment">// decisiones_tecnicas</p>
 
 ## Decisiones técnicas
 
@@ -31,44 +39,58 @@ DISAGS ERP vive en el límite entre una aplicación web moderna y SAP Business O
 
 Un contrato para el cliente y los servicios; el esquema es visible en el borde. Compromiso: más trabajo inicial de esquema y resolvers que deben mantenerse honestos.
 
-### Autorización en la capa de API
+### Autorización híbrida en la capa de API
 
-Los permisos se aplican donde los datos salen del sistema, no solo en la interfaz. Compromiso: la complejidad de las políticas se mueve al backend.
+La autorización combina RBAC, políticas PBAC agrupadas y permisos granulares a nivel de empleado. Las decisiones se aplican donde los datos salen del sistema, no solo en la interfaz. La autorización sigue siendo una responsabilidad del backend. Compromiso: la complejidad de las políticas se mueve al backend.
 
 ### SAP como fuente externa de verdad
 
 Mantener explícitas las reglas del ERP en lugar de duplicarlas en silencio. Compromiso: el mapeo y el manejo de fallas se vuelven preocupaciones de primer nivel.
 
+<p class="case-study-comment">// arquitectura</p>
+
 ## Arquitectura
 
 <ArchitectureDiagram locale="es" />
 
+La autorización es una responsabilidad del backend. No es un servicio desplegado por separado.
+
+<p class="case-study-comment">// modulos</p>
+
 ## Módulos seleccionados
 
 - **Catálogo:** productos, categorías y los datos de los que depende el flujo de cotización.
-- **Cotizaciones:** estados de borrador, revisión y aprobación con historial visible.
-- **Acceso:** roles y permisos aplicados en el límite de la API.
+- **Cotizaciones:** preparación de cotizaciones y los datos de los que depende.
+- **Acceso:** roles, políticas agrupadas y permisos a nivel de empleado aplicados en el límite de la API.
+
+<p class="case-study-comment">// interfaces</p>
 
 ## Interfaces
 
-El cliente expone vistas de gestión de catálogo, preparación de cotizaciones y aprobación. Cada interfaz lee del mismo límite de API y respeta los permisos que devuelve el backend.
+El cliente expone vistas de gestión de catálogo y preparación de cotizaciones. Cada interfaz lee del mismo límite de API y respeta la decisión de autorización híbrida que devuelve el backend.
 
 El ERP sigue siendo un sistema separado. La aplicación se integra con SAP Business One; no lo reemplaza ni lo reimplementa.
+
+<p class="case-study-comment">// retos_aprendizajes</p>
 
 ## Retos y aprendizajes
 
 - Mapear datos de SAP sin filtrar su forma hacia la interfaz.
-- Mantener la autorización consistente entre resolvers.
+- Mantener la autorización híbrida consistente entre resolvers.
 - Hacer visibles las fallas sin exponer detalles internos.
 - Un límite es una decisión de producto, no solo técnica.
 - La claridad del esquema evita el acoplamiento accidental.
 - Los ejemplos de alto nivel son mejores que la telemetría ficticia.
+
+<p class="case-study-comment">// estado</p>
 
 ## Estado
 
 La plataforma es interna a su organización. El estado y el alcance pertenecen a la organización.
 
 Este caso de estudio es intencionalmente de alto nivel. Excluye datos de clientes, reglas de precios, endpoints internos y lógica de negocio propietaria.
+
+<p class="case-study-comment">// relacionado</p>
 
 ## Relacionado
 

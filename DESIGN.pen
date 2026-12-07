@@ -34191,42 +34191,14 @@
                                   "id": "zPqb3",
                                   "name": "Line",
                                   "width": "fill_container",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "yBxl6",
-                                      "name": "Text",
-                                      "fill": "$n-text-2",
-                                      "textGrowth": "fixed-width",
-                                      "width": "fill_container",
-                                      "content": "ESP32 sensor      exploring",
-                                      "lineHeight": 1.55,
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
+                                  "height": "fit_content(12)"
                                 },
                                 {
                                   "type": "frame",
                                   "id": "QBAp2",
                                   "name": "Line",
                                   "width": "fill_container",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "CRnVf",
-                                      "name": "Text",
-                                      "fill": "$n-text-2",
-                                      "textGrowth": "fixed-width",
-                                      "width": "fill_container",
-                                      "content": "interface lab     exploring",
-                                      "lineHeight": 1.55,
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
+                                  "height": "fit_content(12)"
                                 },
                                 {
                                   "type": "frame",
@@ -34261,7 +34233,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "no public repository links yet",
+                                      "content": "private source · documented case study",
                                       "lineHeight": 1.55,
                                       "fontFamily": "$n-mono",
                                       "fontSize": 8,
@@ -34541,7 +34513,7 @@
                                       "fill": "$n-text-2",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "github     not public",
+                                      "content": "github     https://github.com/LobiLux-Dev",
                                       "lineHeight": 1.55,
                                       "fontFamily": "$n-mono",
                                       "fontSize": 8,
@@ -34562,7 +34534,7 @@
                                       "fill": "$n-text-2",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "linkedin   not public",
+                                      "content": "linkedin   https://www.linkedin.com/in/luis-sanchez-vazquez/",
                                       "lineHeight": 1.55,
                                       "fontFamily": "$n-mono",
                                       "fontSize": 8,
@@ -34603,7 +34575,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Email · GitHub · LinkedIn",
+                                      "content": "LinkedIn · GitHub",
                                       "lineHeight": 1.55,
                                       "fontFamily": "$n-mono",
                                       "fontSize": 8,
@@ -36312,19 +36284,6 @@
                             },
                             {
                               "type": "text",
-                              "id": "mhQQo",
-                              "name": "Line",
-                              "fill": "$n-text-2",
-                              "textGrowth": "fixed-width",
-                              "width": "fill_container",
-                              "content": "OS          Arch Linux · Zed",
-                              "lineHeight": 1.5,
-                              "fontFamily": "$n-mono",
-                              "fontSize": 8.5,
-                              "fontWeight": "normal"
-                            },
-                            {
-                              "type": "text",
                               "id": "orDXi",
                               "name": "Line",
                               "fill": "$n-text-2",
@@ -37365,17 +37324,6 @@
                             },
                             {
                               "type": "text",
-                              "id": "sprtb",
-                              "name": "L3",
-                              "fill": "$n-text-2",
-                              "content": "OS     Arch Linux · Zed",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 7.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "ke10M",
                               "name": "L4",
                               "fill": "$n-text-2",
@@ -37857,7 +37805,7 @@
                           "fill": "$n-text-2",
                           "textGrowth": "fixed-width",
                           "width": "fill_container",
-                          "content": "List public routes: about, projects, experience, services, writing, uses, lab, contact.",
+                          "content": "List public routes: about, projects, experience, services, contact.",
                           "fontFamily": "$n-body",
                           "fontSize": 10,
                           "fontWeight": "normal"
@@ -48947,17 +48895,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "PCIVe",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "01",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "y7O3k",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -48979,17 +48916,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "ioEIw",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "02",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "rLcn0",
@@ -49015,17 +48941,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "mBnm5",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "03",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "WiS8s",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -49047,17 +48962,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "lcQzg",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "04",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "tHKO8",
@@ -49083,24 +48987,21 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "s13AvC",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "05",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "iUAYU",
                               "name": "T",
-                              "fill": "$n-text-2",
+                              "fill": "#FF936B",
                               "content": "Architecture",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "K3BIPE",
+                              "name": "Active Marker",
+                              "fill": "#FF6B35",
+                              "width": 2,
+                              "height": 14
                             }
                           ]
                         },
@@ -49115,17 +49016,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "pUFLr",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "06",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "L36Wsz",
@@ -49151,17 +49041,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "sr4Gb",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "07",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "oxQEp",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -49183,17 +49062,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "v7ulMJ",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "08",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "S9wvKr",
@@ -49219,17 +49087,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "Z2z10",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "09",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "eQH80",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -49251,17 +49108,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "JrsqF",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "10",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "KXS4v",
@@ -49307,7 +49153,7 @@
                               "id": "RwCsE",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "01 / CONTEXT",
+                              "content": "// context",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -49333,7 +49179,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "The platform began with a practical problem: catalog data, quotations and approvals were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.",
+                              "content": "The platform began with a practical problem: catalog data and quotations were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.",
                               "lineHeight": 1.7,
                               "fontFamily": "$n-body",
                               "fontSize": 13,
@@ -49377,7 +49223,7 @@
                               "id": "iY2uS",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "02 / CONSTRAINTS",
+                              "content": "// constraints",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -49490,7 +49336,7 @@
                                   "fill": "$n-text-2",
                                   "textGrowth": "fixed-width",
                                   "width": "fill_container",
-                                  "content": "Role-based authorization across catalog, quoting and approvals.",
+                                  "content": "Hybrid authorization combining role-based access control (RBAC), grouped authorization policies (PBAC) and employee-level permission overrides.",
                                   "lineHeight": 1.55,
                                   "fontFamily": "$n-body",
                                   "fontSize": 12,
@@ -49557,7 +49403,7 @@
                               "id": "NE5r7",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "03 / RESPONSIBILITIES",
+                              "content": "// responsibilities",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -49670,7 +49516,7 @@
                                   "fill": "$n-text-2",
                                   "textGrowth": "fixed-width",
                                   "width": "fill_container",
-                                  "content": "Role-aware behavior and integration work with SAP Business One.",
+                                  "content": "Hybrid authorization behavior and integration work with SAP Business One.",
                                   "lineHeight": 1.55,
                                   "fontFamily": "$n-body",
                                   "fontSize": 12,
@@ -49748,7 +49594,7 @@
                               "id": "W1aMg",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "04 / DECISIONS",
+                              "content": "// technical_decisions",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -49782,19 +49628,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "QtO02",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "A",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "frame",
                                   "id": "MgxNy",
@@ -49856,19 +49689,6 @@
                               ],
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "N7NT7",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "B",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
                                   "type": "frame",
                                   "id": "YWVDr",
                                   "name": "T",
@@ -49881,7 +49701,7 @@
                                       "id": "iaSr4",
                                       "name": "T",
                                       "fill": "$n-text",
-                                      "content": "Authorization at the API layer",
+                                      "content": "Hybrid authorization at the API layer",
                                       "fontFamily": "$n-body",
                                       "fontSize": 12,
                                       "fontWeight": "normal"
@@ -49891,7 +49711,7 @@
                                       "id": "C6asD5",
                                       "name": "W",
                                       "fill": "$n-text-2",
-                                      "content": "Permissions are enforced where data leaves the system, not only in the UI.",
+                                      "content": "Authorization combines RBAC, grouped PBAC policies and employee-level permission overrides. Decisions are enforced where data leaves the system, not only in the UI. Authorization remains a backend responsibility.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -49928,19 +49748,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "uU1Jw",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "C",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "frame",
                                   "id": "W8o1j4",
@@ -50011,7 +49818,7 @@
                               "id": "x5x5Sp",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "05 / ARCHITECTURE",
+                              "content": "// architecture",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -50150,7 +49957,7 @@
                                       "id": "n0VPi",
                                       "name": "T",
                                       "fill": "$n-accent-text",
-                                      "content": "AUTH",
+                                      "content": "AUTHORIZATION",
                                       "fontFamily": "$n-mono",
                                       "fontSize": 7,
                                       "fontWeight": "normal",
@@ -50161,7 +49968,7 @@
                                       "id": "c5MiOO",
                                       "name": "S",
                                       "fill": "$n-text-2",
-                                      "content": "RBAC policies",
+                                      "content": "Hybrid · RBAC + PBAC",
                                       "fontFamily": "$n-body",
                                       "fontSize": 9,
                                       "fontWeight": "normal"
@@ -50331,7 +50138,7 @@
                               "id": "U4Gyb",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "06 / MODULES",
+                              "content": "// modules",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -50436,7 +50243,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Draft, review and approval states with a visible history.",
+                                      "content": "Quotation preparation and the data it depends on.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -50480,7 +50287,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Roles and permissions applied at the API boundary.",
+                                      "content": "Roles, grouped policies and employee-level overrides at the API boundary.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -50515,7 +50322,7 @@
                               "id": "MLb5t",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "07 / INTERFACES",
+                              "content": "// interfaces",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -50541,7 +50348,7 @@
                               "fill": "$n-text-3",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.",
+                              "content": "The client exposes catalog management and quotation preparation views. Each interface reads from the same API boundary and respects the hybrid authorization decision returned by the backend.",
                               "lineHeight": 1.6,
                               "fontFamily": "$n-body",
                               "fontSize": 9.5,
@@ -50572,7 +50379,7 @@
                               "id": "BoApi",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "08 / CHALLENGES & LESSONS",
+                              "content": "// challenges_lessons",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -50637,7 +50444,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "— Keeping authorization consistent across resolvers.",
+                                      "content": "— Keeping hybrid authorization consistent across resolvers.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -50745,7 +50552,7 @@
                               "id": "iApb9",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "09 / STATUS",
+                              "content": "// status",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -50802,7 +50609,7 @@
                               "id": "ZVa2Q",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "10 / RELATED",
+                              "content": "// related",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -51676,17 +51483,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "rVOR8",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "01",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "rCSR1",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -51708,17 +51504,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "J0CKI",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "02",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "wdftS",
@@ -51744,17 +51529,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "wn9IO",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "03",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "MvC5f",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -51776,17 +51550,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "h3V1t",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "04",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "Iijok",
@@ -51812,17 +51575,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "h8O4l",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "05",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "W6PP3K",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -51844,17 +51596,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "qcbnX",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "06",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "NVXuQ",
@@ -51880,24 +51621,21 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "J7EkyN",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "07",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "h3rL9",
                               "name": "T",
-                              "fill": "$n-text-2",
+                              "fill": "#FF936B",
                               "content": "Interfaces",
                               "fontFamily": "$n-body",
                               "fontSize": 9,
                               "fontWeight": "normal"
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "HM4Hl",
+                              "name": "Active Marker",
+                              "fill": "#FF6B35",
+                              "width": 2,
+                              "height": 14
                             }
                           ]
                         },
@@ -51912,17 +51650,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "uzr8E",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "08",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "xUW7g",
@@ -51948,17 +51675,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "xmEMJ",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "09",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
-                            {
-                              "type": "text",
                               "id": "qHZ0c",
                               "name": "T",
                               "fill": "$n-text-2",
@@ -51980,17 +51696,6 @@
                             0
                           ],
                           "children": [
-                            {
-                              "type": "text",
-                              "id": "R5RtSa",
-                              "name": "N",
-                              "fill": "$n-text-3",
-                              "content": "10",
-                              "fontFamily": "$n-mono",
-                              "fontSize": 6.5,
-                              "fontWeight": "normal",
-                              "letterSpacing": 0.3
-                            },
                             {
                               "type": "text",
                               "id": "R2dchl",
@@ -52036,7 +51741,7 @@
                               "id": "q3CRNs",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "01 / CONTEXT",
+                              "content": "// context",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52062,7 +51767,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "The platform began with a practical problem: catalog data, quotations and approvals were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.",
+                              "content": "The platform began with a practical problem: catalog data and quotations were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.",
                               "lineHeight": 1.7,
                               "fontFamily": "$n-body",
                               "fontSize": 13,
@@ -52106,7 +51811,7 @@
                               "id": "tklvu",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "02 / CONSTRAINTS",
+                              "content": "// constraints",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52219,7 +51924,7 @@
                                   "fill": "$n-text-2",
                                   "textGrowth": "fixed-width",
                                   "width": "fill_container",
-                                  "content": "Role-based authorization across catalog, quoting and approvals.",
+                                  "content": "Hybrid authorization combining role-based access control (RBAC), grouped authorization policies (PBAC) and employee-level permission overrides.",
                                   "lineHeight": 1.55,
                                   "fontFamily": "$n-body",
                                   "fontSize": 12,
@@ -52286,7 +51991,7 @@
                               "id": "nUAkW",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "03 / RESPONSIBILITIES",
+                              "content": "// responsibilities",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52399,7 +52104,7 @@
                                   "fill": "$n-text-2",
                                   "textGrowth": "fixed-width",
                                   "width": "fill_container",
-                                  "content": "Role-aware behavior and integration work with SAP Business One.",
+                                  "content": "Hybrid authorization behavior and integration work with SAP Business One.",
                                   "lineHeight": 1.55,
                                   "fontFamily": "$n-body",
                                   "fontSize": 12,
@@ -52477,7 +52182,7 @@
                               "id": "GoTnW",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "04 / DECISIONS",
+                              "content": "// technical_decisions",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52511,19 +52216,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "Bygsz",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "A",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "frame",
                                   "id": "fXhDg",
@@ -52585,19 +52277,6 @@
                               ],
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "rPkxA",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "B",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
                                   "type": "frame",
                                   "id": "PC9Ls",
                                   "name": "T",
@@ -52610,7 +52289,7 @@
                                       "id": "ttYBM",
                                       "name": "T",
                                       "fill": "$n-text",
-                                      "content": "Authorization at the API layer",
+                                      "content": "Hybrid authorization at the API layer",
                                       "fontFamily": "$n-body",
                                       "fontSize": 12,
                                       "fontWeight": "normal"
@@ -52620,7 +52299,7 @@
                                       "id": "U2Gzf",
                                       "name": "W",
                                       "fill": "$n-text-2",
-                                      "content": "Permissions are enforced where data leaves the system, not only in the UI.",
+                                      "content": "Authorization combines RBAC, grouped PBAC policies and employee-level permission overrides. Decisions are enforced where data leaves the system, not only in the UI. Authorization remains a backend responsibility.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -52657,19 +52336,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "swjSy",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "C",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "frame",
                                   "id": "H7np0",
@@ -52740,7 +52406,7 @@
                               "id": "s3Ro8l",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "05 / ARCHITECTURE",
+                              "content": "// architecture",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -52879,7 +52545,7 @@
                                       "id": "P0Beee",
                                       "name": "T",
                                       "fill": "$n-accent-text",
-                                      "content": "AUTH",
+                                      "content": "AUTHORIZATION",
                                       "fontFamily": "$n-mono",
                                       "fontSize": 7,
                                       "fontWeight": "normal",
@@ -52890,7 +52556,7 @@
                                       "id": "bcHfk",
                                       "name": "S",
                                       "fill": "$n-text-2",
-                                      "content": "RBAC policies",
+                                      "content": "Hybrid · RBAC + PBAC",
                                       "fontFamily": "$n-body",
                                       "fontSize": 9,
                                       "fontWeight": "normal"
@@ -53060,7 +52726,7 @@
                               "id": "n0SJn",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "06 / MODULES",
+                              "content": "// modules",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -53165,7 +52831,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Draft, review and approval states with a visible history.",
+                                      "content": "Quotation preparation and the data it depends on.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -53209,7 +52875,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Roles and permissions applied at the API boundary.",
+                                      "content": "Roles, grouped policies and employee-level overrides at the API boundary.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -53244,7 +52910,7 @@
                               "id": "FgNH2",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "07 / INTERFACES",
+                              "content": "// interfaces",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -53270,7 +52936,7 @@
                               "fill": "$n-text-3",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.",
+                              "content": "The client exposes catalog management and quotation preparation views. Each interface reads from the same API boundary and respects the hybrid authorization decision returned by the backend.",
                               "lineHeight": 1.6,
                               "fontFamily": "$n-body",
                               "fontSize": 9.5,
@@ -53301,7 +52967,7 @@
                               "id": "VxynU",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "08 / CHALLENGES & LESSONS",
+                              "content": "// challenges_lessons",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -53366,7 +53032,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "— Keeping authorization consistent across resolvers.",
+                                      "content": "— Keeping hybrid authorization consistent across resolvers.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -53474,7 +53140,7 @@
                               "id": "m6lRG",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "09 / STATUS",
+                              "content": "// status",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -53531,7 +53197,7 @@
                               "id": "CLxTa",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "10 / RELATED",
+                              "content": "// related",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -54218,373 +53884,46 @@
                       "id": "jXPFc",
                       "name": "TOC",
                       "width": "fill_container",
-                      "layout": "vertical",
-                      "gap": 6,
+                      "height": 44,
+                      "stroke": "#292929",
+                      "strokeWidth": {
+                        "top": 1,
+                        "bottom": 1
+                      },
+                      "gap": 12,
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
                       "children": [
                         {
                           "type": "text",
                           "id": "Cwktj",
                           "name": "L",
-                          "fill": "$n-accent-text",
+                          "fill": "#FF936B",
                           "content": "CONTENTS",
-                          "fontFamily": "$n-mono",
+                          "fontFamily": "JetBrains Mono",
                           "fontSize": 7,
                           "fontWeight": "normal",
                           "letterSpacing": 0.4
                         },
                         {
-                          "type": "frame",
-                          "id": "ZULZp",
-                          "name": "Grid",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "Fj268",
-                              "name": "Row",
-                              "width": "fill_container",
-                              "gap": 12,
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "MmD99",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "ihhg5",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "01",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "r5VBOX",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Context",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "fAiW6",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "luQ4i",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "02",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "Y6GQt",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Constraints",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "YiwPy",
-                              "name": "Row",
-                              "width": "fill_container",
-                              "gap": 12,
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "EhWWd",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "v8uRL9",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "03",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "U2xB1N",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Responsibilities",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "NINEU",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "RPs0u",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "04",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "mJvxS",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Technical decisions",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "xh4fi",
-                              "name": "Row",
-                              "width": "fill_container",
-                              "gap": 12,
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "X1fpw",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "lg3IG",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "05",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "g0ggcu",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Architecture",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "rpfWo",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "C9llm",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "06",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "nZBtd",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Selected modules",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "o5jxue",
-                              "name": "Row",
-                              "width": "fill_container",
-                              "gap": 12,
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "Y5ojgm",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "LG1n6",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "07",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "BUu2n",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Interfaces",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "aeewf",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "NRzy5",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "08",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "m5eCAp",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Challenges & lessons",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "dDFuj",
-                              "name": "Row",
-                              "width": "fill_container",
-                              "gap": 12,
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "XAO6l",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "m2YjA",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "09",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "opPC7",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Status",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "d98ml",
-                                  "name": "I",
-                                  "width": "fill_container",
-                                  "gap": 5,
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "id": "nMRiJ",
-                                      "name": "N",
-                                      "fill": "$n-text-3",
-                                      "content": "10",
-                                      "fontFamily": "$n-mono",
-                                      "fontSize": 6,
-                                      "fontWeight": "normal",
-                                      "letterSpacing": 0.3
-                                    },
-                                    {
-                                      "type": "text",
-                                      "id": "Z2SKa",
-                                      "name": "T",
-                                      "fill": "$n-text-2",
-                                      "content": "Related",
-                                      "fontFamily": "$n-body",
-                                      "fontSize": 8,
-                                      "fontWeight": "normal"
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
+                          "type": "text",
+                          "id": "rOFMy",
+                          "name": "Active",
+                          "fill": "#FF936B",
+                          "content": "Status",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oVgFO",
+                          "name": "Chevron",
+                          "fill": "#A3A3A3",
+                          "content": "⌄",
+                          "fontFamily": "Geist",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
                         }
                       ]
                     },
@@ -54619,7 +53958,7 @@
                               "id": "vS3yW",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "01 / CONTEXT",
+                              "content": "// context",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -54645,7 +53984,7 @@
                               "fill": "$n-text-2",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "The platform began with a practical problem: catalog data, quotations and approvals were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.",
+                              "content": "The platform began with a practical problem: catalog data and quotations were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.",
                               "lineHeight": 1.7,
                               "fontFamily": "$n-body",
                               "fontSize": 10.5,
@@ -54689,7 +54028,7 @@
                               "id": "dt7RG",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "02 / CONSTRAINTS",
+                              "content": "// constraints",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -54802,7 +54141,7 @@
                                   "fill": "$n-text-2",
                                   "textGrowth": "fixed-width",
                                   "width": "fill_container",
-                                  "content": "Role-based authorization across catalog, quoting and approvals.",
+                                  "content": "Hybrid authorization combining role-based access control (RBAC), grouped authorization policies (PBAC) and employee-level permission overrides.",
                                   "lineHeight": 1.55,
                                   "fontFamily": "$n-body",
                                   "fontSize": 10,
@@ -54869,7 +54208,7 @@
                               "id": "S87jQy",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "03 / RESPONSIBILITIES",
+                              "content": "// responsibilities",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -54982,7 +54321,7 @@
                                   "fill": "$n-text-2",
                                   "textGrowth": "fixed-width",
                                   "width": "fill_container",
-                                  "content": "Role-aware behavior and integration work with SAP Business One.",
+                                  "content": "Hybrid authorization behavior and integration work with SAP Business One.",
                                   "lineHeight": 1.55,
                                   "fontFamily": "$n-body",
                                   "fontSize": 10,
@@ -55060,7 +54399,7 @@
                               "id": "B3D3QM",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "04 / DECISIONS",
+                              "content": "// technical_decisions",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -55095,19 +54434,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "QTNDc",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "A",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "frame",
                                   "id": "yuNcZ",
@@ -55170,19 +54496,6 @@
                               ],
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "zMqAJ",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "B",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
-                                {
                                   "type": "frame",
                                   "id": "c2MhD",
                                   "name": "T",
@@ -55195,7 +54508,7 @@
                                       "id": "bMUil",
                                       "name": "T",
                                       "fill": "$n-text",
-                                      "content": "Authorization at the API layer",
+                                      "content": "Hybrid authorization at the API layer",
                                       "fontFamily": "$n-body",
                                       "fontSize": 12,
                                       "fontWeight": "normal"
@@ -55205,7 +54518,7 @@
                                       "id": "C7ZLw",
                                       "name": "W",
                                       "fill": "$n-text-2",
-                                      "content": "Permissions are enforced where data leaves the system, not only in the UI.",
+                                      "content": "Authorization combines RBAC, grouped PBAC policies and employee-level permission overrides. Decisions are enforced where data leaves the system, not only in the UI. Authorization remains a backend responsibility.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -55243,19 +54556,6 @@
                                 0
                               ],
                               "children": [
-                                {
-                                  "type": "text",
-                                  "id": "Z8DU7",
-                                  "name": "N",
-                                  "fill": "$n-accent-text",
-                                  "textGrowth": "fixed-width",
-                                  "width": 20,
-                                  "content": "C",
-                                  "fontFamily": "$n-mono",
-                                  "fontSize": 8,
-                                  "fontWeight": "normal",
-                                  "letterSpacing": 0.3
-                                },
                                 {
                                   "type": "frame",
                                   "id": "o0UgLN",
@@ -55326,7 +54626,7 @@
                               "id": "g5PGK",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "05 / ARCHITECTURE",
+                              "content": "// architecture",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -55441,7 +54741,7 @@
                                   "id": "TLhVb",
                                   "name": "T",
                                   "fill": "$n-accent-text",
-                                  "content": "Auth",
+                                  "content": "AUTHORIZATION",
                                   "fontFamily": "$n-mono",
                                   "fontSize": 7,
                                   "fontWeight": "normal",
@@ -55452,7 +54752,7 @@
                                   "id": "E0i13",
                                   "name": "D",
                                   "fill": "$n-text-2",
-                                  "content": "Role-based access",
+                                  "content": "Hybrid · RBAC + PBAC",
                                   "fontFamily": "$n-body",
                                   "fontSize": 9,
                                   "fontWeight": "normal"
@@ -55560,7 +54860,7 @@
                               "id": "X4WJi",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "06 / MODULES",
+                              "content": "// modules",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -55666,7 +54966,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Draft, review and approval states with a visible history.",
+                                      "content": "Quotation preparation and the data it depends on.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -55710,7 +55010,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "Roles and permissions applied at the API boundary.",
+                                      "content": "Roles, grouped policies and employee-level overrides at the API boundary.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -55745,7 +55045,7 @@
                               "id": "fYdMT",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "07 / INTERFACES",
+                              "content": "// interfaces",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -55771,7 +55071,7 @@
                               "fill": "$n-text-3",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
-                              "content": "The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.",
+                              "content": "The client exposes catalog management and quotation preparation views. Each interface reads from the same API boundary and respects the hybrid authorization decision returned by the backend.",
                               "lineHeight": 1.6,
                               "fontFamily": "$n-body",
                               "fontSize": 9.5,
@@ -55802,7 +55102,7 @@
                               "id": "JwuB1",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "08 / CHALLENGES & LESSONS",
+                              "content": "// challenges_lessons",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -55868,7 +55168,7 @@
                                       "fill": "$n-text-3",
                                       "textGrowth": "fixed-width",
                                       "width": "fill_container",
-                                      "content": "— Keeping authorization consistent across resolvers.",
+                                      "content": "— Keeping hybrid authorization consistent across resolvers.",
                                       "lineHeight": 1.5,
                                       "fontFamily": "$n-body",
                                       "fontSize": 9.5,
@@ -55976,7 +55276,7 @@
                               "id": "C0pHN",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "09 / STATUS",
+                              "content": "// status",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -56033,7 +55333,7 @@
                               "id": "g6H4Zf",
                               "name": "N",
                               "fill": "$n-accent-text",
-                              "content": "10 / RELATED",
+                              "content": "// related",
                               "fontFamily": "$n-mono",
                               "fontSize": 7,
                               "fontWeight": "normal",
@@ -56337,6 +55637,180 @@
                   ]
                 }
               ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "swOAI",
+          "x": 2910,
+          "y": 1910,
+          "name": "MOBILE CONTENTS / EXPANDED",
+          "width": 390,
+          "height": 520,
+          "fill": "#0C0C0C",
+          "stroke": "#292929",
+          "strokeWidth": 1,
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 20,
+          "children": [
+            {
+              "type": "text",
+              "id": "z7k44",
+              "name": "Label",
+              "fill": "#8A8A8A",
+              "content": "MOBILE CONTENTS / EXPANDED",
+              "fontFamily": "JetBrains Mono",
+              "fontSize": 7,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "GY6Lv",
+              "name": "Bar",
+              "width": "fill_container",
+              "height": 44,
+              "stroke": "#292929",
+              "strokeWidth": {
+                "top": 1,
+                "bottom": 1
+              },
+              "gap": 12,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Bsy2f",
+                  "name": "Label",
+                  "fill": "#FF936B",
+                  "content": "CONTENTS",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 7,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "a17mxm",
+                  "name": "Active",
+                  "fill": "#FF936B",
+                  "content": "Status",
+                  "fontFamily": "Geist",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "ijqbf",
+                  "name": "Chevron",
+                  "fill": "#A3A3A3",
+                  "content": "⌃",
+                  "fontFamily": "Geist",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "UHsfZ",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Context",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "tQ865",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Constraints",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "uhTqD",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Responsibilities",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "BKQZ3",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Technical decisions",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "bE9M2",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Architecture",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "ejQIh",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Selected modules",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "g4lvf",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Interfaces",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "zkQqF",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Challenges & lessons",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "zRdxT",
+              "name": "Item",
+              "fill": "#FF936B",
+              "content": "Status",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "Y7EWh",
+              "name": "Item",
+              "fill": "#8A8A8A",
+              "content": "Related",
+              "fontFamily": "Geist",
+              "fontSize": 10,
+              "fontWeight": "normal"
             }
           ]
         }
@@ -57191,7 +56665,7 @@
                       "id": "yoR6A",
                       "name": "L",
                       "fill": "$n-accent-text",
-                      "content": "COLLABORATION / 05 STEPS",
+                      "content": "COLLABORATION PROCESS",
                       "fontFamily": "$n-mono",
                       "fontSize": 8,
                       "fontWeight": "normal",
@@ -57225,10 +56699,10 @@
                               "type": "text",
                               "id": "pdxk2",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "01",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -57281,10 +56755,10 @@
                               "type": "text",
                               "id": "MoEjn",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "02",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -57337,10 +56811,10 @@
                               "type": "text",
                               "id": "DAGL7",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "03",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -57393,10 +56867,10 @@
                               "type": "text",
                               "id": "Kq2zT",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "04",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -57449,10 +56923,10 @@
                               "type": "text",
                               "id": "kOH1z",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "05",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -57537,7 +57011,7 @@
                           "id": "S0X3h",
                           "name": "T",
                           "fill": "$n-canvas",
-                          "content": "Start an inquiry",
+                          "content": "Start a conversation",
                           "fontFamily": "$n-body",
                           "fontSize": 11,
                           "fontWeight": "500"
@@ -58647,7 +58121,7 @@
                       "id": "DnLG4",
                       "name": "L",
                       "fill": "$n-accent-text",
-                      "content": "COLLABORATION / 05 STEPS",
+                      "content": "COLLABORATION PROCESS",
                       "fontFamily": "$n-mono",
                       "fontSize": 8,
                       "fontWeight": "normal",
@@ -58681,10 +58155,10 @@
                               "type": "text",
                               "id": "dT4rL",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "01",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -58737,10 +58211,10 @@
                               "type": "text",
                               "id": "G1PtdB",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "02",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -58793,10 +58267,10 @@
                               "type": "text",
                               "id": "i23CTj",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "03",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -58849,10 +58323,10 @@
                               "type": "text",
                               "id": "gNFs6",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "04",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -58905,10 +58379,10 @@
                               "type": "text",
                               "id": "o8DV17",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "05",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -58993,7 +58467,7 @@
                           "id": "GELxy",
                           "name": "T",
                           "fill": "$n-canvas",
-                          "content": "Start an inquiry",
+                          "content": "Start a conversation",
                           "fontFamily": "$n-body",
                           "fontSize": 11,
                           "fontWeight": "500"
@@ -59943,7 +59417,7 @@
                       "id": "jypEW",
                       "name": "L",
                       "fill": "$n-accent-text",
-                      "content": "COLLABORATION / 05 STEPS",
+                      "content": "COLLABORATION PROCESS",
                       "fontFamily": "$n-mono",
                       "fontSize": 8,
                       "fontWeight": "normal",
@@ -59978,10 +59452,10 @@
                               "type": "text",
                               "id": "kaK6Q",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "01",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -60032,10 +59506,10 @@
                               "type": "text",
                               "id": "Rgorc",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "02",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -60086,10 +59560,10 @@
                               "type": "text",
                               "id": "ctVz4",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "03",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -60140,10 +59614,10 @@
                               "type": "text",
                               "id": "uArmG",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "04",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -60194,10 +59668,10 @@
                               "type": "text",
                               "id": "Z8579",
                               "name": "N",
-                              "fill": "$n-accent-text",
-                              "content": "05",
+                              "fill": "#FF6B35",
+                              "content": "●",
                               "fontFamily": "$n-mono",
-                              "fontSize": 7,
+                              "fontSize": 6.5,
                               "fontWeight": "normal",
                               "letterSpacing": 0.3
                             },
@@ -60280,7 +59754,7 @@
                           "id": "ofvlr",
                           "name": "T",
                           "fill": "$n-canvas",
-                          "content": "Start an inquiry",
+                          "content": "Start a conversation",
                           "fontFamily": "$n-body",
                           "fontSize": 11,
                           "fontWeight": "500"
@@ -89106,7 +88580,7 @@
                       "fill": "$n-text-3",
                       "textGrowth": "fixed-width",
                       "width": "fill_container",
-                      "content": "Four selected projects, two-column desktop, natural reflow, All projects action, reusable card instances.",
+                      "content": "One selected project, single-project wide card, natural reflow, All projects action, reusable card instances.",
                       "lineHeight": 1.5,
                       "fontFamily": "$n-body",
                       "fontSize": 9.5,

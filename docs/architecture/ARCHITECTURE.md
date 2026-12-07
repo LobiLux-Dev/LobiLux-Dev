@@ -783,8 +783,8 @@ See `IMPLEMENTATION_PLAN.md` for the full list. Highest-impact items:
 
 1. Production canonical URL is confirmed as `https://lobilux.dev`. `SITE_URL` must be set to that value for production builds; canonical/hreflang/PDF metadata depend on it.
 2. Contact recipient, sender domain, Resend confirmation, and public email/LinkedIn are unknown.
-3. DISAGS case-study publication and high-level architecture disclosure require owner/employer approval.
-4. Design inconsistencies: 320 outline overlap, 1366 hero margins, footer duplication/missing Contact, case-study numbering/missing Interfaces, tablet SAP node, `cat resume.pdf` behavior.
+3. DISAGS case study is employer-authorized at a high level. Its authorization model is hybrid RBAC + grouped PBAC policies + employee-level overrides, implemented as a backend responsibility. Screenshots still require explicit approval and sanitization.
+4. Design inconsistencies resolved in 03.2.2: case-study numbering removed, Interfaces section present, SAP node present in all responsive diagrams, services numbering removed, scrollspy navigation added. Terminal `cat resume.pdf` remains deferred.
 5. Control-border contrast (`#292929`) fails 3:1; proposed `#646464` override needs design approval.
 6. Micro-type (6–8.5px) readability at 320 needs design approval for a minimum size.
 7. Astro 7/TypeScript 6/`@astrojs/check` ecosystem is new; scaffold and verify early.

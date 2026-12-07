@@ -85,9 +85,9 @@ const steps = [
           {t(locale, 'services.collaboration')}
         </h2>
         <ol class="service-process__grid">
-          {steps.map((step, index) => (
+          {steps.map((step) => (
             <li class="service-process__step">
-              <span class="service-process__number">{String(index + 1).padStart(2, '0')}</span>
+              <span class="service-process__marker" aria-hidden="true" />
               <h3 class="service-process__title">{step.title}</h3>
               <p class="service-process__description">{step.description}</p>
             </li>

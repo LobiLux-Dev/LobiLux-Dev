@@ -1,6 +1,6 @@
 # Implementation Plan — LobiLux Portfolio
 
-**Status:** Phase 03.0–03.2.1 implemented. Phase 03.1.1 and the restored experience composition are approved. Phase 03.2.1 curates the public project catalog and publishes the employer-authorized DISAGS case study; final owner visual review remains open. See `PHASE_03.2.1_REPORT.md`.
+**Status:** Phase 03.0–03.2.2 implemented. Phase 03.1.1 and the restored experience composition are approved. Phase 03.2.2 completes the design-parity and case-study refinement pass; final owner visual review remains open. See `PHASE_03.2.2_REPORT.md`.
 **Date:** 2026-12-06
 
 ## Phase 03.1 owner-approved amendments
@@ -439,25 +439,25 @@ A phase is accepted only when all of these are true:
 
 ## 10. Risks and mitigations
 
-| Risk                             | Impact                    | Mitigation                                                                   |
-| -------------------------------- | ------------------------- | ---------------------------------------------------------------------------- |
-| Design inconsistencies           | Visual drift, rework      | Resolve the list in `DESIGN_HANDOFF.md` §11 before/at 03.1 review.           |
-| Astro 7 / TS 6 ecosystem novelty | Build failures            | Scaffold minimal project first; pin versions; verify `@astrojs/check` early. |
-| TypeScript 7 peer mismatch       | Check fails               | Pin TS 6.0.3; revisit later.                                                 |
-| Micro-type readability           | Accessibility/usability   | Minimum 9–10px functional labels; owner approval.                            |
-| Control-border contrast          | WCAG failure              | Use `#646464` for essential controls.                                        |
-| 320 outline overlap              | Visual defect             | Fix CSS; visual review.                                                      |
-| DISAGS confidentiality           | Legal/employment risk     | Owner/employer approval; high-level only; no screenshots.                    |
-| Contact spam                     | Inbox abuse               | Turnstile + honeypot + rate limit; monitor.                                  |
-| Rate limiting approximate        | Bursts possible           | Turnstile primary; WAF rule as backup.                                       |
-| Email deliverability             | Lost inquiries            | SPF/DKIM/DMARC; test provider; fallback contact channel.                     |
-| PDF/ATS variance                 | Résumé parsing issues     | Pin Playwright; text checks; manual ATS test.                                |
-| README CI loop                   | Commit spam               | `GITHUB_TOKEN` + `[skip ci]` + paths-ignore + bot guard.                     |
-| Public repo secret leak          | Security incident         | `.gitignore`, secret scanning, review checklist, no secrets.                 |
-| Third-party logo licensing       | Legal                     | Verify provenance; trademark notice; do not relicense.                       |
-| Domain configured                | Canonical/PDF links drift | Use `SITE_URL=https://lobilux.dev`; `www` redirects to the apex.             |
-| Fonts API network at build       | CI flakiness              | Cache fonts; fallback to vendored WOFF2 if needed.                           |
-| No database                      | No message history        | Accepted by spec; email is the record; owner inbox.                          |
+| Risk                             | Impact                    | Mitigation                                                                                              |
+| -------------------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Design inconsistencies           | Visual drift, rework      | Resolve the list in `DESIGN_HANDOFF.md` §11 before/at 03.1 review.                                      |
+| Astro 7 / TS 6 ecosystem novelty | Build failures            | Scaffold minimal project first; pin versions; verify `@astrojs/check` early.                            |
+| TypeScript 7 peer mismatch       | Check fails               | Pin TS 6.0.3; revisit later.                                                                            |
+| Micro-type readability           | Accessibility/usability   | Minimum 9–10px functional labels; owner approval.                                                       |
+| Control-border contrast          | WCAG failure              | Use `#646464` for essential controls.                                                                   |
+| 320 outline overlap              | Visual defect             | Fix CSS; visual review.                                                                                 |
+| DISAGS confidentiality           | Legal/employment risk     | Employer-authorized high-level case study; sanitized screenshots only; final review before publication. |
+| Contact spam                     | Inbox abuse               | Turnstile + honeypot + rate limit; monitor.                                                             |
+| Rate limiting approximate        | Bursts possible           | Turnstile primary; WAF rule as backup.                                                                  |
+| Email deliverability             | Lost inquiries            | SPF/DKIM/DMARC; test provider; fallback contact channel.                                                |
+| PDF/ATS variance                 | Résumé parsing issues     | Pin Playwright; text checks; manual ATS test.                                                           |
+| README CI loop                   | Commit spam               | `GITHUB_TOKEN` + `[skip ci]` + paths-ignore + bot guard.                                                |
+| Public repo secret leak          | Security incident         | `.gitignore`, secret scanning, review checklist, no secrets.                                            |
+| Third-party logo licensing       | Legal                     | Verify provenance; trademark notice; do not relicense.                                                  |
+| Domain configured                | Canonical/PDF links drift | Use `SITE_URL=https://lobilux.dev`; `www` redirects to the apex.                                        |
+| Fonts API network at build       | CI flakiness              | Cache fonts; fallback to vendored WOFF2 if needed.                                                      |
+| No database                      | No message history        | Accepted by spec; email is the record; owner inbox.                                                     |
 
 ---
 

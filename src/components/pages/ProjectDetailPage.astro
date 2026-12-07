@@ -8,6 +8,7 @@ import { localizedPath } from '../../i18n/routes';
 import { t } from '../../i18n/ui';
 import { getApprovedProjectMedia } from '../../lib/projects';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseStudyNav from '../astro/CaseStudyNav.astro';
 import Icon from '../ui/Icon.astro';
 
 interface Props {
@@ -68,21 +69,7 @@ const media = getApprovedProjectMedia(project);
       </dl>
 
       <div class:list={['case-study-layout', sections.length === 0 && 'case-study-layout--plain']}>
-        {sections.length > 0 && (
-          <nav class="case-study-contents" aria-label={t(locale, 'caseStudy.contents')}>
-            <h2>{t(locale, 'caseStudy.contents')}</h2>
-            <ol>
-              {sections.map((section, index) => (
-                <li>
-                  <a href={`#${section.slug}`}>
-                    <span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-                    {section.text}
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </nav>
-        )}
+        <CaseStudyNav locale={locale} sections={sections} />
 
         <div class="case-study-content">
           <Content />

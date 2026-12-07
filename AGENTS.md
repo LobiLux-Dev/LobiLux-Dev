@@ -160,6 +160,7 @@ Pin versions exactly in `package.json`. Use `bun install --frozen-lockfile` in C
 - Keep `More` as a disclosure. Never create `/more`.
 - Writing and Lab stay out of public navigation until approved publishable content exists.
 - Do not publish draft templates, invented projects, articles, or experiments.
+- Decorative numbering is not part of the public-facing LobiLux visual language. Do not add arbitrary numeric prefixes to projects, service rows, navigation items, interest categories or editorial article headings. Numbers are acceptable only when they communicate meaningful information such as dates, actual quantities, code line numbers or functional sequential instructions. Preserve meaningful technical metadata and internal design/engineering identifiers.
 
 ## Terminal rules
 

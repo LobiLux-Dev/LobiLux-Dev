@@ -1,8 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
 import type { Locale } from '../../data/types';
 import { projects } from '../../data/projects';
 import { localizedPath } from '../../i18n/routes';
 import { t } from '../../i18n/ui';
+import { caseStudySlug, selectPublishedCaseStudies } from '../../lib/projects';
 import ProjectCard from './ProjectCard.astro';
 import SectionHeader from '../ui/SectionHeader.astro';
 
@@ -11,6 +13,10 @@ interface Props {
 }
 
 const { locale } = Astro.props;
+const entries = await getCollection('projects');
+const publishedCaseStudies = selectPublishedCaseStudies(entries, locale).map((entry) =>
+  caseStudySlug(entry.id),
+);
 const visibleProjects = projects
   .filter((project) => project.visibility === 'public' && project.featured)
   .sort((a, b) => a.order - b.order);
@@ -28,7 +34,11 @@ const visibleProjects = projects
     />
     <div class:list={['projects-grid', visibleProjects.length === 1 && 'project-grid--single']}>
       {visibleProjects.map((project) => (
-        <ProjectCard project={project} locale={locale} />
+        <ProjectCard
+          project={project}
+          locale={locale}
+          publishedCaseStudies={publishedCaseStudies}
+        />
       ))}
     </div>
   </div>

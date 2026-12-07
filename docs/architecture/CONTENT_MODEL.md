@@ -3,6 +3,15 @@
 **Status:** Phase 03.2 core content routes implemented. Writing/Lab/Uses content remains Phase 03.3.
 **Date:** 2026-12-06
 
+## Phase 03.2.2 amendments
+
+- DISAGS authorization is described as hybrid: RBAC, grouped PBAC policies and employee-level permission overrides.
+- Authorization remains a backend responsibility; no external policy engine is implied.
+- Quotation approval states are not published unless separately verified; the case study describes quotation preparation only.
+- Editorial case-study sections use comments such as `// context` and `// technical_decisions` instead of decorative numbering.
+- Services collaboration stages use connected markers instead of `01–05` labels.
+- Approved media remains governed by the existing `ProjectMedia` model; no screenshots are published yet.
+
 ## Phase 03.2.1 amendments
 
 - DISAGS ERP is the only publicly displayed project.

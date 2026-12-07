@@ -1,0 +1,150 @@
+---
+import type { MarkdownHeading } from 'astro';
+import type { Locale } from '../../data/types';
+import { t } from '../../i18n/ui';
+import Icon from '../ui/Icon.astro';
+
+interface Props {
+  locale: Locale;
+  sections: MarkdownHeading[];
+}
+
+const { locale, sections } = Astro.props;
+---
+
+{sections.length > 0 && (
+  <nav class="case-study-nav" aria-label={t(locale, 'caseStudy.contents')} data-case-study-nav>
+    <div class="case-study-nav__desktop">
+      <h2>{t(locale, 'caseStudy.contents')}</h2>
+      <ol>
+        {sections.map((section) => (
+          <li>
+            <a href={`#${section.slug}`} data-case-study-link={section.slug}>
+              {section.text}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <details class="case-study-nav__mobile" data-case-study-details>
+      <summary>
+        <span class="case-study-nav__summary-label">{t(locale, 'caseStudy.contents')}</span>
+        <span class="case-study-nav__summary-current" data-case-study-current>
+          {sections[0]?.text}
+        </span>
+        <Icon name="chevron-down" size={14} class="case-study-nav__chevron" />
+      </summary>
+      <ol>
+        {sections.map((section) => (
+          <li>
+            <a href={`#${section.slug}`} data-case-study-link={section.slug}>
+              {section.text}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </details>
+  </nav>
+)}
+
+<script>
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-case-study-link]')];
+  const headings = links
+    .map((link) => document.getElementById(link.dataset.caseStudyLink ?? ''))
+    .filter((heading): heading is HTMLElement => Boolean(heading));
+  const labels = [...document.querySelectorAll<HTMLElement>('[data-case-study-current]')];
+  const details = document.querySelector<HTMLDetailsElement>('[data-case-study-details]');
+  const headingById = new Map(headings.map((heading) => [heading.id, heading]));
+  let activeId = '';
+  let hashTarget: string | null = null;
+
+  if (headings.length > 0) {
+    const header = document.querySelector<HTMLElement>('.site-header');
+    const offset = () => (header?.getBoundingClientRect().height ?? 60) + 56;
+
+    const setActive = (id: string) => {
+      if (id === activeId) return;
+      activeId = id;
+      for (const link of links) {
+        if (link.dataset.caseStudyLink === id) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+      const heading = headingById.get(id);
+      if (heading) {
+        for (const label of labels) label.textContent = heading.textContent;
+      }
+    };
+
+    const setHashTarget = () => {
+      const id = window.location.hash.slice(1);
+      if (id && headingById.has(id)) {
+        hashTarget = id;
+        setActive(id);
+      }
+    };
+
+    const clearHashTarget = () => {
+      hashTarget = null;
+    };
+
+    const update = () => {
+      if (hashTarget) {
+        setActive(hashTarget);
+        return;
+      }
+      const threshold = offset();
+      let current = headings[0];
+      for (const heading of headings) {
+        if (heading.getBoundingClientRect().top <= threshold) current = heading;
+        else break;
+      }
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+        current = headings.at(-1) ?? current;
+      }
+      if (current) setActive(current.id);
+    };
+
+    let frame = 0;
+    const schedule = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        update();
+      });
+    };
+
+    const observer = new IntersectionObserver(schedule, {
+      rootMargin: '-88px 0px -55% 0px',
+      threshold: [0, 1],
+    });
+    for (const heading of headings) observer.observe(heading);
+
+    for (const link of links) {
+      link.addEventListener('click', () => {
+        if (details?.open) details.open = false;
+      });
+    }
+
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    window.addEventListener('hashchange', () => {
+      setHashTarget();
+      schedule();
+    });
+    window.addEventListener('popstate', () => {
+      setHashTarget();
+      schedule();
+    });
+    window.addEventListener('wheel', clearHashTarget, { passive: true });
+    window.addEventListener('touchmove', clearHashTarget, { passive: true });
+    window.addEventListener('mousedown', clearHashTarget, { passive: true });
+    window.addEventListener('keydown', (event) => {
+      if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].includes(event.key)) {
+        clearHashTarget();
+      }
+    });
+    setHashTarget();
+    update();
+  }
+</script>

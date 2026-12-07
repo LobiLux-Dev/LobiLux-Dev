@@ -5,25 +5,33 @@ scope: 'Catalog · quotations · authorization · integration'
 
 import ArchitectureDiagram from '../../../components/mdx/ArchitectureDiagram.astro';
 
+<p class="case-study-comment">// context</p>
+
 ## Context
 
-The platform began with a practical problem: catalog data, quotations and approvals were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.
+The platform began with a practical problem: catalog data and quotations were distributed across spreadsheets and disconnected steps. The goal was one internal workflow with a clear source of truth.
 
 DISAGS ERP sits at the boundary between a modern web application and SAP Business One. That boundary defines what the interface owns, what the ERP owns, and how both stay understandable.
+
+<p class="case-study-comment">// constraints</p>
 
 ## Constraints
 
 - Sensitive commercial data required careful access boundaries.
+- Hybrid authorization combining role-based access control (RBAC), grouped authorization policies (PBAC) and granular employee-level permission overrides.
 - SAP Business One is an external system with its own rules and latency.
-- Role-based authorization spans catalog, quoting and approvals.
 - Operational workflows cannot stop while the platform changes.
+
+<p class="case-study-comment">// responsibilities</p>
 
 ## Responsibilities
 
 - Catalog and quotation workflows, from interface to persistence.
 - A typed GraphQL boundary between the client and backend services.
-- Role-aware behavior and integration work with SAP Business One.
+- Hybrid authorization behavior and integration work with SAP Business One.
 - Containerized services with PostgreSQL and Docker.
+
+<p class="case-study-comment">// technical_decisions</p>
 
 ## Technical decisions
 
@@ -31,44 +39,58 @@ DISAGS ERP sits at the boundary between a modern web application and SAP Busines
 
 One contract for the client and services; schema visible at the edge. Trade-off: more upfront schema work, and resolvers must stay honest.
 
-### Authorization at the API layer
+### Hybrid authorization at the API layer
 
-Permissions are enforced where data leaves the system, not only in the UI. Trade-off: policy complexity moves into the backend.
+Authorization combines RBAC, grouped PBAC policies and employee-level permission overrides. Decisions are enforced where data leaves the system, not only in the UI. Authorization remains a backend responsibility. Trade-off: policy complexity moves into the backend.
 
 ### SAP as an external source of truth
 
 Keep the ERP's rules explicit instead of duplicating them silently. Trade-off: mapping and failure handling become first-class concerns.
 
+<p class="case-study-comment">// architecture</p>
+
 ## Architecture
 
 <ArchitectureDiagram locale="en" />
 
+Authorization is a backend responsibility. It is not a separately deployed service.
+
+<p class="case-study-comment">// modules</p>
+
 ## Selected modules
 
 - **Catalog:** products, categories and the data the quoting flow depends on.
-- **Quotations:** draft, review and approval states with a visible history.
-- **Access:** roles and permissions applied at the API boundary.
+- **Quotations:** quotation preparation and the data it depends on.
+- **Access:** roles, grouped policies and employee-level overrides applied at the API boundary.
+
+<p class="case-study-comment">// interfaces</p>
 
 ## Interfaces
 
-The client exposes catalog management, quotation preparation and approval views. Each interface reads from the same API boundary and respects the permissions returned by the backend.
+The client exposes catalog management and quotation preparation views. Each interface reads from the same API boundary and respects the hybrid authorization decision returned by the backend.
 
 The ERP remains a separate system. The application integrates with SAP Business One; it does not replace or reimplement it.
+
+<p class="case-study-comment">// challenges_lessons</p>
 
 ## Challenges & lessons
 
 - Mapping SAP data without leaking its shape into the UI.
-- Keeping authorization consistent across resolvers.
+- Keeping hybrid authorization consistent across resolvers.
 - Making failures visible without exposing internals.
 - A boundary is a product decision, not only a technical one.
 - Schema clarity prevents accidental coupling.
 - High-level examples are better than fictional telemetry.
+
+<p class="case-study-comment">// status</p>
 
 ## Status
 
 The platform is internal to its organization. Status and scope are owned by the organization.
 
 This case study is intentionally high-level. It excludes customer data, pricing rules, internal endpoints and proprietary business logic.
+
+<p class="case-study-comment">// related</p>
 
 ## Related
 
