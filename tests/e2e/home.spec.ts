@@ -119,7 +119,7 @@ test.describe('homepage — English', () => {
   test('publishes canonical and hreflang metadata', async ({ page }) => {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       'href',
-      /http:\/\/localhost:4321\/$/,
+      'https://lobilux.dev/',
     );
     await expect(page.locator('link[hreflang="en"]')).toHaveCount(1);
     await expect(page.locator('link[hreflang="es"]')).toHaveCount(1);

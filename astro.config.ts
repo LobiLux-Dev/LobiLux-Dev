@@ -6,7 +6,12 @@ import tailwindcss from '@tailwindcss/vite';
 import { loadEnv } from 'vite';
 
 const env = loadEnv(process.env.NODE_ENV ?? 'development', process.cwd(), '');
-const site = process.env.SITE_URL || env.SITE_URL || 'http://localhost:4321';
+const productionSite = 'https://lobilux.dev';
+const localSite = 'http://localhost:4321';
+const site =
+  process.env.SITE_URL ||
+  env.SITE_URL ||
+  (process.env.NODE_ENV === 'production' ? productionSite : localSite);
 
 export default defineConfig({
   site,

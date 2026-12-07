@@ -12,6 +12,7 @@
 - Language switching preserves the current route, project slug, query and hash.
 - Writing, Uses and Lab remain unlinked and unimplemented.
 - The sitemap includes only generated routes; unpublished case studies are excluded.
+- Production canonical host confirmed: `https://lobilux.dev`. `www.lobilux.dev` redirects to the apex; HTTPS is mandatory.
 
 ## Phase 03.1 amendments
 
@@ -32,7 +33,9 @@
 - Route slugs are identical in both languages.
 - Slugs are lowercase kebab-case, ASCII, and stable.
 - **No trailing slash** on canonical URLs.
-- `https://` only. The production host is pending owner confirmation (`SITE_URL`).
+- `https://` only. The production canonical host is **`lobilux.dev`** (`SITE_URL=https://lobilux.dev`).
+- `www.lobilux.dev` redirects permanently to `lobilux.dev`.
+- HTTPS is mandatory.
 - The language switch preserves the current route and slug whenever an equivalent translation exists.
 
 Examples:
@@ -226,17 +229,17 @@ Rules:
 For every indexable route:
 
 ```html
-<link rel="canonical" href="https://example.com/projects/disags-erp" />
-<link rel="alternate" hreflang="en" href="https://example.com/projects/disags-erp" />
-<link rel="alternate" hreflang="es" href="https://example.com/es/projects/disags-erp" />
-<link rel="alternate" hreflang="x-default" href="https://example.com/projects/disags-erp" />
+<link rel="canonical" href="https://lobilux.dev/projects/disags-erp" />
+<link rel="alternate" hreflang="en" href="https://lobilux.dev/projects/disags-erp" />
+<link rel="alternate" hreflang="es" href="https://lobilux.dev/es/projects/disags-erp" />
+<link rel="alternate" hreflang="x-default" href="https://lobilux.dev/projects/disags-erp" />
 ```
 
 - `x-default` points to English.
 - `og:locale` = `en_US` / `es_ES` (or `es_MX` if owner prefers; pick one and be consistent).
 - `og:locale:alternate` for the other locale.
 - `<html lang="en">` / `<html lang="es">`.
-- Canonical host from `SITE_URL`; no `www`/non-`www` duplication.
+- Canonical host from `SITE_URL=https://lobilux.dev`; no `www`/non-`www` duplication. `www` redirects to the apex.
 - 404 pages are `noindex`.
 
 ### Sitemap
@@ -253,7 +256,7 @@ Allow: /
 Disallow: /resume/print
 Disallow: /es/resume/print
 
-Sitemap: https://example.com/sitemap-index.xml
+Sitemap: https://lobilux.dev/sitemap-index.xml
 ```
 
 ---

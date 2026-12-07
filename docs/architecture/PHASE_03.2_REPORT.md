@@ -335,7 +335,7 @@ The approved Phase 03.1.1 homepage and the Phase 03.2 homepage were captured at 
 3. Owner review of the English and Spanish About/Projects/Services copy.
 4. Confirmation of the About cross-link set (Projects, Experience, Contact).
 5. Whether to add approved case-study media or diagrams later.
-6. Production domain/`SITE_URL` confirmation remains outside this phase.
+6. Production canonical host is confirmed as `https://lobilux.dev`; DNS attachment, `www` redirect, and deployment remain owner actions outside this phase.
 7. Firefox/WebKit and manual screen-reader verification remain pending.
 
 ---
@@ -393,3 +393,17 @@ Phase 03.3 should implement:
 Do not publish DISAGS case-study content, résumé PDFs, the contact Worker, or Phase 03.4/03.5 work in Phase 03.3.
 
 No push or deployment was performed.
+
+---
+
+## 19. Post-acceptance domain configuration
+
+**Date:** 2026-12-07
+
+- Production canonical URL confirmed: `https://lobilux.dev`.
+- `www.lobilux.dev` permanently redirects to the apex; HTTPS is mandatory.
+- `astro.config.ts` now falls back to `https://lobilux.dev` for production builds and `http://localhost:4321` for local development.
+- CI builds and canonical tests use `SITE_URL=https://lobilux.dev`.
+- `.env.example`, `.dev.vars.example`, `ROUTES.md`, `ARCHITECTURE.md`, `CONTENT_MODEL.md`, `IMPLEMENTATION_PLAN.md`, `DEPLOYMENT.md` and ADR-0002 were updated.
+- Verified production build canonicals, hreflang and sitemap URLs use `https://lobilux.dev`; local dev still serves on localhost.
+- DNS attachment, `www` redirect, Cloudflare custom-domain routing, HSTS and deployment remain owner actions and were not performed.

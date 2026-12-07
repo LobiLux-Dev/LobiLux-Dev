@@ -57,6 +57,34 @@ test.describe('Phase 03.2 routes', () => {
     }
   }
 
+  test('canonical and hreflang use the confirmed production host', async ({ page }) => {
+    for (const route of routes) {
+      await page.goto(route.en);
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+        'href',
+        `https://lobilux.dev${route.en}`,
+      );
+      await expect(page.locator('link[hreflang="en"]')).toHaveAttribute(
+        'href',
+        `https://lobilux.dev${route.en}`,
+      );
+      await expect(page.locator('link[hreflang="es"]')).toHaveAttribute(
+        'href',
+        `https://lobilux.dev${route.es}`,
+      );
+      await expect(page.locator('link[hreflang="x-default"]')).toHaveAttribute(
+        'href',
+        `https://lobilux.dev${route.en}`,
+      );
+
+      await page.goto(route.es);
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+        'href',
+        `https://lobilux.dev${route.es}`,
+      );
+    }
+  });
+
   test('primary navigation and homepage actions use real routes', async ({ page }) => {
     await page.goto('/');
     const nav = page.locator('header .nav-links');

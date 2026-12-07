@@ -1,7 +1,19 @@
 # Deployment — LobiLux Portfolio
 
-**Status:** Phase 03.0 approved; Phase 03.1 foundation implemented. No deployment has occurred.
-**Date:** 2026-12-05
+**Status:** Phase 03.2 technically accepted; production domain confirmed. No deployment has occurred.
+**Date:** 2026-12-07
+
+## Phase 03.2 domain amendment
+
+- Production canonical URL: **`https://lobilux.dev`**.
+- Canonical hostname: `lobilux.dev` (apex).
+- `www.lobilux.dev` permanently redirects to `https://lobilux.dev`.
+- HTTPS is mandatory; HTTP requests must redirect to HTTPS.
+- English remains at `/`; Spanish remains at `/es/`.
+- Future contact endpoint: `https://lobilux.dev/api/contact`.
+- Future résumé URLs: `https://lobilux.dev/resume.pdf` and `https://lobilux.dev/es/resume.pdf`.
+- Cloudflare Workers with Static Assets remains the approved hosting platform.
+- DNS attachment, Cloudflare custom-domain routing, HSTS and deployment remain owner actions. This repository does not configure DNS or deploy.
 
 ## Phase 03.1 amendments
 
@@ -56,7 +68,7 @@ No Astro adapter. No server rendering. No database.
 | ----------- | --------------------------- | ------------------------------------------------------------------- | -------------------------------------------- |
 | Local       | Development                 | `http://localhost:4321` (Astro), `http://localhost:8787` (Wrangler) | Test Turnstile keys; mock/log email provider |
 | Preview     | PR/branch review (optional) | Cloudflare preview/version URL                                      | Test keys; no real email                     |
-| Production  | Public site                 | Custom domain, pending owner                                        | Production secrets; real email               |
+| Production  | Public site                 | `https://lobilux.dev` (apex canonical; `www` redirects to apex)     | Production secrets; real email               |
 
 Preview deployments are optional. If enabled, they must not send real email and must be `noindex`.
 
@@ -98,6 +110,9 @@ Proposed `wrangler.jsonc`:
 
 Notes:
 
+- Attach the apex `lobilux.dev` as the canonical custom domain. Attach `www.lobilux.dev` and configure a permanent redirect to `https://lobilux.dev` (Cloudflare Redirect Rule or equivalent). Do not create a second canonical hostname.
+- Keep HTTPS enforced at the Cloudflare zone. Add HSTS only after the domain and redirect are stable.
+- Do not commit account IDs, API tokens, or DNS records.
 - `run_worker_first: ["/api/*"]` sends only API requests to the Worker. Static assets are served directly and are free/unlimited.
 - `not_found_handling: "404-page"` serves the nearest `404.html` with a `404` status. `dist/404.html` and `dist/es/404.html` cover English and Spanish.
 - `html_handling: "auto-trailing-slash"` serves file-format output (`about.html`) at `/about` and folder indexes with a trailing slash.
@@ -156,11 +171,11 @@ Notes:
 
 | Name                        | Example                           | Where                                                    |
 | --------------------------- | --------------------------------- | -------------------------------------------------------- |
-| `SITE_URL`                  | `https://lobilux.example`         | GitHub Actions env, local `.env`; required in production |
+| `SITE_URL`                  | `https://lobilux.dev`             | GitHub Actions env, local `.env`; required in production |
 | `PUBLIC_TURNSTILE_SITE_KEY` | `1x00000000000000000000AA` (test) | Build env; public by design                              |
 | `PUBLIC_CONTACT_EMAIL`      | empty                             | Only if owner approves a public address                  |
 
-`SITE_URL` is used for canonical URLs, hreflang, sitemap, Open Graph, and PDF links. The build must fail if it is missing in production.
+`SITE_URL` is used for canonical URLs, hreflang, sitemap, Open Graph, and PDF links. Production builds fall back to `https://lobilux.dev` when `NODE_ENV=production`; CI sets it explicitly. Local development and preview fall back to `http://localhost:4321` unless overridden.
 
 ### 5.2 Worker runtime (secret or var)
 
@@ -206,9 +221,11 @@ CONTACT_PROVIDER=resend
 Example `.env.example`:
 
 ```dotenv
-SITE_URL=http://localhost:4321
+SITE_URL=https://lobilux.dev
 PUBLIC_TURNSTILE_SITE_KEY=replace-me
 ```
+
+For a local-only canonical override, use a gitignored `.env.local` with `SITE_URL=http://localhost:4321`.
 
 ---
 
@@ -290,7 +307,7 @@ jobs:
       - run: bun run test
       - run: bun run build
         env:
-          SITE_URL: http://localhost:4321
+          SITE_URL: https://lobilux.dev
           PUBLIC_TURNSTILE_SITE_KEY: 1x00000000000000000000AA
       - run: bunx playwright install --with-deps chromium
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
@@ -308,7 +325,7 @@ jobs:
 Notes:
 
 - Pin every action to a full commit SHA.
-- Use `SITE_URL=http://localhost:4321` for tests; production deploy rebuilds with the real URL or injects it.
+- Use `SITE_URL=https://lobilux.dev` for CI builds and canonical tests; the preview server still runs on `http://localhost:4321`. Local development uses the localhost fallback unless overridden.
 - Use Cloudflare's documented test Turnstile keys in CI; never production keys.
 - If `astro preview --background` is unavailable, start a background process manually and wait for the port.
 
@@ -342,7 +359,7 @@ deploy:
 
 Caveats:
 
-- The artifact must have been built with the production `SITE_URL`. If CI builds with localhost, do not deploy that artifact. Either build with the production URL in CI (fine for canonical metadata) or rebuild in the deploy job. **Recommended:** set `SITE_URL` to the production URL in CI for `main`, and use localhost only for PRs. If the domain is not confirmed, use a placeholder and block production deploy.
+- The artifact must be built with `SITE_URL=https://lobilux.dev`. The repository CI now sets that value for every verification build, so canonical/hreflang/sitemap metadata matches production. Local preview servers can still serve the built artifact on localhost; only the canonical metadata points to production.
 - `wrangler deploy` runs from the repository root and reads `wrangler.jsonc`.
 - The Worker secrets are already configured in Cloudflare; do not pass them in the workflow.
 - Add a manual approval environment for production if the owner wants a gate.
@@ -440,19 +457,28 @@ bunx astro preview stop
 
 ## 9. Domain, DNS, and TLS
 
-Pending owner confirmation:
+Confirmed decisions:
 
-1. Choose the canonical host (apex vs `www`; redirect the other).
-2. Add the custom domain to the Worker.
+- Canonical host: **`lobilux.dev`** (apex).
+- `www.lobilux.dev` permanently redirects to `https://lobilux.dev`.
+- HTTPS is mandatory; HTTP redirects to HTTPS.
+- `SITE_URL=https://lobilux.dev`.
+- `SITE_ORIGIN=https://lobilux.dev` in production Worker configuration.
+- Future contact endpoint: `https://lobilux.dev/api/contact`.
+- Future résumé URLs: `/resume.pdf` and `/es/resume.pdf`.
+
+Owner/Cloudflare actions still pending (not performed by this repository):
+
+1. Attach `lobilux.dev` to the Cloudflare Worker.
+2. Attach `www.lobilux.dev` and create the permanent redirect to the apex.
 3. Configure DNS (Cloudflare nameservers or CNAME).
-4. Enable TLS; force HTTPS.
-5. Set `SITE_URL` and `SITE_ORIGIN`.
-6. Add SPF, DKIM, and DMARC for the sending domain.
-7. Verify Resend domain authentication.
-8. Add HSTS after the domain is stable.
-9. Submit the sitemap to search consoles (optional).
+4. Enable TLS and force HTTPS.
+5. Add SPF, DKIM, and DMARC for the sending domain.
+6. Verify Resend domain authentication when email delivery is implemented.
+7. Add HSTS after the domain and redirect are stable.
+8. Submit the sitemap to search consoles (optional).
 
-Do not hardcode a domain in source. Use `SITE_URL`.
+Do not commit DNS records, account IDs, or production secrets. The domain is referenced through `SITE_URL` in build configuration.
 
 ---
 

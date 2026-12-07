@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      SITE_URL: http://localhost:4321
+      SITE_URL: https://lobilux.dev
       ASTRO_TELEMETRY_DISABLED: '1'
     steps:
       - name: Checkout

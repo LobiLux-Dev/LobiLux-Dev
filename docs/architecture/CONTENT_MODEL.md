@@ -13,6 +13,7 @@
 - DISAGS case-study MDX is present as a draft pair and is not published.
 - Catalog filtering uses category values from canonical data and a validated query parameter.
 - No pricing, testimonial, metric, or employer-confidential fields were added.
+- Production canonical URL confirmed: `https://lobilux.dev`; `www` redirects to the apex and HTTPS is mandatory.
 
 This document defines the data contracts that keep the website, terminal, résumé PDFs, and GitHub README consistent.
 
@@ -446,7 +447,7 @@ Open: whether ATS requires an email/phone; owner must approve any contact detail
 
 ```ts
 export interface SiteConfig {
-  url: HttpsUrl; // SITE_URL, required in production
+  url: HttpsUrl; // https://lobilux.dev (confirmed production SITE_URL)
   name: 'LobiLux';
   defaultLocale: Locale;
   locales: Locale[];

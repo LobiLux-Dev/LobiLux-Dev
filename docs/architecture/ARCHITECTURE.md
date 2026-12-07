@@ -66,7 +66,7 @@ This architecture deliberately avoids a database, authentication, a CMS, a monor
 | Database/auth/CMS               | Confirmed excluded                             | None.                                                                                                                   |
 | Theme                           | Confirmed                                      | Dark only. No light theme.                                                                                              |
 | Mascot                          | Confirmed excluded                             | No character/mascot.                                                                                                    |
-| Domain                          | Open                                           | Canonical production domain not confirmed.                                                                              |
+| Domain                          | Confirmed                                      | Canonical production domain: `https://lobilux.dev`. `www.lobilux.dev` redirects to the apex. HTTPS is mandatory.        |
 | Contact recipient/provider      | Open                                           | Recipient address, sender domain, Resend confirmation pending.                                                          |
 | Public email/additional socials | Open                                           | LinkedIn is confirmed (`https://www.linkedin.com/in/luis-sanchez-vazquez/`); email and other socials remain unapproved. |
 
@@ -772,7 +772,7 @@ See `DEPLOYMENT.md`.
 - `assets.directory: ./dist`, `assets.binding: ASSETS`, `not_found_handling: "404-page"`, `html_handling: "auto-trailing-slash"`, `run_worker_first: ["/api/*"]`.
 - `dist/404.html` and `dist/es/404.html` provide localized nearest-404 pages.
 - `public/_headers` sets security/cache headers for static assets; Worker sets its own.
-- Custom domain/TLS pending owner confirmation.
+- Custom domain: `lobilux.dev` (apex canonical). `www` redirects to the apex; HTTPS is mandatory.
 - Preview deployments optional; production requires owner approval.
 
 ---
@@ -781,7 +781,7 @@ See `DEPLOYMENT.md`.
 
 See `IMPLEMENTATION_PLAN.md` for the full list. Highest-impact items:
 
-1. Production domain and canonical URL are unknown. `SITE_URL` must be supplied at build; canonical/hreflang/PDF metadata depend on it.
+1. Production canonical URL is confirmed as `https://lobilux.dev`. `SITE_URL` must be set to that value for production builds; canonical/hreflang/PDF metadata depend on it.
 2. Contact recipient, sender domain, Resend confirmation, and public email/LinkedIn are unknown.
 3. DISAGS case-study publication and high-level architecture disclosure require owner/employer approval.
 4. Design inconsistencies: 320 outline overlap, 1366 hero margins, footer duplication/missing Contact, case-study numbering/missing Interfaces, tablet SAP node, `cat resume.pdf` behavior.

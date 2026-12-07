@@ -55,6 +55,6 @@ Mitigations:
 
 ## Follow-up
 
-- Ensure the build fails if `SITE_URL` is missing in production.
+- Production builds use `SITE_URL=https://lobilux.dev`; the Astro config falls back to that canonical host when `NODE_ENV=production`. Local development falls back to localhost.
 - Document the content update/deploy workflow.
 - Owner approval.
